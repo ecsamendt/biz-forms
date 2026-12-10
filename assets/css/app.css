@@ -278,6 +278,10 @@
 	margin: 0;
 }
 
+.bizforms__office-note {
+	color: var(--bf-muted);
+}
+
 .bizforms__soon {
 	color: var(--bf-muted);
 	font-style: italic;

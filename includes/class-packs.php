@@ -278,7 +278,7 @@ class Packs {
 
 	/**
 	 * jurisdictions: { counties: [ { id, name, consolidated_city?, offices?, cities?: [ { id, name, offices? } ] } ] }
-	 * offices: { filingId: { name: {es,en} | "text", url } }
+	 * offices: { filingId: { name: {es,en} | "text", url, note?: {es,en} } }
 	 */
 	private static function validate_jurisdictions( $j ) {
 		if ( null === $j ) {
@@ -332,6 +332,9 @@ class Packs {
 			}
 			if ( isset( $office['url'] ) && ( ! wp_http_validate_url( $office['url'] ) || 0 !== stripos( $office['url'], 'https://' ) ) ) {
 				$e[] = "$where.offices.$filing: \"url\" must be an https:// link.";
+			}
+			if ( isset( $office['note'] ) && ! ( is_array( $office['note'] ) && ! empty( $office['note']['es'] ) && ! empty( $office['note']['en'] ) ) ) {
+				$e[] = "$where.offices.$filing: \"note\" must have both \"es\" and \"en\".";
 			}
 		}
 		return $e;

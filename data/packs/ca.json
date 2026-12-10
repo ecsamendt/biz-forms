@@ -93,7 +93,1186 @@
             },
             {
                 "id": "los-angeles",
-                "name": "Los Angeles"
+                "name": "Los Angeles",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Tesorero y Recaudador de Impuestos del Condado de Los Ángeles",
+                            "en": "Los Angeles County Treasurer and Tax Collector"
+                        },
+                        "url": "https://ttc.lacounty.gov/business-license-general-information/",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado solo pide licencia para ciertos tipos de negocio. La página del condado tiene la lista.",
+                            "en": "In unincorporated areas, the county requires a license only for certain types of business. The county page has the list."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "agoura-hills",
+                        "name": "Agoura Hills",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Agoura Hills",
+                                    "en": "City of Agoura Hills"
+                                },
+                                "url": "https://www.agourahillscity.gov/government/departments/finance/business_license/index.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "alhambra",
+                        "name": "Alhambra",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Alhambra",
+                                    "en": "City of Alhambra"
+                                },
+                                "url": "https://www.alhambraca.gov/172/Business-License-Tax-Schedule"
+                            }
+                        }
+                    },
+                    {
+                        "id": "arcadia",
+                        "name": "Arcadia",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Arcadia",
+                                    "en": "City of Arcadia"
+                                },
+                                "url": "https://www.arcadiaca.gov/government/development_services/business_license/index.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "artesia",
+                        "name": "Artesia",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Artesia",
+                                    "en": "City of Artesia"
+                                },
+                                "url": "https://www.cityofartesia.us/1573/Businesses-and-Commerce"
+                            }
+                        }
+                    },
+                    {
+                        "id": "avalon",
+                        "name": "Avalon",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Avalon",
+                                    "en": "City of Avalon"
+                                },
+                                "url": "https://www.cityofavalon.gov/201/Applications-Licenses-Forms"
+                            }
+                        }
+                    },
+                    {
+                        "id": "azusa",
+                        "name": "Azusa",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Azusa",
+                                    "en": "City of Azusa"
+                                },
+                                "url": "https://www.azusaca.gov/247/Business-Licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "baldwin-park",
+                        "name": "Baldwin Park",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Baldwin Park",
+                                    "en": "City of Baldwin Park"
+                                },
+                                "url": "https://www.baldwinpark.com/178/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "bell",
+                        "name": "Bell",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Bell",
+                                    "en": "City of Bell"
+                                },
+                                "url": "https://www.cityofbell.gov/City-Hall/Finance/Business-Licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "bell-gardens",
+                        "name": "Bell Gardens",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Bell Gardens",
+                                    "en": "City of Bell Gardens"
+                                },
+                                "url": "https://www.bellgardens.org/business/business-license-zoning-compliance-request"
+                            }
+                        }
+                    },
+                    {
+                        "id": "bellflower",
+                        "name": "Bellflower",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Bellflower",
+                                    "en": "City of Bellflower"
+                                },
+                                "url": "https://businesslicense.bellflower.ca.gov"
+                            }
+                        }
+                    },
+                    {
+                        "id": "beverly-hills",
+                        "name": "Beverly Hills",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Beverly Hills",
+                                    "en": "City of Beverly Hills"
+                                },
+                                "url": "https://www.beverlyhills.org/323/Business-Tax-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "bradbury",
+                        "name": "Bradbury",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Bradbury",
+                                    "en": "City of Bradbury"
+                                },
+                                "url": "https://www.bradburyca.gov/services/business_licenses.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "burbank",
+                        "name": "Burbank",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Burbank",
+                                    "en": "City of Burbank"
+                                },
+                                "url": "https://www.burbankca.gov/web/community-development/business-license-tax"
+                            }
+                        }
+                    },
+                    {
+                        "id": "calabasas",
+                        "name": "Calabasas",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Calabasas",
+                                    "en": "City of Calabasas"
+                                },
+                                "url": "https://www.cityofcalabasas.com/government/community-development/building-and-safety-division/faqs-tips",
+                                "note": {
+                                    "es": "La ciudad no exige una licencia general de negocio. Pregunte a la ciudad qué permisos de zonificación necesita su local.",
+                                    "en": "The city does not require a general business license. Ask the city which zoning permits your location needs."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "carson",
+                        "name": "Carson",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Carson",
+                                    "en": "City of Carson"
+                                },
+                                "url": "https://carsonca.gov/services/finance/revenue_business_license.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "cerritos",
+                        "name": "Cerritos",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Cerritos",
+                                    "en": "City of Cerritos"
+                                },
+                                "url": "https://www.cerritos.gov/business-development/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "city-of-industry",
+                        "name": "City of Industry",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Industry",
+                                    "en": "City of Industry"
+                                },
+                                "url": "https://www.cityofindustry.org/198/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "claremont",
+                        "name": "Claremont",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Claremont",
+                                    "en": "City of Claremont"
+                                },
+                                "url": "https://www.claremontca.gov/Business-Development/Business/Business-License/Apply-for-a-Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "commerce",
+                        "name": "Commerce",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Commerce",
+                                    "en": "City of Commerce"
+                                },
+                                "url": "https://commerce.hdlgov.com/Home/Home/BusinessLicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "compton",
+                        "name": "Compton",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Compton",
+                                    "en": "City of Compton"
+                                },
+                                "url": "https://www.comptoncity.org/departments/city-controller/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "covina",
+                        "name": "Covina",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Covina",
+                                    "en": "City of Covina"
+                                },
+                                "url": "https://covinaca.gov/business/doing-business-with-the-city/licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "cudahy",
+                        "name": "Cudahy",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Cudahy",
+                                    "en": "City of Cudahy"
+                                },
+                                "url": "https://www.cityofcudahyca.gov/168/Obtain-a-Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "culver-city",
+                        "name": "Culver City",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Culver City",
+                                    "en": "City of Culver City"
+                                },
+                                "url": "https://www.culvercity.gov/Services/Business-Resources/Business-License-Information"
+                            }
+                        }
+                    },
+                    {
+                        "id": "diamond-bar",
+                        "name": "Diamond Bar",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Diamond Bar",
+                                    "en": "City of Diamond Bar"
+                                },
+                                "url": "https://www.diamondbarca.gov/161/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "downey",
+                        "name": "Downey",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Downey",
+                                    "en": "City of Downey"
+                                },
+                                "url": "https://www.downeyca.org/i-want-to/get/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "duarte",
+                        "name": "Duarte",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Duarte",
+                                    "en": "City of Duarte"
+                                },
+                                "url": "https://www.cityofduarte.ca.gov/business/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "el-monte",
+                        "name": "El Monte",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de El Monte",
+                                    "en": "City of El Monte"
+                                },
+                                "url": "https://www.ci.el-monte.ca.us/357/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "el-segundo",
+                        "name": "El Segundo",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de El Segundo",
+                                    "en": "City of El Segundo"
+                                },
+                                "url": "https://www.elsegundo.gov/business/business-tax-registration"
+                            }
+                        }
+                    },
+                    {
+                        "id": "gardena",
+                        "name": "Gardena",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Gardena",
+                                    "en": "City of Gardena"
+                                },
+                                "url": "https://cityofgardena.org/business-license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "glendale",
+                        "name": "Glendale",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Glendale",
+                                    "en": "City of Glendale"
+                                },
+                                "url": "https://www.glendaleca.gov/business/business-registration-certificate"
+                            }
+                        }
+                    },
+                    {
+                        "id": "glendora",
+                        "name": "Glendora",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Glendora",
+                                    "en": "City of Glendora"
+                                },
+                                "url": "https://www.cityofglendora.gov/Services/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "hawaiian-gardens",
+                        "name": "Hawaiian Gardens",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Hawaiian Gardens",
+                                    "en": "City of Hawaiian Gardens"
+                                },
+                                "url": "https://www.hgcity.org/i-want-to/apply-for-a-an/apply-for-or-renew-my-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "hawthorne",
+                        "name": "Hawthorne",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Hawthorne",
+                                    "en": "City of Hawthorne"
+                                },
+                                "url": "https://www.cityofhawthorne.org/departments/licensing/online-business-license-applications"
+                            }
+                        }
+                    },
+                    {
+                        "id": "hermosa-beach",
+                        "name": "Hermosa Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Hermosa Beach",
+                                    "en": "City of Hermosa Beach"
+                                },
+                                "url": "https://www.hermosabeach.gov/our-government/finance-department/finance-cashier/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "hidden-hills",
+                        "name": "Hidden Hills",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Hidden Hills",
+                                    "en": "City of Hidden Hills"
+                                },
+                                "url": "https://hiddenhills.gov/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "huntington-park",
+                        "name": "Huntington Park",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Huntington Park",
+                                    "en": "City of Huntington Park"
+                                },
+                                "url": "https://hpca.gov/112/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "inglewood",
+                        "name": "Inglewood",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Inglewood",
+                                    "en": "City of Inglewood"
+                                },
+                                "url": "https://www.cityofinglewood.org/370/Business-License-Permits"
+                            }
+                        }
+                    },
+                    {
+                        "id": "irwindale",
+                        "name": "Irwindale",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Irwindale",
+                                    "en": "City of Irwindale"
+                                },
+                                "url": "https://www.irwindaleca.gov/186/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-ca-nada-flintridge",
+                        "name": "La Cañada Flintridge",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Cañada Flintridge",
+                                    "en": "City of La Cañada Flintridge"
+                                },
+                                "url": "https://lcf.ca.gov/community-development/business-license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-habra-heights",
+                        "name": "La Habra Heights",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Habra Heights",
+                                    "en": "City of La Habra Heights"
+                                },
+                                "url": "https://www.lhhcity.org/347/Licenses-and-Permits"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-mirada",
+                        "name": "La Mirada",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Mirada",
+                                    "en": "City of La Mirada"
+                                },
+                                "url": "https://www.lamirada.gov/departments/administrative_services/business_license/business_license_renewals.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-puente",
+                        "name": "La Puente",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Puente",
+                                    "en": "City of La Puente"
+                                },
+                                "url": "https://lapuente.org/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-verne",
+                        "name": "La Verne",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Verne",
+                                    "en": "City of La Verne"
+                                },
+                                "url": "https://www.laverneca.gov/337/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lakewood",
+                        "name": "Lakewood",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lakewood",
+                                    "en": "City of Lakewood"
+                                },
+                                "url": "https://www.lakewoodca.gov/Business/Start-and-Grow-a-Business/Apply-for-a-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lancaster",
+                        "name": "Lancaster",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lancaster",
+                                    "en": "City of Lancaster"
+                                },
+                                "url": "https://www.cityoflancasterca.org/our-city/departments-services/finance/business-licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lawndale",
+                        "name": "Lawndale",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lawndale",
+                                    "en": "City of Lawndale"
+                                },
+                                "url": "https://www.lawndale.ca.gov/i_want_to/apply_for/business_license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lomita",
+                        "name": "Lomita",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lomita",
+                                    "en": "City of Lomita"
+                                },
+                                "url": "https://lomitacity.com/business-licensing/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "long-beach",
+                        "name": "Long Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Long Beach",
+                                    "en": "City of Long Beach"
+                                },
+                                "url": "https://www.longbeach.gov/finance/business-info/business-licenses/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "los-angeles",
+                        "name": "Los Angeles",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Los Angeles",
+                                    "en": "City of Los Angeles"
+                                },
+                                "url": "https://finance.lacity.gov/register-new-business"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lynwood",
+                        "name": "Lynwood",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lynwood",
+                                    "en": "City of Lynwood"
+                                },
+                                "url": "https://lynwood.hdlgov.com/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "malibu",
+                        "name": "Malibu",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Malibu",
+                                    "en": "City of Malibu"
+                                },
+                                "url": "https://www.malibucity.org/Faq.aspx?QID=74",
+                                "note": {
+                                    "es": "Esta ciudad no da licencias de negocio. Algunos tipos de negocio necesitan una licencia del Condado de Los Ángeles. Pregunte a la ciudad cuál aplica a su negocio.",
+                                    "en": "This city does not issue business licenses. Some types of business need a Los Angeles County license. Ask the city which applies to your business."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "manhattan-beach",
+                        "name": "Manhattan Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Manhattan Beach",
+                                    "en": "City of Manhattan Beach"
+                                },
+                                "url": "https://www.manhattanbeach.gov/services/apply-for/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "maywood",
+                        "name": "Maywood",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Maywood",
+                                    "en": "City of Maywood"
+                                },
+                                "url": "https://www.cityofmaywood.com/244"
+                            }
+                        }
+                    },
+                    {
+                        "id": "monrovia",
+                        "name": "Monrovia",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Monrovia",
+                                    "en": "City of Monrovia"
+                                },
+                                "url": "https://www.monroviaca.gov/how-do-i/apply-for/a-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "montebello",
+                        "name": "Montebello",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Montebello",
+                                    "en": "City of Montebello"
+                                },
+                                "url": "https://www.montebelloca.gov/departments/finance/starting_a_business"
+                            }
+                        }
+                    },
+                    {
+                        "id": "monterey-park",
+                        "name": "Monterey Park",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Monterey Park",
+                                    "en": "City of Monterey Park"
+                                },
+                                "url": "https://www.montereypark.ca.gov/369/Business-Licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "norwalk",
+                        "name": "Norwalk",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Norwalk",
+                                    "en": "City of Norwalk"
+                                },
+                                "url": "https://www.norwalk.org/departments_services/finance/business_license.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "palmdale",
+                        "name": "Palmdale",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Palmdale",
+                                    "en": "City of Palmdale"
+                                },
+                                "url": "https://www.cityofpalmdaleca.gov/156/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "palos-verdes-estates",
+                        "name": "Palos Verdes Estates",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Palos Verdes Estates",
+                                    "en": "City of Palos Verdes Estates"
+                                },
+                                "url": "https://www.pvestates.org/how-do-i/apply-for-a-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "paramount",
+                        "name": "Paramount",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Paramount",
+                                    "en": "City of Paramount"
+                                },
+                                "url": "https://paramount.hdlgov.com/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "pasadena",
+                        "name": "Pasadena",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Pasadena",
+                                    "en": "City of Pasadena"
+                                },
+                                "url": "https://www.cityofpasadena.net/finance/licenses/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "pico-rivera",
+                        "name": "Pico Rivera",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Pico Rivera",
+                                    "en": "City of Pico Rivera"
+                                },
+                                "url": "https://picorivera.hdlgov.com/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "pomona",
+                        "name": "Pomona",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Pomona",
+                                    "en": "City of Pomona"
+                                },
+                                "url": "https://www.pomonaca.gov/business/business-with-pomona-city-hall/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "rancho-palos-verdes",
+                        "name": "Rancho Palos Verdes",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rancho Palos Verdes",
+                                    "en": "City of Rancho Palos Verdes"
+                                },
+                                "url": "https://www.rpvca.gov/1857/2027-Business-License-Tax"
+                            }
+                        }
+                    },
+                    {
+                        "id": "redondo-beach",
+                        "name": "Redondo Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Redondo Beach",
+                                    "en": "City of Redondo Beach"
+                                },
+                                "url": "https://cityofredondobeachca.munisselfservice.com/css/citizens/BusinessLicenses/Default.aspx"
+                            }
+                        }
+                    },
+                    {
+                        "id": "rolling-hills",
+                        "name": "Rolling Hills",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rolling Hills",
+                                    "en": "City of Rolling Hills"
+                                },
+                                "url": "https://www.rolling-hills.org/",
+                                "note": {
+                                    "es": "La ciudad no tiene zonas comerciales. Pregunte a la ciudad antes de empezar.",
+                                    "en": "The city has no commercial zones. Ask the city before you start."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "rolling-hills-estates",
+                        "name": "Rolling Hills Estates",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rolling Hills Estates",
+                                    "en": "City of Rolling Hills Estates"
+                                },
+                                "url": "https://www.rollinghillsestates.gov/departments/administrative-services/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "rosemead",
+                        "name": "Rosemead",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rosemead",
+                                    "en": "City of Rosemead"
+                                },
+                                "url": "https://rosemeadca.gov/services/finance/business_license_registry/index.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-dimas",
+                        "name": "San Dimas",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Dimas",
+                                    "en": "City of San Dimas"
+                                },
+                                "url": "https://sandimasca.gov/departments/administrative_services/finance_division/business_license___related_permits.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-fernando",
+                        "name": "San Fernando",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Fernando",
+                                    "en": "City of San Fernando"
+                                },
+                                "url": "https://www.sanfernando.gov/Business-Support/Business-License-Commercial"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-gabriel",
+                        "name": "San Gabriel",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Gabriel",
+                                    "en": "City of San Gabriel"
+                                },
+                                "url": "https://www.sangabrielcity.com/1735/Business-License-Requirements"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-marino",
+                        "name": "San Marino",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Marino",
+                                    "en": "City of San Marino"
+                                },
+                                "url": "https://sanmarino.hdlgov.com/Apply/GettingStarted/BusinessLicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "santa-clarita",
+                        "name": "Santa Clarita",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Santa Clarita",
+                                    "en": "City of Santa Clarita"
+                                },
+                                "url": "https://econdev.santaclarita.gov/faq/",
+                                "note": {
+                                    "es": "Esta ciudad no da licencias de negocio. Algunos tipos de negocio necesitan una licencia del Condado de Los Ángeles. Pregunte a la ciudad cuál aplica a su negocio.",
+                                    "en": "This city does not issue business licenses. Some types of business need a Los Angeles County license. Ask the city which applies to your business."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "santa-fe-springs",
+                        "name": "Santa Fe Springs",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Santa Fe Springs",
+                                    "en": "City of Santa Fe Springs"
+                                },
+                                "url": "https://santafesprings.hdlgov.com/Home/Home/BusinessLicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "santa-monica",
+                        "name": "Santa Monica",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Santa Monica",
+                                    "en": "City of Santa Monica"
+                                },
+                                "url": "https://www.santamonica.gov/topic-explainers/business-license-and-regulatory-permits"
+                            }
+                        }
+                    },
+                    {
+                        "id": "sierra-madre",
+                        "name": "Sierra Madre",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Sierra Madre",
+                                    "en": "City of Sierra Madre"
+                                },
+                                "url": "https://www.sierramadreca.gov/building-planning/doing-business-in-sierra-madre/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "signal-hill",
+                        "name": "Signal Hill",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Signal Hill",
+                                    "en": "City of Signal Hill"
+                                },
+                                "url": "https://www.cityofsignalhill.org/149/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "south-el-monte",
+                        "name": "South El Monte",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de South El Monte",
+                                    "en": "City of South El Monte"
+                                },
+                                "url": "https://www.cityofsouthelmonte.org/324"
+                            }
+                        }
+                    },
+                    {
+                        "id": "south-gate",
+                        "name": "South Gate",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de South Gate",
+                                    "en": "City of South Gate"
+                                },
+                                "url": "https://www.cityofsouthgate.org/Business/Your-Business/Permits-Licenses/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "south-pasadena",
+                        "name": "South Pasadena",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de South Pasadena",
+                                    "en": "City of South Pasadena"
+                                },
+                                "url": "https://www.southpasadenaca.gov/How-Do-I/Apply-For/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "temple-city",
+                        "name": "Temple City",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Temple City",
+                                    "en": "City of Temple City"
+                                },
+                                "url": "https://www.ci.temple-city.ca.us/759/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "torrance",
+                        "name": "Torrance",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Torrance",
+                                    "en": "City of Torrance"
+                                },
+                                "url": "https://www.torranceca.gov/Business/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "vernon",
+                        "name": "Vernon",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Vernon",
+                                    "en": "City of Vernon"
+                                },
+                                "url": "https://www.cityofvernonca.gov/how-do-i/fill-out-a/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "walnut",
+                        "name": "Walnut",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Walnut",
+                                    "en": "City of Walnut"
+                                },
+                                "url": "https://www.walnutca.gov/For-Businesses/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "west-covina",
+                        "name": "West Covina",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de West Covina",
+                                    "en": "City of West Covina"
+                                },
+                                "url": "https://westcovina.hdlgov.com/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "west-hollywood",
+                        "name": "West Hollywood",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de West Hollywood",
+                                    "en": "City of West Hollywood"
+                                },
+                                "url": "https://www.weho.org/services/online-services/online-payment-portal-business-license-tax"
+                            }
+                        }
+                    },
+                    {
+                        "id": "westlake-village",
+                        "name": "Westlake Village",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Westlake Village",
+                                    "en": "City of Westlake Village"
+                                },
+                                "url": "https://www.wlv.org/96/Starting-a-Business",
+                                "note": {
+                                    "es": "Esta ciudad no da licencias de negocio. Algunos tipos de negocio necesitan una licencia del Condado de Los Ángeles. Pregunte a la ciudad cuál aplica a su negocio.",
+                                    "en": "This city does not issue business licenses. Some types of business need a Los Angeles County license. Ask the city which applies to your business."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "whittier",
+                        "name": "Whittier",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Whittier",
+                                    "en": "City of Whittier"
+                                },
+                                "url": "https://www.cityofwhittier.org/how-do-i/apply-for/business-license"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "madera",
@@ -137,7 +1316,480 @@
             },
             {
                 "id": "orange",
-                "name": "Orange"
+                "name": "Orange",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de Orange",
+                            "en": "County of Orange"
+                        },
+                        "url": "https://www.ocgov.com/business/permits-licensing/apply-business-license",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado solo pide licencia para ciertos tipos de negocio.",
+                            "en": "In unincorporated areas, the county requires a license only for certain types of business."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "aliso-viejo",
+                        "name": "Aliso Viejo",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Aliso Viejo",
+                                    "en": "City of Aliso Viejo"
+                                },
+                                "url": "https://avcity.org/442/Business-Registration",
+                                "note": {
+                                    "es": "La ciudad no da licencia general de negocio. Los negocios nuevos en un local comercial llenan un registro de negocio (Business Registration). Los negocios en casa no se registran, pero deben seguir las reglas de la ciudad.",
+                                    "en": "The city has no general business license. New businesses in a commercial space file a Business Registration. Home businesses do not register, but must follow the city's rules."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "anaheim",
+                        "name": "Anaheim",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Anaheim",
+                                    "en": "City of Anaheim"
+                                },
+                                "url": "https://www.anaheim.net/494/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "brea",
+                        "name": "Brea",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Brea",
+                                    "en": "City of Brea"
+                                },
+                                "url": "https://www.cityofbrea.gov/111/Business-License-Requirements"
+                            }
+                        }
+                    },
+                    {
+                        "id": "buena-park",
+                        "name": "Buena Park",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Buena Park",
+                                    "en": "City of Buena Park"
+                                },
+                                "url": "https://www.buenapark.com/city_departments/finance/business_license.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "costa-mesa",
+                        "name": "Costa Mesa",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Costa Mesa",
+                                    "en": "City of Costa Mesa"
+                                },
+                                "url": "https://www.costamesaca.gov/government/departments-and-divisions/finance/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "cypress",
+                        "name": "Cypress",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Cypress",
+                                    "en": "City of Cypress"
+                                },
+                                "url": "https://www.cypressca.org/how-do-i/apply-for-a-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "dana-point",
+                        "name": "Dana Point",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Dana Point",
+                                    "en": "City of Dana Point"
+                                },
+                                "url": "https://www.danapoint.org/Services/Permit-Center/Business-Registration"
+                            }
+                        }
+                    },
+                    {
+                        "id": "fountain-valley",
+                        "name": "Fountain Valley",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Fountain Valley",
+                                    "en": "City of Fountain Valley"
+                                },
+                                "url": "https://www.fountainvalley.gov/464/Business-License-Applications"
+                            }
+                        }
+                    },
+                    {
+                        "id": "fullerton",
+                        "name": "Fullerton",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Fullerton",
+                                    "en": "City of Fullerton"
+                                },
+                                "url": "https://www.cityoffullerton.com/business/business-registration"
+                            }
+                        }
+                    },
+                    {
+                        "id": "garden-grove",
+                        "name": "Garden Grove",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Garden Grove",
+                                    "en": "City of Garden Grove"
+                                },
+                                "url": "https://ggcity.org/finance/business-tax-application"
+                            }
+                        }
+                    },
+                    {
+                        "id": "huntington-beach",
+                        "name": "Huntington Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Huntington Beach",
+                                    "en": "City of Huntington Beach"
+                                },
+                                "url": "https://www.huntingtonbeachca.gov/business/business/licenses_permits_code/business_license.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "irvine",
+                        "name": "Irvine",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Irvine",
+                                    "en": "City of Irvine"
+                                },
+                                "url": "https://cityofirvine.gov/community-development/business-licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-habra",
+                        "name": "La Habra",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Habra",
+                                    "en": "City of La Habra"
+                                },
+                                "url": "https://www.lahabraca.gov/606/Apply-or-Renew-Your-Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-palma",
+                        "name": "La Palma",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Palma",
+                                    "en": "City of La Palma"
+                                },
+                                "url": "https://www.lapalmaca.gov/288/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "laguna-beach",
+                        "name": "Laguna Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Laguna Beach",
+                                    "en": "City of Laguna Beach"
+                                },
+                                "url": "https://www.lagunabeachcity.net/government/departments/administrative-services/finance-division/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "laguna-hills",
+                        "name": "Laguna Hills",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Laguna Hills",
+                                    "en": "City of Laguna Hills"
+                                },
+                                "url": "https://www.lagunahillsca.gov/597/Certificate-of-Use-and-Occupancy-COUO",
+                                "note": {
+                                    "es": "La ciudad no da licencia de negocio. En su lugar pide un Certificado de Uso y Ocupación (Certificate of Use and Occupancy) antes de abrir.",
+                                    "en": "The city does not issue business licenses. Instead it requires a Certificate of Use and Occupancy before you open."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "laguna-niguel",
+                        "name": "Laguna Niguel",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Laguna Niguel",
+                                    "en": "City of Laguna Niguel"
+                                },
+                                "url": "https://www.cityoflagunaniguel.org/1810/No-Business-License",
+                                "note": {
+                                    "es": "La ciudad no exige licencia de negocio. La página de la ciudad explica qué permisos sí pueden aplicar.",
+                                    "en": "The city does not require a business license. The city page explains which permits may still apply."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "laguna-woods",
+                        "name": "Laguna Woods",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Laguna Woods",
+                                    "en": "City of Laguna Woods"
+                                },
+                                "url": "https://www.lagunawoods.gov/register/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lake-forest",
+                        "name": "Lake Forest",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lake Forest",
+                                    "en": "City of Lake Forest"
+                                },
+                                "url": "https://www.lakeforestca.gov/departments/economic_development/resources/regulations_permits.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "los-alamitos",
+                        "name": "Los Alamitos",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Los Alamitos",
+                                    "en": "City of Los Alamitos"
+                                },
+                                "url": "https://losalamitos.hdlgov.com/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "mission-viejo",
+                        "name": "Mission Viejo",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Mission Viejo",
+                                    "en": "City of Mission Viejo"
+                                },
+                                "url": "https://www.missionviejo.gov/departments/economic-development/business-license-permits"
+                            }
+                        }
+                    },
+                    {
+                        "id": "newport-beach",
+                        "name": "Newport Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Newport Beach",
+                                    "en": "City of Newport Beach"
+                                },
+                                "url": "https://www.newportbeachca.gov/government/departments/finance/revenue-division/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "orange",
+                        "name": "Orange",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Orange",
+                                    "en": "City of Orange"
+                                },
+                                "url": "https://www.cityoforange.org/business/apply-for-a-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "placentia",
+                        "name": "Placentia",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Placentia",
+                                    "en": "City of Placentia"
+                                },
+                                "url": "https://www.placentia.org/761/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "rancho-santa-margarita",
+                        "name": "Rancho Santa Margarita",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rancho Santa Margarita",
+                                    "en": "City of Rancho Santa Margarita"
+                                },
+                                "url": "https://www.cityofrsm.org/254/Licenses-Certification-Requirements",
+                                "note": {
+                                    "es": "La ciudad no da licencia de negocio. Los negocios con local comercial necesitan un Certificado de Uso y Ocupación (Certificate of Use and Occupancy). Los negocios en casa pueden registrarse con la ciudad sin costo.",
+                                    "en": "The city does not issue business licenses. Businesses in a commercial space need a Certificate of Use and Occupancy. Home businesses may register with the city at no cost."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-clemente",
+                        "name": "San Clemente",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Clemente",
+                                    "en": "City of San Clemente"
+                                },
+                                "url": "https://www.sanclemente.gov/241"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-juan-capistrano",
+                        "name": "San Juan Capistrano",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Juan Capistrano",
+                                    "en": "City of San Juan Capistrano"
+                                },
+                                "url": "https://www.sanjuancapistrano.org/businesslicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "santa-ana",
+                        "name": "Santa Ana",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Santa Ana",
+                                    "en": "City of Santa Ana"
+                                },
+                                "url": "https://santa-ana.gov/introducing-our-new-online-business-license-portal/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "seal-beach",
+                        "name": "Seal Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Seal Beach",
+                                    "en": "City of Seal Beach"
+                                },
+                                "url": "https://sealbeachca.gov/departments/finance/business-license-information/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "stanton",
+                        "name": "Stanton",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Stanton",
+                                    "en": "City of Stanton"
+                                },
+                                "url": "https://www.stantonca.gov/departments/finance/business_license.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "tustin",
+                        "name": "Tustin",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Tustin",
+                                    "en": "City of Tustin"
+                                },
+                                "url": "https://tustin.hdlgov.com/Renew/Renew1/BusinessLicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "villa-park",
+                        "name": "Villa Park",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Villa Park",
+                                    "en": "City of Villa Park"
+                                },
+                                "url": "https://villapark.org/Villa-Park/Businesses/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "westminster",
+                        "name": "Westminster",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Westminster",
+                                    "en": "City of Westminster"
+                                },
+                                "url": "https://www.westminster-ca.gov/business/apply-for/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "yorba-linda",
+                        "name": "Yorba Linda",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Yorba Linda",
+                                    "en": "City of Yorba Linda"
+                                },
+                                "url": "https://yorbalinda.hdlgov.com/"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "placer",
@@ -149,7 +1801,386 @@
             },
             {
                 "id": "riverside",
-                "name": "Riverside"
+                "name": "Riverside",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de Riverside — Registro de negocios",
+                            "en": "Riverside County — Business Registration"
+                        },
+                        "url": "https://trans.rctlma.org/business-registration-starting-business",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado no da licencia general, pero pide un registro de negocio (Business Registration) por las reglas de agua de lluvia (stormwater).",
+                            "en": "In unincorporated areas, the county has no general license, but requires a Business Registration under its stormwater rules."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "banning",
+                        "name": "Banning",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Banning",
+                                    "en": "City of Banning"
+                                },
+                                "url": "https://www.ci.banning.ca.us/991/Business-License-Renewal"
+                            }
+                        }
+                    },
+                    {
+                        "id": "beaumont",
+                        "name": "Beaumont",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Beaumont",
+                                    "en": "City of Beaumont"
+                                },
+                                "url": "https://www.beaumontca.gov/71/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "blythe",
+                        "name": "Blythe",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Blythe",
+                                    "en": "City of Blythe"
+                                },
+                                "url": "https://www.cityofblythe.ca.gov/34/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "calimesa",
+                        "name": "Calimesa",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Calimesa",
+                                    "en": "City of Calimesa"
+                                },
+                                "url": "https://www.calimesa.gov/168/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "canyon-lake",
+                        "name": "Canyon Lake",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Canyon Lake",
+                                    "en": "City of Canyon Lake"
+                                },
+                                "url": "https://www.canyonlakeca.gov/businesslicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "cathedral-city",
+                        "name": "Cathedral City",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Cathedral City",
+                                    "en": "City of Cathedral City"
+                                },
+                                "url": "https://www.cathedralcity.gov/business/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "coachella",
+                        "name": "Coachella",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Coachella",
+                                    "en": "City of Coachella"
+                                },
+                                "url": "https://www.coachella.org/departments/economic-development/apply-for-a-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "corona",
+                        "name": "Corona",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Corona",
+                                    "en": "City of Corona"
+                                },
+                                "url": "https://corona.hdlgov.com/Apply/GettingStarted/BusinessLicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "desert-hot-springs",
+                        "name": "Desert Hot Springs",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Desert Hot Springs",
+                                    "en": "City of Desert Hot Springs"
+                                },
+                                "url": "https://desert-hot-springs-ca.proudcity.com/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "eastvale",
+                        "name": "Eastvale",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Eastvale",
+                                    "en": "City of Eastvale"
+                                },
+                                "url": "https://www.eastvaleca.gov/business/business-registration"
+                            }
+                        }
+                    },
+                    {
+                        "id": "hemet",
+                        "name": "Hemet",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Hemet",
+                                    "en": "City of Hemet"
+                                },
+                                "url": "https://www.hemetca.gov/326/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "indian-wells",
+                        "name": "Indian Wells",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Indian Wells",
+                                    "en": "City of Indian Wells"
+                                },
+                                "url": "https://www.indianwellsca.gov/how_do_i/business_licenses.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "indio",
+                        "name": "Indio",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Indio",
+                                    "en": "City of Indio"
+                                },
+                                "url": "https://www.indio.org/services/get/business-license-tax-schedule"
+                            }
+                        }
+                    },
+                    {
+                        "id": "jurupa-valley",
+                        "name": "Jurupa Valley",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Jurupa Valley",
+                                    "en": "City of Jurupa Valley"
+                                },
+                                "url": "https://www.jurupavalley.org/262/Register-Your-Business"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-quinta",
+                        "name": "La Quinta",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Quinta",
+                                    "en": "City of La Quinta"
+                                },
+                                "url": "https://www.laquintaca.gov/business/the-hub-permit-center/business-license/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lake-elsinore",
+                        "name": "Lake Elsinore",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lake Elsinore",
+                                    "en": "City of Lake Elsinore"
+                                },
+                                "url": "https://www.lake-elsinore.org/652/Business-License-Application"
+                            }
+                        }
+                    },
+                    {
+                        "id": "menifee",
+                        "name": "Menifee",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Menifee",
+                                    "en": "City of Menifee"
+                                },
+                                "url": "https://www.menifee.ca.gov/309/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "moreno-valley",
+                        "name": "Moreno Valley",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Moreno Valley",
+                                    "en": "City of Moreno Valley"
+                                },
+                                "url": "https://moval.org/cdd/services/svc-biz-license.html"
+                            }
+                        }
+                    },
+                    {
+                        "id": "murrieta",
+                        "name": "Murrieta",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Murrieta",
+                                    "en": "City of Murrieta"
+                                },
+                                "url": "https://www.murrietaca.gov/170/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "norco",
+                        "name": "Norco",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Norco",
+                                    "en": "City of Norco"
+                                },
+                                "url": "https://www.norco.ca.us/departments/finance/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "palm-desert",
+                        "name": "Palm Desert",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Palm Desert",
+                                    "en": "City of Palm Desert"
+                                },
+                                "url": "https://www.palmdesert.gov/businesses/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "palm-springs",
+                        "name": "Palm Springs",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Palm Springs",
+                                    "en": "City of Palm Springs"
+                                },
+                                "url": "https://www.palmspringsca.gov/government/departments/finance-treasury/business-license-tax"
+                            }
+                        }
+                    },
+                    {
+                        "id": "perris",
+                        "name": "Perris",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Perris",
+                                    "en": "City of Perris"
+                                },
+                                "url": "https://www.cityofperris.org/departments/development-services/business-licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "rancho-mirage",
+                        "name": "Rancho Mirage",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rancho Mirage",
+                                    "en": "City of Rancho Mirage"
+                                },
+                                "url": "https://www.ranchomirageca.gov/business/doing_business_in_rancho_mirage/business_licenses.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "riverside",
+                        "name": "Riverside",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Riverside",
+                                    "en": "City of Riverside"
+                                },
+                                "url": "https://riverside.hdlgov.com/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-jacinto",
+                        "name": "San Jacinto",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Jacinto",
+                                    "en": "City of San Jacinto"
+                                },
+                                "url": "https://www.sanjacintoca.gov/city_departments/finance/businesslicense"
+                            }
+                        }
+                    },
+                    {
+                        "id": "temecula",
+                        "name": "Temecula",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Temecula",
+                                    "en": "City of Temecula"
+                                },
+                                "url": "https://temeculaca.gov/638/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "wildomar",
+                        "name": "Wildomar",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Wildomar",
+                                    "en": "City of Wildomar"
+                                },
+                                "url": "https://www.wildomar.gov/218/Business-Registration"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "sacramento",
@@ -161,7 +2192,338 @@
             },
             {
                 "id": "san-bernardino",
-                "name": "San Bernardino"
+                "name": "San Bernardino",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de San Bernardino — Servicios de Uso de Suelo",
+                            "en": "San Bernardino County — Land Use Services"
+                        },
+                        "url": "https://lus.sbcounty.gov/faqs/if-i-want-to-establish-a-business-what-land-use-permits-are-required-and-does-san-bernardino-county-require-a-business-license/",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado ya no da licencia general de negocio. Algunos tipos de negocio necesitan licencia o permiso del condado.",
+                            "en": "In unincorporated areas, the county no longer issues a general business license. Some types of business need a county license or permit."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "adelanto",
+                        "name": "Adelanto",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Adelanto",
+                                    "en": "City of Adelanto"
+                                },
+                                "url": "https://adelantoca.gov/services/finance/business_license/index.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "apple-valley",
+                        "name": "Apple Valley",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Apple Valley",
+                                    "en": "City of Apple Valley"
+                                },
+                                "url": "https://applevalley.org/business/business-license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "barstow",
+                        "name": "Barstow",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Barstow",
+                                    "en": "City of Barstow"
+                                },
+                                "url": "https://www.barstowca.org/government/city-clerk-records/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "big-bear-lake",
+                        "name": "Big Bear Lake",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Big Bear Lake",
+                                    "en": "City of Big Bear Lake"
+                                },
+                                "url": "https://www.citybigbearlake.com/index.php/en/departments/community-development/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "chino",
+                        "name": "Chino",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Chino",
+                                    "en": "City of Chino"
+                                },
+                                "url": "https://www.cityofchino.org/458/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "chino-hills",
+                        "name": "Chino Hills",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Chino Hills",
+                                    "en": "City of Chino Hills"
+                                },
+                                "url": "https://www.chinohills.org/36/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "colton",
+                        "name": "Colton",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Colton",
+                                    "en": "City of Colton"
+                                },
+                                "url": "https://www.coltonca.gov/308/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "fontana",
+                        "name": "Fontana",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Fontana",
+                                    "en": "City of Fontana"
+                                },
+                                "url": "https://www.fontanaca.gov/262/Customer-Services"
+                            }
+                        }
+                    },
+                    {
+                        "id": "grand-terrace",
+                        "name": "Grand Terrace",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Grand Terrace",
+                                    "en": "City of Grand Terrace"
+                                },
+                                "url": "https://www.grandterrace-ca.gov/departments/finance/business_licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "hesperia",
+                        "name": "Hesperia",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Hesperia",
+                                    "en": "City of Hesperia"
+                                },
+                                "url": "https://www.hesperiaca.gov/129/Business-Center"
+                            }
+                        }
+                    },
+                    {
+                        "id": "highland",
+                        "name": "Highland",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Highland",
+                                    "en": "City of Highland"
+                                },
+                                "url": "https://highlandca.gov/345/Business-License-ApplicationsRequired-Do"
+                            }
+                        }
+                    },
+                    {
+                        "id": "loma-linda",
+                        "name": "Loma Linda",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Loma Linda",
+                                    "en": "City of Loma Linda"
+                                },
+                                "url": "https://www.lomalinda-ca.gov/business/business_licence"
+                            }
+                        }
+                    },
+                    {
+                        "id": "montclair",
+                        "name": "Montclair",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Montclair",
+                                    "en": "City of Montclair"
+                                },
+                                "url": "https://www.cityofmontclair.org/establishing-conducting-business-in-montclair/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "needles",
+                        "name": "Needles",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Needles",
+                                    "en": "City of Needles"
+                                },
+                                "url": "https://cityofneedles.com/departments/customer-utilities-services/business-license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "ontario",
+                        "name": "Ontario",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Ontario",
+                                    "en": "City of Ontario"
+                                },
+                                "url": "https://www.ontarioca.gov/government/financial-services/business-license/apply-business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "rancho-cucamonga",
+                        "name": "Rancho Cucamonga",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rancho Cucamonga",
+                                    "en": "City of Rancho Cucamonga"
+                                },
+                                "url": "https://www.cityofrc.us/businesslicensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "redlands",
+                        "name": "Redlands",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Redlands",
+                                    "en": "City of Redlands"
+                                },
+                                "url": "https://www.redlands.gov/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "rialto",
+                        "name": "Rialto",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Rialto",
+                                    "en": "City of Rialto"
+                                },
+                                "url": "https://www.rialtoca.gov/204/Business-Licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-bernardino",
+                        "name": "San Bernardino",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Bernardino",
+                                    "en": "City of San Bernardino"
+                                },
+                                "url": "https://www.sanbernardino.gov/655/Business-Registration"
+                            }
+                        }
+                    },
+                    {
+                        "id": "twentynine-palms",
+                        "name": "Twentynine Palms",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Twentynine Palms",
+                                    "en": "City of Twentynine Palms"
+                                },
+                                "url": "https://www.ci.twentynine-palms.ca.us/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "upland",
+                        "name": "Upland",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Upland",
+                                    "en": "City of Upland"
+                                },
+                                "url": "https://www.uplandca.gov/finance/finance/business_licenses/business_licenses/index.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "victorville",
+                        "name": "Victorville",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Victorville",
+                                    "en": "City of Victorville"
+                                },
+                                "url": "https://www.victorvilleca.gov/Government/City-Departments/Business-License-Division"
+                            }
+                        }
+                    },
+                    {
+                        "id": "yucaipa",
+                        "name": "Yucaipa",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Yucaipa",
+                                    "en": "City of Yucaipa"
+                                },
+                                "url": "https://yucaipa.gov/business-licenses/",
+                                "note": {
+                                    "es": "La mayoría de los negocios ya no necesitan licencia. Un negocio nuevo con local necesita una autorización de zonificación (Zoning Clearance).",
+                                    "en": "Most businesses no longer need a license. A new business with a location needs a Zoning Clearance."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "yucca-valley",
+                        "name": "Yucca Valley",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Yucca Valley",
+                                    "en": "City of Yucca Valley"
+                                },
+                                "url": "https://www.yucca-valley.org/i-want-to/apply-for-a/business-license"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "san-diego",
@@ -2240,6 +4602,301 @@
             ]
         },
         {
+            "id": "ca-fbn-los-angeles",
+            "order": 1,
+            "name": {
+                "es": "Nombre comercial (DBA) — Condado de Los Ángeles",
+                "en": "Fictitious Business Name (DBA) — Los Angeles County"
+            },
+            "agency": {
+                "es": "Registro y Secretaría del Condado de Los Ángeles (Registrar-Recorder/County Clerk)",
+                "en": "Los Angeles County Registrar-Recorder/County Clerk"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "FBN-Los-Angeles",
+            "url": "https://apps.lavote.gov/",
+            "fee": {
+                "es": "$26 por un nombre y un dueño, más $5 por cada nombre o dueño adicional. En línea se cobra además un cargo de servicio de $10.75.",
+                "en": "$26 for one name and one owner, plus $5 for each additional name or owner. Filing online adds a $10.75 service fee."
+            },
+            "deadline": {
+                "es": "Dentro de 40 días después de empezar a usar el nombre.",
+                "en": "Within 40 days of starting to use the name."
+            },
+            "summary": {
+                "es": "En el Condado de Los Ángeles, el nombre comercial se puede pedir completamente en línea. Allí mismo verifica su identidad, firma y paga, sin tener que ir en persona. Esta hoja le dice qué escribir.",
+                "en": "In Los Angeles County, the business name can be filed completely online. There you verify your identity, sign and pay, without going in person. This sheet tells you what to type."
+            },
+            "when": {
+                "business_type": [
+                    "sole_prop",
+                    "married_couple"
+                ],
+                "name_has_surname": [
+                    "no"
+                ],
+                "county": [
+                    "los-angeles"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "owners",
+                "started"
+            ],
+            "screens_verified": false,
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Buscar el nombre",
+                        "en": "Search the name"
+                    },
+                    "rows": [
+                        {
+                            "label": "Business Name",
+                            "label_es": "Nombre del negocio",
+                            "template": "{biz_name}",
+                            "note": {
+                                "es": "Primero busque el nombre para ver si alguien más lo tiene registrado.",
+                                "en": "First search the name to see if someone else has registered it."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Información del negocio",
+                        "en": "Business information"
+                    },
+                    "rows": [
+                        {
+                            "label": "Fictitious Business Name",
+                            "label_es": "Nombre comercial",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Business Address",
+                            "label_es": "Dirección del negocio",
+                            "template": "{biz_street}"
+                        },
+                        {
+                            "label": "City / State / Zip",
+                            "label_es": "Ciudad, estado y código postal",
+                            "template": "{biz_city}, CA {biz_zip}"
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Dueños (registrants)",
+                        "en": "Owners (registrants)"
+                    },
+                    "rows": [
+                        {
+                            "label": "Business conducted by",
+                            "label_es": "Quién maneja el negocio",
+                            "value": {
+                                "es": "An Individual",
+                                "en": "An Individual"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business conducted by",
+                            "label_es": "Quién maneja el negocio",
+                            "value": {
+                                "es": "A Married Couple",
+                                "en": "A Married Couple"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Registrant Name",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}"
+                        },
+                        {
+                            "label": "Business Mailing Address",
+                            "label_es": "Dirección postal de negocio del dueño",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "yes"
+                                ]
+                            },
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            }
+                        },
+                        {
+                            "label": "Business Mailing Address",
+                            "label_es": "Dirección postal de negocio del dueño",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            },
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            }
+                        },
+                        {
+                            "label": "Registrant Name (2)",
+                            "label_es": "Nombre del segundo dueño",
+                            "template": "{reg2_first} {reg2_middle} {reg2_last}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Mailing Address (2)",
+                            "label_es": "Dirección postal de negocio del segundo dueño",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "yes"
+                                ],
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Mailing Address (2)",
+                            "label_es": "Dirección postal de negocio del segundo dueño",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ],
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Fecha de inicio",
+                        "en": "Start date"
+                    },
+                    "rows": [
+                        {
+                            "label": "Date registrant commenced to transact business",
+                            "label_es": "Fecha en que empezó a usar el nombre",
+                            "template": "{started_date}",
+                            "when": {
+                                "started": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Date registrant commenced to transact business",
+                            "label_es": "Fecha en que empezó a usar el nombre",
+                            "value": {
+                                "es": "Not applicable",
+                                "en": "Not applicable"
+                            },
+                            "note": {
+                                "es": "Todavía no empieza. Elija la opción que lo indica.",
+                                "en": "Not started yet. Choose the option that says so."
+                            },
+                            "when": {
+                                "started": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Identidad, firma y pago",
+                        "en": "Identity, signature and payment"
+                    },
+                    "rows": [
+                        {
+                            "label": "Identity verification",
+                            "label_es": "Verificación de identidad",
+                            "value": {
+                                "es": "",
+                                "en": ""
+                            },
+                            "note": {
+                                "es": "El sitio verifica su identidad en línea. Tenga su identificación a la mano.",
+                                "en": "The site verifies your identity online. Have your ID ready."
+                            }
+                        },
+                        {
+                            "label": "Electronic signature",
+                            "label_es": "Firma electrónica",
+                            "value": {
+                                "es": "",
+                                "en": ""
+                            },
+                            "note": {
+                                "es": "Firma usted mismo, declarando que la información es verdadera.",
+                                "en": "You sign yourself, declaring the information is true."
+                            }
+                        },
+                        {
+                            "label": "Payment",
+                            "label_es": "Pago",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Pague en línea con tarjeta.",
+                                "en": "Pay online by card."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "El condado le envía el registro por correo electrónico. Guárdelo.",
+                    "en": "The county emails you the filed statement. Keep it."
+                },
+                {
+                    "es": "Dentro de 30 días después de registrarlo, publique el aviso en un periódico autorizado (adjudicated newspaper) del Condado de Los Ángeles, una vez por semana durante 4 semanas seguidas. El condado tiene la lista de periódicos.",
+                    "en": "Within 30 days after filing, publish the notice in an adjudicated newspaper in Los Angeles County, once a week for 4 weeks in a row. The county has the list of newspapers."
+                },
+                {
+                    "es": "Si prefiere enviarlo por correo, el condado pide además una declaración de identidad (Affidavit of Identity) firmada ante un notary public. Un notary public en EE. UU. solo certifica firmas: no da servicios legales.",
+                    "en": "If you prefer to file by mail, the county also requires an Affidavit of Identity signed before a notary public. A US notary public only certifies signatures: they do not provide legal services."
+                },
+                {
+                    "es": "El registro vence a los 5 años.",
+                    "en": "The registration expires after 5 years."
+                }
+            ]
+        },
+        {
             "id": "ca-fbn",
             "order": 1,
             "name": {
@@ -2275,9 +4932,10 @@
                 ],
                 "county": {
                     "not": [
-                        "san-bernardino",
+                        "los-angeles",
+                        "orange",
                         "riverside",
-                        "orange"
+                        "san-bernardino"
                     ]
                 }
             },
@@ -2446,10 +5104,6 @@
                 {
                     "es": "Busque en el sitio de su condado el formulario o la solicitud en línea de \"Fictitious Business Name Statement\" y copie los datos de esta hoja.",
                     "en": "Find your county's \"Fictitious Business Name Statement\" form or online application and copy the details from this sheet."
-                },
-                {
-                    "es": "En el Condado de Los Ángeles, si envía el formulario por correo, también debe enviar una declaración de identidad (Affidavit of Identity) firmada ante un notary public. Un notary public en EE. UU. solo certifica firmas: no da servicios legales.",
-                    "en": "In Los Angeles County, if you file by mail you must also send an Affidavit of Identity signed before a notary public. A US notary public only certifies signatures: they do not provide legal services."
                 },
                 {
                     "es": "Dentro de 45 días después de registrarlo, publique el aviso en un periódico autorizado (adjudicated newspaper) del condado, una vez por semana durante 4 semanas seguidas.",

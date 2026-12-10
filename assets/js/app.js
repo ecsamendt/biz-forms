@@ -818,8 +818,9 @@
 		}
 
 		if (office) {
-			var link = extLink(office.url, tx(office.name));
-			return link || document.createTextNode(tx(office.name));
+			var link = extLink(office.url, tx(office.name)) || document.createTextNode(tx(office.name));
+			// A note, e.g. for a city that has no general business license.
+			return office.note ? [link, el('br'), el('span', { class: 'bizforms__office-note' }, tx(office.note))] : link;
 		}
 		return fallback ? document.createTextNode(fallback) : null;
 	}

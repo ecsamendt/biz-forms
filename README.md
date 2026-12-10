@@ -71,7 +71,7 @@ Offices for local filings are looked up by filing id:
 ```json
 { "id": "fresno", "name": "Fresno",
   "offices": { "ca-fbn": { "name": { "es": "Secretario del Condado de Fresno", "en": "Fresno County Clerk" }, "url": "https://..." } },
-  "cities": [ { "id": "fresno", "name": "Fresno", "offices": { "ca-business-license": { "name": "...", "url": "https://..." } } } ] }
+  "cities": [ { "id": "fresno", "name": "Fresno", "offices": { "ca-business-license": { "name": "...", "url": "https://...", "note": { "es": "...", "en": "..." } } } } ] }
 ```
 
 A filing marked `county_specific` uses the county's office; one marked `city_specific` uses the city's office, or the county's when the business is outside city limits. Without an office entry, the checklist names the office in general words. The answers `state`, `county`, `city` and `city_status` can also be used in `when` rules.
@@ -127,7 +127,7 @@ The plugin doesn't bundle government forms, and nobody has to upload them. Once 
 - **Same file as before:** nothing happens.
 - **First download:** goes into use if every PDF field the pack fills is in the file; otherwise it waits for a person.
 - **Changed file:** waits as "pending". The copy in use keeps working, and the alert email goes to the address in **Settings**. The **Licencias → Blank official forms** table says whether the field names are the same, changed but still compatible, or missing fields the pack fills. An admin chooses **Use the new version** or **Keep the current version** (that file is then ignored), and can **Roll back** one step.
-- **Download fails** (site down, form moved, bot blocking): the copy in use keeps working. The email goes out after two failed weekly checks, or right away if there is no copy yet. **Upload and use** takes the blank PDF by hand, for agencies like Los Angeles County that block automated downloads.
+- **Download fails** (site down, form moved, bot blocking): the copy in use keeps working. The email goes out after two failed weekly checks, or right away if there is no copy yet. **Upload and use** takes the blank PDF by hand, for agencies whose sites block automated downloads.
 
 The field check reads each field's own name from the PDF, so a pack's full names such as `topmostSubform[0].Page1[0].f1_2[0]` are compared by their last part (`f1_2[0]`). When a form's fields change, update the pack's mapping before switching.
 
@@ -166,13 +166,15 @@ Done in this skeleton:
 - State, county and city steps; every state listed, packs added as data
 - Guided form engine (steps, help model, validation, review, PDF filling with the bundled pdf-lib 1.17.1, instructions PDF)
 - Form SS-4 (Rev. December 2026) for sole proprietors and married couples
-- FBN: filled PDFs for San Bernardino (mail-in form, rev. 09-01-2026) and Riverside (mail-in packet); copy sheets for Orange (eFBN, online only) and every other county
+- FBN: filled PDFs for San Bernardino (mail-in form, rev. 09-01-2026) and Riverside (mail-in packet); copy sheets for Orange (eFBN, online only), Los Angeles (online filing at apps.lavote.gov; the county publishes no blank form) and every other county
 - Copy sheets: city business license (all cities), seller's permit (CDTFA), LLC-1 (bizfile), EIN for a single-member LLC (IRS online)
+- Los Angeles market (LA, Orange, Riverside, San Bernardino counties): all 174 cities in the city picker, each linked to its own business license page, with a note where the city has no general license; each county's unincorporated-area office
 
 - Weekly download of the blank official forms, with change detection, email alerts, switch / keep / roll back and manual upload
 
 Next:
 
-- Los Angeles County FBN as a filled PDF (its site blocks automated downloads; the blank form has to be uploaded by hand)
+- Since 2024 (AB 878, SB 1526), FBN statements ask each registrant for a business mailing address instead of a residence address. The Los Angeles sheet follows this; check the Orange sheet, the generic sheet and the San Bernardino and Riverside PDF mappings against it
+- Check the city links once a year: city sites move pages often (several block automated link checkers, so check them in a browser)
 - A person walks each agency website to confirm the copy-sheet screen order, then sets `screens_verified` to `true`
 - Admin PDF field-mapping screen
