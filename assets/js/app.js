@@ -82,6 +82,7 @@
 			officeCity: 'La oficina de licencias de negocio de su ciudad. Todavía no tenemos su enlace en esta herramienta.',
 			officeUnsure: 'Su ciudad, o el condado si su negocio está fuera de una ciudad.',
 			soon: 'Formulario guiado: próximamente',
+			officialPage: 'Página oficial con los detalles',
 			formStart: 'Llenar el formulario',
 			formUnavailable: 'El formulario todavía no está disponible aquí. Intente más tarde.',
 			formWhat: '¿Qué es?',
@@ -140,6 +141,12 @@
 			downloadSheet: 'Descargar la hoja otra vez',
 			typeYourself: 'Escríbalo usted (no lo ponemos en esta hoja)',
 			sheetUnverified: 'El sitio de la agencia puede mostrar las pantallas en otro orden o con otros nombres. Busque cada dato por su nombre en inglés.',
+			sheetUnverifiedPaper: 'El formulario de su oficina puede tener otro orden u otros nombres. Busque cada dato por su nombre en inglés.',
+			sheetReviewIntroPaper: 'Este trámite usa un formulario de la agencia, en inglés. La hoja le dice qué escribir en cada parte, en el mismo orden. Si algo no está bien, toque "Cambiar".',
+			sheetPreviewPaper: 'Lo que escribirá en el formulario de la agencia',
+			sheetHowPaper: 'Consiga el formulario de la agencia. En cada parte, busque el texto en inglés (en negrita) y escriba lo que aparece debajo. Si algo dice "Escríbalo usted", es un dato privado que no ponemos en esta hoja.',
+			sheetDoneIntroPaper: 'Consiga el formulario de la agencia y copie cada dato en el orden de la hoja. Puede usar esta pantalla o el PDF que se descargó.',
+			openPortalPaper: 'Abrir la página de la agencia',
 			report: 'Reportar un problema con este formulario',
 			reportTitle: 'Reportar un problema',
 			reportHelp: 'Describa el problema. No escriba sus datos personales ni sus respuestas.',
@@ -203,6 +210,7 @@
 			officeCity: 'Your city\'s business license office. We do not have its link in this tool yet.',
 			officeUnsure: 'Your city, or the county if your business is outside city limits.',
 			soon: 'Guided form: coming soon',
+			officialPage: 'Official page with the details',
 			formStart: 'Fill in the form',
 			formUnavailable: 'This form is not available here yet. Please try again later.',
 			formWhat: 'What is it?',
@@ -261,6 +269,12 @@
 			downloadSheet: 'Download the sheet again',
 			typeYourself: 'Type it yourself (we do not put it on this sheet)',
 			sheetUnverified: 'The agency\'s website may show its screens in a different order or with different names. Look for each item by its English name.',
+			sheetUnverifiedPaper: 'Your office\'s form may use a different order or different names. Look for each item by its English name.',
+			sheetReviewIntroPaper: 'This filing uses the agency\'s form, in English. The sheet tells you what to write in each part, in the same order. If something is wrong, tap "Change".',
+			sheetPreviewPaper: 'What you will write on the agency\'s form',
+			sheetHowPaper: 'Get the agency\'s form. In each part, find the English text (in bold) and write what appears below it. Where it says "Type it yourself", it is private information we do not put on this sheet.',
+			sheetDoneIntroPaper: 'Get the agency\'s form and copy each item in the order of the sheet. You can use this screen or the PDF that was downloaded.',
+			openPortalPaper: 'Open the agency\'s page',
 			report: 'Report a problem with this form',
 			reportTitle: 'Report a problem',
 			reportHelp: 'Describe the problem. Do not include personal details or your answers.',
@@ -716,24 +730,41 @@
 		]);
 	}
 
+	/** An intake question with a `when` is asked only when earlier answers match it. */
+	function questionApplies(q) {
+		return !q.when || condMatches(q.when);
+	}
+
 	function renderQuestion(index) {
 		var qs = pack.intake || [];
-		var q = qs[index];
-		if (!q) {
-			return go({ name: 'checklist' });
+		var start = index;
+		// Skip follow-up questions that don't apply, and forget any earlier answer to them,
+		// so an answer given before the user went back and changed course can't count.
+		while (qs[index] && !questionApplies(qs[index])) {
+			delete answers[qs[index].id];
+			index++;
 		}
+		var q = qs[index];
+		// A skipped or finished position is a redirect, not a screen of its own: replace it,
+		// so the back button returns to the last question actually shown instead of looping.
+		if (!q) {
+			track('completed', 'intake');
+			screen = { name: 'checklist' };
+			return render();
+		}
+		if (index !== start) {
+			screen = { name: 'question', index: index };
+		}
+		var shown = qs.filter(questionApplies);
 		choiceScreen({
 			id: q.id,
 			title: tx(q.label),
 			brief: tx(q.brief),
 			options: q.options,
-			progress: t('stepOf')(index + 1, qs.length),
+			progress: t('stepOf')(shown.indexOf(q) + 1, shown.length),
 			onNext: function () {
 				track('step', 'intake', q.id.replace(/_/g, '-'));
-				if (index + 1 >= qs.length) {
-					track('completed', 'intake');
-				}
-				go(index + 1 < qs.length ? { name: 'question', index: index + 1 } : { name: 'checklist' });
+				go({ name: 'question', index: index + 1 });
 			}
 		});
 	}
@@ -790,11 +821,11 @@
 	/**
 	 * Where a local filing is filed, from the pack's jurisdictions:
 	 * county.offices[filingId] or city.offices[filingId], each { name, url }.
-	 * Returns a node, or null for filings that are not local.
+	 * Returns { office, fallback }: the office record if the pack has one, else fallback text.
 	 */
-	function officeFor(f) {
+	function officeOf(f) {
 		if (!f.county_specific && !f.city_specific) {
-			return null;
+			return {};
 		}
 		var county = findCounty(answers.county);
 		var city = findCity(county, answers.city);
@@ -813,10 +844,19 @@
 				fallback = t('officeUnsure');
 			}
 		} else {
-			office = county && county.offices && county.offices[f.id];
+			// A county filing, unless the city has its own office for it
+			// (e.g. Pasadena, Long Beach and Vernon run their own health departments).
+			office = (city && city.offices && city.offices[f.id]) || (county && county.offices && county.offices[f.id]);
 			fallback = county ? t('officeCounty')(tx(county.name)) : null;
 		}
+		return { office: office || null, fallback: fallback || null };
+	}
 
+	/** The office as a node for the checklist card, or null for filings that are not local. */
+	function officeFor(f) {
+		var found = officeOf(f);
+		var office = found.office;
+		var fallback = found.fallback;
 		if (office) {
 			var link = extLink(office.url, tx(office.name)) || document.createTextNode(tx(office.name));
 			// A note, e.g. for a city that has no general business license.
@@ -857,6 +897,11 @@
 		return (pack.filings || []).filter(function (f) { return f.id === id; })[0];
 	}
 
+	/** Copy-sheet wording: "form" instead of "website" when the filing is a paper form. */
+	function sheetText(f, key) {
+		return t(f.method === 'mail' && STR[lang][key + 'Paper'] !== undefined ? key + 'Paper' : key);
+	}
+
 	function isSheet(f) {
 		return f.output === 'copy_sheet' && Array.isArray(f.sheet) && f.sheet.length > 0;
 	}
@@ -866,6 +911,14 @@
 	}
 
 	function formAction(f) {
+		if (f.method === 'info') {
+			// Explanation only: nothing to fill in here, just the agency's own page.
+			var page = extLink(f.url, t('officialPage'));
+			return [
+				(f.after || []).length ? el('ul', { class: 'bizforms__info-points' }, f.after.map(function (p) { return el('li', null, tx(p)); })) : null,
+				page ? el('p', null, page) : null
+			];
+		}
 		if (!isGuided(f)) {
 			return el('p', { class: 'bizforms__soon' }, t('soon'));
 		}
@@ -1198,7 +1251,7 @@
 				el('ul', null, f.need.map(function (n) { return el('li', null, tx(n)); }))
 			] : null,
 			f.after_summary ? [el('h3', null, t('formAfterIntro')), el('p', null, tx(f.after_summary))] : null,
-			isSheet(f) && f.screens_verified === false ? el('p', { class: 'bizforms__notice', role: 'note' }, t('sheetUnverified')) : null,
+			isSheet(f) && f.screens_verified === false ? el('p', { class: 'bizforms__notice', role: 'note' }, sheetText(f, 'sheetUnverified')) : null,
 			el('p', { class: 'bizforms__notice', role: 'note' }, t('formNoSave')),
 			el('button', {
 				type: 'button',
@@ -1440,7 +1493,7 @@
 
 		frame([
 			el('h2', null, t('reviewTitle')),
-			el('p', null, sheet ? t('sheetReviewIntro') : t('reviewIntro')),
+			el('p', null, sheet ? sheetText(f, 'sheetReviewIntro') : t('reviewIntro')),
 			steps.length ? el('h3', null, t('reviewAnswers')) : null,
 			el('dl', { class: 'bizforms__review' }, steps.map(function (s, i) {
 				return s.fields.filter(function (field) { return isVisible(f, field); }).map(function (field) {
@@ -1459,7 +1512,7 @@
 					];
 				});
 			})),
-			el('h3', null, sheet ? t('sheetPreview') : t('reviewForm')),
+			el('h3', null, sheet ? sheetText(f, 'sheetPreview') : t('reviewForm')),
 			sheet ? sheetView(f) : el('ol', { class: 'bizforms__form-preview' }, outputs.map(function (o) {
 				return el('li', null,
 					el('p', { lang: 'en', class: 'bizforms__official-en' }, o.line || ''),
@@ -1478,13 +1531,15 @@
 		var f = findFiling(id);
 		var files = downloads[id] || {};
 		var sheet = isSheet(f);
-		var portal = sheet ? extLink(f.url, t('openPortal')) : null;
+		// A county filing has no statewide page: link to the user's own office instead.
+		var local = officeOf(f).office;
+		var portal = sheet ? extLink(f.url || (local && local.url), sheetText(f, 'openPortal')) : null;
 		if (portal) {
 			portal.className = 'bizforms__button';
 		}
 		frame([
 			el('h2', null, sheet ? t('sheetDoneTitle') : t('doneTitle')),
-			el('p', null, sheet ? t('sheetDoneIntro') : t('doneIntro')),
+			el('p', null, sheet ? sheetText(f, 'sheetDoneIntro') : t('doneIntro')),
 			portal ? el('p', null, portal) : null,
 			files.form ? el('p', null, el('a', { class: sheet ? 'bizforms__button bizforms__button--secondary' : 'bizforms__button', href: files.form, download: fileName(f, 'form') }, sheet ? t('downloadSheet') : t('downloadForm'))) : null,
 			sheet ? sheetView(f) : null,
@@ -1708,7 +1763,7 @@
 		return makeTextPdf(function (w) {
 			w.write(t('sheetTitle') + ': ' + tx(f.name), 'title', 4);
 			w.write(tx(f.agency) + (f.url ? ' - ' + f.url : ''), 'body', 8);
-			w.write(t('sheetHow'), 'body', 12);
+			w.write(sheetText(f, 'sheetHow'), 'body', 12);
 			sheetOf(f).forEach(function (s, i) {
 				w.write((i + 1) + '. ' + s.title + (s.title_en && s.title_en !== s.title ? ' (' + s.title_en + ')' : ''), 'heading', 6);
 				s.rows.forEach(function (r) {

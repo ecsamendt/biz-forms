@@ -15,7 +15,8 @@ class Packs {
 
 	const MAX_BYTES = 1048576; // 1 MB.
 
-	const METHODS = array( 'pdf', 'portal' );
+	/** pdf: fill an official PDF. portal / mail: copy sheet for a website or a paper form. info: explanation only. */
+	const METHODS = array( 'pdf', 'portal', 'mail', 'info' );
 
 	const FIELD_TYPES = array( 'text', 'textarea', 'choice', 'select', 'date', 'ssn', 'itin', 'ein', 'phone', 'zip', 'state', 'email', 'number', 'checkbox' );
 
@@ -222,6 +223,9 @@ class Packs {
 				$e[] = "$where: \"id\" is missing or not lowercase letters, digits, - or _.";
 			}
 			$e = array_merge( $e, self::require_bilingual( $q, 'label', $where ) );
+			if ( isset( $q['when'] ) && ( ! is_array( $q['when'] ) || ! $q['when'] || array_keys( $q['when'] ) === range( 0, count( $q['when'] ) - 1 ) ) ) {
+				$e[] = "$where: \"when\" must be an object of earlier answers, such as { \"industry\": [\"food\"] }.";
+			}
 			if ( empty( $q['options'] ) || ! is_array( $q['options'] ) ) {
 				$e[] = "$where: \"options\" must be a non-empty list.";
 			}

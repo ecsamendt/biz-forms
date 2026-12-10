@@ -105,6 +105,39 @@
                             "es": "En las zonas sin ciudad (unincorporated), el condado solo pide licencia para ciertos tipos de negocio. La página del condado tiene la lista.",
                             "en": "In unincorporated areas, the county requires a license only for certain types of business. The county page has the list."
                         }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Los Ángeles, Salud Ambiental",
+                            "en": "LA County Public Health, Environmental Health"
+                        },
+                        "url": "https://admin.publichealth.lacounty.gov/eh/business/food-businesses.htm",
+                        "note": {
+                            "es": "Revisión de planos: (626) 430-5560. Camiones y carritos: (626) 430-5500.",
+                            "en": "Plan check: (626) 430-5560. Trucks and carts: (626) 430-5500."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Los Ángeles, Salud Ambiental",
+                            "en": "LA County Public Health, Environmental Health"
+                        },
+                        "url": "https://admin.publichealth.lacounty.gov/eh/business/food-businesses.htm",
+                        "note": {
+                            "es": "Clase A: $118. Clase B: $292 al año (tarifas 2026-2027). La Clase A se puede registrar en línea.",
+                            "en": "Class A: $118. Class B: $292 a year (2026-2027 fees). Class A can register online."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Los Ángeles, Salud Ambiental",
+                            "en": "LA County Public Health, Environmental Health"
+                        },
+                        "url": "https://admin.publichealth.lacounty.gov/eh/business/microenterprise-home-kitchen-operation.htm",
+                        "note": {
+                            "es": "Los Ángeles las permite desde 2024. La revisión inicial cuesta $597; hasta el 31 de diciembre de 2026 hay un subsidio que la cubre mientras haya fondos. Teléfono: (626) 430-9855.",
+                            "en": "Los Angeles has allowed them since 2024. The initial review costs $597; until December 31, 2026 a subsidy covers it while funds last. Phone: (626) 430-9855."
+                        }
                     }
                 },
                 "cities": [
@@ -733,6 +766,39 @@
                                     "en": "City of Long Beach"
                                 },
                                 "url": "https://www.longbeach.gov/finance/business-info/business-licenses/business-licenses/"
+                            },
+                            "ca-food-facility": {
+                                "name": {
+                                    "es": "Ciudad de Long Beach, Salud Ambiental",
+                                    "en": "City of Long Beach, Environmental Health"
+                                },
+                                "url": "https://www.longbeach.gov/health/inspections-and-reporting/inspections/environmental-health-bureau/",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
+                            },
+                            "ca-cottage-food": {
+                                "name": {
+                                    "es": "Ciudad de Long Beach, Salud Ambiental",
+                                    "en": "City of Long Beach, Environmental Health"
+                                },
+                                "url": "https://www.longbeach.gov/health/inspections-and-reporting/inspections/environmental-health-bureau/",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
+                            },
+                            "ca-mehko": {
+                                "name": {
+                                    "es": "Ciudad de Long Beach, Salud Ambiental",
+                                    "en": "City of Long Beach, Environmental Health"
+                                },
+                                "url": "https://www.longbeach.gov/health/inspections-and-reporting/inspections/environmental-health-bureau/",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
                             }
                         }
                     },
@@ -906,6 +972,39 @@
                                     "en": "City of Pasadena"
                                 },
                                 "url": "https://www.cityofpasadena.net/finance/licenses/business-licenses/"
+                            },
+                            "ca-food-facility": {
+                                "name": {
+                                    "es": "Ciudad de Pasadena, Salud Ambiental",
+                                    "en": "City of Pasadena, Environmental Health"
+                                },
+                                "url": "https://www.cityofpasadena.net/public-health/environmental-health/",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
+                            },
+                            "ca-cottage-food": {
+                                "name": {
+                                    "es": "Ciudad de Pasadena, Salud Ambiental",
+                                    "en": "City of Pasadena, Environmental Health"
+                                },
+                                "url": "https://www.cityofpasadena.net/public-health/environmental-health/",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
+                            },
+                            "ca-mehko": {
+                                "name": {
+                                    "es": "Ciudad de Pasadena, Salud Ambiental",
+                                    "en": "City of Pasadena, Environmental Health"
+                                },
+                                "url": "https://www.cityofpasadena.net/public-health/environmental-health/",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
                             }
                         }
                     },
@@ -1200,6 +1299,39 @@
                                     "en": "City of Vernon"
                                 },
                                 "url": "https://www.cityofvernonca.gov/how-do-i/fill-out-a/business-license"
+                            },
+                            "ca-food-facility": {
+                                "name": {
+                                    "es": "Ciudad de Vernon, Salud y Control Ambiental",
+                                    "en": "City of Vernon, Health and Environmental Control"
+                                },
+                                "url": "https://www.cityofvernonca.gov/government/health-and-environmental-control",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
+                            },
+                            "ca-cottage-food": {
+                                "name": {
+                                    "es": "Ciudad de Vernon, Salud y Control Ambiental",
+                                    "en": "City of Vernon, Health and Environmental Control"
+                                },
+                                "url": "https://www.cityofvernonca.gov/government/health-and-environmental-control",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
+                            },
+                            "ca-mehko": {
+                                "name": {
+                                    "es": "Ciudad de Vernon, Salud y Control Ambiental",
+                                    "en": "City of Vernon, Health and Environmental Control"
+                                },
+                                "url": "https://www.cityofvernonca.gov/government/health-and-environmental-control",
+                                "note": {
+                                    "es": "Esta ciudad tiene su propio departamento de salud. Los permisos de salud del condado no sirven aquí.",
+                                    "en": "This city has its own health department. County health permits are not valid here."
+                                }
                             }
                         }
                     },
@@ -1327,6 +1459,39 @@
                         "note": {
                             "es": "En las zonas sin ciudad (unincorporated), el condado solo pide licencia para ciertos tipos de negocio.",
                             "en": "In unincorporated areas, the county requires a license only for certain types of business."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Agencia de Salud del Condado de Orange, Salud Ambiental",
+                            "en": "OC Health Care Agency, Environmental Health"
+                        },
+                        "url": "https://www.ochealthinfo.com/services-programs/environmental-health/plan-check",
+                        "note": {
+                            "es": "La revisión de planos se entrega en línea. El permiso de salud se da en la inspección final.",
+                            "en": "Plans are submitted online. The health permit is issued at the final inspection."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Agencia de Salud del Condado de Orange, Salud Ambiental",
+                            "en": "OC Health Care Agency, Environmental Health"
+                        },
+                        "url": "https://www.ochealthinfo.com/services-programs/environmental-health/food-safety-programs/cottage-food",
+                        "note": {
+                            "es": "Vea en esa página la solicitud y las tarifas de Clase A y Clase B.",
+                            "en": "See that page for the application and the Class A and Class B fees."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Agencia de Salud del Condado de Orange, Salud Ambiental",
+                            "en": "OC Health Care Agency, Environmental Health"
+                        },
+                        "url": "https://www.ochealthinfo.com/services-programs/environmental-health/plan-check",
+                        "note": {
+                            "es": "Pregunte a la oficina si se permiten donde usted vive.",
+                            "en": "Ask the office whether they are allowed where you live."
                         }
                     }
                 },
@@ -1813,6 +1978,39 @@
                             "es": "En las zonas sin ciudad (unincorporated), el condado no da licencia general, pero pide un registro de negocio (Business Registration) por las reglas de agua de lluvia (stormwater).",
                             "en": "In unincorporated areas, the county has no general license, but requires a Business Registration under its stormwater rules."
                         }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Salud Ambiental del Condado de Riverside",
+                            "en": "Riverside County Environmental Health"
+                        },
+                        "url": "https://rivcoeh.org/plan-check",
+                        "note": {
+                            "es": "Teléfono: (888) 722-4234.",
+                            "en": "Phone: (888) 722-4234."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Salud Ambiental del Condado de Riverside",
+                            "en": "Riverside County Environmental Health"
+                        },
+                        "url": "https://rivcoeh.org/cottage-food-operations",
+                        "note": {
+                            "es": "Clase A: $205. Clase B: $394 (formulario de 2025; confirme antes de pagar). La revisión puede tardar hasta 20 días hábiles.",
+                            "en": "Class A: $205. Class B: $394 (2025 form; confirm before paying). The review can take up to 20 business days."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Salud Ambiental del Condado de Riverside",
+                            "en": "Riverside County Environmental Health"
+                        },
+                        "url": "https://rivcoeh.org/home-based-kitchens",
+                        "note": {
+                            "es": "Riverside las permite; ahí se llaman MHKO. La página tiene una guía en español.",
+                            "en": "Riverside allows them; there they are called MHKO. The page has a guide in Spanish."
+                        }
                     }
                 },
                 "cities": [
@@ -2203,6 +2401,39 @@
                         "note": {
                             "es": "En las zonas sin ciudad (unincorporated), el condado ya no da licencia general de negocio. Algunos tipos de negocio necesitan licencia o permiso del condado.",
                             "en": "In unincorporated areas, the county no longer issues a general business license. Some types of business need a county license or permit."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Servicios de Salud Ambiental del Condado de San Bernardino",
+                            "en": "San Bernardino County Environmental Health Services"
+                        },
+                        "url": "https://ehs.sbcounty.gov/programs/food-facilities/",
+                        "note": {
+                            "es": "Pide 3 juegos de planos dentro de una ciudad y 5 fuera de una ciudad. San Bernardino pide su propia tarjeta de manipulador de alimentos.",
+                            "en": "It asks for 3 sets of plans inside a city and 5 outside a city. San Bernardino requires its own food handler card."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Servicios de Salud Ambiental del Condado de San Bernardino",
+                            "en": "San Bernardino County Environmental Health Services"
+                        },
+                        "url": "https://ehs.sbcounty.gov/programs/food-facilities/",
+                        "note": {
+                            "es": "En esa página está la solicitud y una guía en español (\"¿Puedo preparar comida en la casa?\").",
+                            "en": "That page has the application and a guide in Spanish (\"Can I prepare food at home?\")."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Servicios de Salud Ambiental del Condado de San Bernardino",
+                            "en": "San Bernardino County Environmental Health Services"
+                        },
+                        "url": "https://ehs.sbcounty.gov/programs/food-facilities/",
+                        "note": {
+                            "es": "Pregunte a la oficina si se permiten donde usted vive.",
+                            "en": "Ask the office whether they are allowed where you live."
                         }
                     }
                 },
@@ -2809,11 +3040,128 @@
                     "flag": "industry"
                 }
             ]
+        },
+        {
+            "id": "food_type",
+            "when": {
+                "industry": [
+                    "food"
+                ]
+            },
+            "label": {
+                "es": "¿Dónde va a preparar o vender la comida?",
+                "en": "Where will you prepare or sell the food?"
+            },
+            "brief": {
+                "es": "Cada tipo de negocio de comida tiene su propio permiso de salud.",
+                "en": "Each kind of food business has its own health permit."
+            },
+            "options": [
+                {
+                    "value": "restaurant",
+                    "label": {
+                        "es": "En un local: restaurante, cafetería, panadería o tienda",
+                        "en": "At a location: restaurant, café, bakery or store"
+                    }
+                },
+                {
+                    "value": "mobile",
+                    "label": {
+                        "es": "En un camión de comida, carrito o puesto",
+                        "en": "From a food truck, cart or stand"
+                    }
+                },
+                {
+                    "value": "cottage",
+                    "label": {
+                        "es": "En mi casa: productos que no necesitan refrigeración, como pan, galletas, dulces o mermeladas",
+                        "en": "At home: products that need no refrigeration, such as bread, cookies, candy or jam"
+                    }
+                },
+                {
+                    "value": "home_meals",
+                    "label": {
+                        "es": "En mi casa: comidas preparadas, como platillos o tamales",
+                        "en": "At home: prepared meals, such as plates or tamales"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "beauty_role",
+            "when": {
+                "industry": [
+                    "cosmetology"
+                ]
+            },
+            "label": {
+                "es": "¿Dónde va a trabajar?",
+                "en": "Where will you work?"
+            },
+            "brief": {
+                "es": "El salón necesita su propia licencia, aparte de la licencia de cada persona que trabaja ahí.",
+                "en": "The salon needs its own license, separate from the license of each person who works there."
+            },
+            "options": [
+                {
+                    "value": "own_shop",
+                    "label": {
+                        "es": "En mi propio salón o barbería (ya lo tengo o lo voy a abrir)",
+                        "en": "In my own salon or barbershop (I have one or will open one)"
+                    }
+                },
+                {
+                    "value": "booth",
+                    "label": {
+                        "es": "En el salón de otra persona (rento una silla o soy empleado)",
+                        "en": "In someone else's salon (I rent a chair or am an employee)"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "contract_size",
+            "when": {
+                "industry": [
+                    "contracting"
+                ]
+            },
+            "label": {
+                "es": "¿Alguno de sus trabajos cuesta $1,000 o más?",
+                "en": "Do any of your jobs cost $1,000 or more?"
+            },
+            "brief": {
+                "es": "Cuente la mano de obra y los materiales juntos, por todo el trabajo.",
+                "en": "Count labor and materials together, for the whole job."
+            },
+            "options": [
+                {
+                    "value": "over",
+                    "label": {
+                        "es": "Sí, algunos cuestan $1,000 o más",
+                        "en": "Yes, some cost $1,000 or more"
+                    }
+                },
+                {
+                    "value": "under",
+                    "label": {
+                        "es": "No, todos cuestan menos de $1,000",
+                        "en": "No, all cost less than $1,000"
+                    }
+                },
+                {
+                    "value": "unsure",
+                    "label": {
+                        "es": "No estoy seguro",
+                        "en": "I'm not sure"
+                    }
+                }
+            ]
         }
     ],
     "industry_notice": {
-        "es": "Su tipo de negocio puede necesitar una licencia especial del estado o del condado. Esta herramienta todavía no la cubre. Búsquela en CalGold, el buscador de permisos de California, con su ciudad y su tipo de negocio.",
-        "en": "Your kind of business may need a special state or county license. This tool does not cover it yet. Look it up in CalGold, California's permit finder, with your city and business type."
+        "es": "Agregamos a su lista la licencia principal de su tipo de negocio. Su ciudad o condado puede pedir otros permisos (por ejemplo, de bomberos o de construcción). Búsquelos en CalGold, el buscador de permisos de California.",
+        "en": "We added your kind of business's main license to your list. Your city or county may require other permits (for example, fire or building permits). Look them up in CalGold, California's permit finder."
     },
     "field_sets": {
         "core": [
@@ -6057,6 +6405,1478 @@
                 {
                     "es": "Recuerde: la LLC debe pagar por lo menos $800 al año a la Junta de Impuestos de California (Franchise Tax Board).",
                     "en": "Remember: the LLC owes at least $800 a year to the California Franchise Tax Board."
+                }
+            ]
+        },
+        {
+            "id": "ca-food-facility",
+            "order": 6,
+            "name": {
+                "es": "Permiso de salud para negocio de comida",
+                "en": "Health permit for a food business"
+            },
+            "agency": {
+                "es": "Departamento de salud ambiental de su condado (o de su ciudad, en algunas ciudades)",
+                "en": "Your county's environmental health department (or your city's, in some cities)"
+            },
+            "method": "mail",
+            "output": "copy_sheet",
+            "file_name": "Permiso-de-salud",
+            "county_specific": true,
+            "fee": {
+                "es": "Varía según el condado y el tipo de comida. La revisión de planos y el permiso de cada año se pagan aparte.",
+                "en": "Varies by county and kind of food. The plan review and the yearly permit are paid separately."
+            },
+            "summary": {
+                "es": "Todo local o vehículo que prepara o vende comida necesita un permiso del departamento de salud local. Primero se revisan los planos, luego hay una inspección. Esta hoja junta los datos que piden las solicitudes.",
+                "en": "Every place or vehicle that prepares or sells food needs a permit from the local health department. The plans are reviewed first, then there is an inspection. This sheet gathers the information the applications ask for."
+            },
+            "warning": {
+                "es": "No compre equipo ni empiece a construir hasta que el departamento de salud autorice sus planos.",
+                "en": "Don't buy equipment or start building until the health department signs off on your plans."
+            },
+            "when": {
+                "industry": [
+                    "food"
+                ],
+                "food_type": [
+                    "restaurant",
+                    "mobile"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "contact"
+            ],
+            "screens_verified": false,
+            "fields": [
+                {
+                    "id": "food_menu",
+                    "type": "textarea",
+                    "required": true,
+                    "maxlength": 400,
+                    "label": {
+                        "es": "¿Qué comida y bebidas va a vender?",
+                        "en": "What food and drinks will you sell?"
+                    },
+                    "brief": {
+                        "es": "Escriba su menú o una lista de los platillos. El condado lo usa para saber qué equipo necesita.",
+                        "en": "Write your menu or a list of the dishes. The county uses it to decide what equipment you need."
+                    },
+                    "expanded": {
+                        "es": "Si va a cocinar carne, pollo o mariscos crudos, dígalo. Eso cambia el tipo de permiso y la tarifa.",
+                        "en": "If you will cook raw meat, poultry or seafood, say so. That changes the permit type and the fee."
+                    },
+                    "official_text": "Menu / Proposed Food Items",
+                    "official_text_es": "Menú / comida que va a vender",
+                    "example": "Tacos de asada y pastor, quesadillas, aguas frescas"
+                }
+            ],
+            "sheet": [
+                {
+                    "section": {
+                        "es": "El negocio",
+                        "en": "The business"
+                    },
+                    "rows": [
+                        {
+                            "label": "Business / Facility Name",
+                            "label_es": "Nombre del negocio",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Type of Facility",
+                            "label_es": "Tipo de negocio",
+                            "value": {
+                                "es": "Restaurant / Retail Food Facility",
+                                "en": "Restaurant / Retail Food Facility"
+                            },
+                            "when": {
+                                "food_type": [
+                                    "restaurant"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Type of Facility",
+                            "label_es": "Tipo de negocio",
+                            "value": {
+                                "es": "Mobile Food Facility",
+                                "en": "Mobile Food Facility"
+                            },
+                            "note": {
+                                "es": "Un camión, remolque o carrito. Algunos condados tienen otra solicitud para carritos pequeños (Compact Mobile Food Operation).",
+                                "en": "A truck, trailer or cart. Some counties have a separate application for small carts (Compact Mobile Food Operation)."
+                            },
+                            "when": {
+                                "food_type": [
+                                    "mobile"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Facility Address",
+                            "label_es": "Dirección del local",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "when": {
+                                "food_type": [
+                                    "restaurant"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Phone",
+                            "label_es": "Teléfono",
+                            "template": "{phone}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Dueño",
+                        "en": "Owner"
+                    },
+                    "rows": [
+                        {
+                            "label": "Owner Name",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}"
+                        },
+                        {
+                            "label": "Owner Name",
+                            "label_es": "Nombre del dueño",
+                            "note": {
+                                "es": "Si los dos esposos son dueños, escriban los dos nombres.",
+                                "en": "If both spouses own the business, write both names."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Driver License or ID Number",
+                            "label_es": "Número de licencia de manejar o identificación",
+                            "sensitive": true
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Comida y equipo",
+                        "en": "Food and equipment"
+                    },
+                    "rows": [
+                        {
+                            "label": "Menu",
+                            "label_es": "Menú",
+                            "template": "{food_menu}"
+                        },
+                        {
+                            "label": "Plans",
+                            "label_es": "Planos",
+                            "note": {
+                                "es": "Dibujos del local que muestran la cocina, los fregaderos, el equipo y los materiales de pisos, paredes y techos. Pregunte a su oficina cuántas copias pide.",
+                                "en": "Drawings of the place showing the kitchen, sinks, equipment, and floor, wall and ceiling materials. Ask your office how many copies it wants."
+                            },
+                            "when": {
+                                "food_type": [
+                                    "restaurant"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Vehicle Plans / Equipment",
+                            "label_es": "Planos del vehículo y equipo",
+                            "note": {
+                                "es": "Dibujos o fotos del camión o carrito con el equipo, los fregaderos y los tanques de agua.",
+                                "en": "Drawings or photos of the truck or cart with the equipment, sinks and water tanks."
+                            },
+                            "when": {
+                                "food_type": [
+                                    "mobile"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Vehicle License Plate and VIN",
+                            "label_es": "Placas y número de serie (VIN)",
+                            "note": {
+                                "es": "Escríbalos usted, como aparecen en el registro del vehículo.",
+                                "en": "Type them yourself, as they appear on the vehicle registration."
+                            },
+                            "when": {
+                                "food_type": [
+                                    "mobile"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Commissary Name and Address",
+                            "label_es": "Nombre y dirección de la comisaría (commissary)",
+                            "note": {
+                                "es": "El lugar con permiso donde guarda, limpia y surte su vehículo cada día. Necesita un contrato con ese lugar.",
+                                "en": "The permitted place where you store, clean and stock your vehicle each day. You need a contract with that place."
+                            },
+                            "when": {
+                                "food_type": [
+                                    "mobile"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Hours of Operation",
+                            "label_es": "Horario",
+                            "note": {
+                                "es": "Los días y las horas en que va a abrir.",
+                                "en": "The days and hours you will be open."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Entregue los planos y pague la revisión (plan check). Espere la autorización antes de construir, remodelar o comprar equipo.",
+                    "en": "Turn in the plans and pay for the review (plan check). Wait for sign-off before building, remodeling or buying equipment."
+                },
+                {
+                    "es": "Cuando todo esté listo, pida la inspección final. Después le dan el permiso de salud. Póngalo a la vista.",
+                    "en": "When everything is ready, ask for the final inspection. Then you get the health permit. Display it."
+                },
+                {
+                    "es": "Si prepara o sirve comida sin empaque que necesita refrigeración o calor, por lo menos una persona del negocio necesita el certificado de gerente de alimentos (Food Protection Manager).",
+                    "en": "If you prepare or serve unpackaged food that needs refrigeration or heat, at least one person in the business needs the Food Protection Manager certificate."
+                },
+                {
+                    "es": "Cada persona que prepara o sirve comida necesita su tarjeta de manipulador de alimentos (food handler card) dentro de 30 días de empezar.",
+                    "en": "Each person who prepares or serves food needs a food handler card within 30 days of starting."
+                },
+                {
+                    "es": "El permiso se paga cada año. Su ciudad también puede pedir otros permisos, por ejemplo para vender en la calle.",
+                    "en": "The permit is paid every year. Your city may also require other permits, for example to sell on the street."
+                }
+            ]
+        },
+        {
+            "id": "ca-cottage-food",
+            "order": 6,
+            "name": {
+                "es": "Registro de comida hecha en casa (Cottage Food Operation)",
+                "en": "Cottage Food Operation registration"
+            },
+            "agency": {
+                "es": "Departamento de salud ambiental de su condado (o de su ciudad, en algunas ciudades)",
+                "en": "Your county's environmental health department (or your city's, in some cities)"
+            },
+            "method": "mail",
+            "output": "copy_sheet",
+            "file_name": "Comida-hecha-en-casa",
+            "county_specific": true,
+            "fee": {
+                "es": "Varía por condado. La Clase A cuesta menos que la Clase B.",
+                "en": "Varies by county. Class A costs less than Class B."
+            },
+            "summary": {
+                "es": "Le permite hacer en su cocina productos de la lista oficial del estado (como pan, galletas, dulces o mermeladas) y venderlos. Esta hoja junta los datos que pide la solicitud del condado.",
+                "en": "Lets you make products on the state's official list (such as bread, cookies, candy or jam) in your kitchen and sell them. This sheet gathers what the county application asks for."
+            },
+            "when": {
+                "industry": [
+                    "food"
+                ],
+                "food_type": [
+                    "cottage"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "contact"
+            ],
+            "screens_verified": false,
+            "fields": [
+                {
+                    "id": "cfo_class",
+                    "type": "choice",
+                    "required": true,
+                    "label": {
+                        "es": "¿Cómo va a vender sus productos?",
+                        "en": "How will you sell your products?"
+                    },
+                    "brief": {
+                        "es": "Clase A: solo directo al cliente (en su casa, en eventos o mercados). Clase B: también a través de tiendas, cafés o restaurantes con permiso.",
+                        "en": "Class A: only directly to the customer (at home, at events or markets). Class B: also through permitted stores, cafés or restaurants."
+                    },
+                    "expanded": {
+                        "es": "La Clase B cuesta más y recibe una inspección cada año. La Clase A llena una lista de revisión propia.",
+                        "en": "Class B costs more and gets an inspection every year. Class A fills out a self-check list."
+                    },
+                    "official_text": "Class A (Registration) / Class B (Permit)",
+                    "official_text_es": "Clase A (registro) / Clase B (permiso)",
+                    "options": [
+                        {
+                            "value": "a",
+                            "label": {
+                                "es": "Clase A: solo directo al cliente",
+                                "en": "Class A: only directly to the customer"
+                            },
+                            "en": "Class A (Registration)"
+                        },
+                        {
+                            "value": "b",
+                            "label": {
+                                "es": "Clase B: también a través de tiendas o restaurantes",
+                                "en": "Class B: also through stores or restaurants"
+                            },
+                            "en": "Class B (Permit)"
+                        }
+                    ]
+                },
+                {
+                    "id": "cfo_products",
+                    "type": "textarea",
+                    "required": true,
+                    "maxlength": 300,
+                    "label": {
+                        "es": "¿Qué productos va a hacer?",
+                        "en": "What products will you make?"
+                    },
+                    "brief": {
+                        "es": "Solo productos de la lista oficial del estado (Approved Cottage Foods). Escríbalos como aparecen en esa lista.",
+                        "en": "Only products on the state's official list (Approved Cottage Foods). Write them as they appear on that list."
+                    },
+                    "expanded": {
+                        "es": "Ningún producto puede necesitar refrigeración. Si el suyo no está en la lista, su condado le explica cómo pedir que lo agreguen.",
+                        "en": "No product may need refrigeration. If yours isn't on the list, your county explains how to ask for it to be added."
+                    },
+                    "official_text": "Cottage Food Products",
+                    "official_text_es": "Productos que va a hacer",
+                    "example": "Pan dulce, galletas, dulces de tamarindo"
+                }
+            ],
+            "sheet": [
+                {
+                    "section": {
+                        "es": "La operación",
+                        "en": "The operation"
+                    },
+                    "rows": [
+                        {
+                            "label": "Operation / Business Name",
+                            "label_es": "Nombre del negocio",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Operator Name",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}"
+                        },
+                        {
+                            "label": "Operation Address (your home)",
+                            "label_es": "Dirección de la operación (su casa)",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Debe ser la casa donde vive y donde cocina.",
+                                "en": "It must be the home where you live and cook."
+                            }
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Phone",
+                            "label_es": "Teléfono",
+                            "template": "{phone}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Tipo y productos",
+                        "en": "Type and products"
+                    },
+                    "rows": [
+                        {
+                            "label": "Type of Operation",
+                            "label_es": "Tipo",
+                            "template": "{cfo_class}"
+                        },
+                        {
+                            "label": "Products",
+                            "label_es": "Productos",
+                            "template": "{cfo_products}"
+                        },
+                        {
+                            "label": "Product Labels",
+                            "label_es": "Etiquetas",
+                            "note": {
+                                "es": "Muchos condados piden una copia de la etiqueta de cada producto. Debe decir \"Made in a Home Kitchen\" y los ingredientes.",
+                                "en": "Many counties ask for a copy of each product's label. It must say \"Made in a Home Kitchen\" and list the ingredients."
+                            }
+                        },
+                        {
+                            "label": "Food Processor Course Certificate",
+                            "label_es": "Certificado del curso de alimentos",
+                            "note": {
+                                "es": "Si ya tomó el curso del estado para preparar alimentos, ponga la fecha. Si no, tiene 3 meses después de registrarse.",
+                                "en": "If you already took the state food processor course, give the date. If not, you have 3 months after registering."
+                            }
+                        },
+                        {
+                            "label": "Self-Certification Checklist",
+                            "label_es": "Lista de revisión propia",
+                            "note": {
+                                "es": "La Clase A llena y firma esta lista sobre su cocina.",
+                                "en": "Class A fills out and signs this checklist about the kitchen."
+                            },
+                            "when": {
+                                "cfo_class": [
+                                    "a"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Mande la solicitud con el pago a la oficina de su condado. La Clase B espera una inspección antes de recibir el permiso.",
+                    "en": "Send the application with the fee to your county office. Class B waits for an inspection before getting the permit."
+                },
+                {
+                    "es": "Ponga en cada producto una etiqueta con \"Made in a Home Kitchen\", el nombre del producto, los ingredientes y su número de registro.",
+                    "en": "Put a label on each product with \"Made in a Home Kitchen\", the product name, ingredients and your registration number."
+                },
+                {
+                    "es": "Hay un límite de ventas al año que el estado ajusta cada año. Su oficina le dice la cantidad.",
+                    "en": "There is a yearly sales limit that the state adjusts every year. Your office tells you the amount."
+                },
+                {
+                    "es": "El registro o permiso se renueva cada año.",
+                    "en": "The registration or permit is renewed every year."
+                }
+            ]
+        },
+        {
+            "id": "ca-mehko",
+            "order": 6,
+            "name": {
+                "es": "Permiso de cocina en casa para comidas (MEHKO)",
+                "en": "Home kitchen permit for meals (MEHKO)"
+            },
+            "agency": {
+                "es": "Departamento de salud ambiental de su condado (o de su ciudad, en algunas ciudades)",
+                "en": "Your county's environmental health department (or your city's, in some cities)"
+            },
+            "method": "info",
+            "county_specific": true,
+            "summary": {
+                "es": "Una cocina micro-empresarial en casa (MEHKO) le permite vender comidas preparadas desde su casa, como un pequeño restaurante. Solo se permite donde el condado o la ciudad lo autorizó.",
+                "en": "A microenterprise home kitchen operation (MEHKO) lets you sell prepared meals from your home, like a small restaurant. It is only allowed where the county or city has authorized it."
+            },
+            "when": {
+                "industry": [
+                    "food"
+                ],
+                "food_type": [
+                    "home_meals"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Hay límites: por ejemplo, en Los Ángeles son 30 comidas al día, 90 a la semana y $100,000 de ventas al año.",
+                    "en": "There are limits: for example, in Los Angeles it is 30 meals a day, 90 a week and $100,000 in sales a year."
+                },
+                {
+                    "es": "Su cocina recibe una inspección antes del permiso.",
+                    "en": "Your kitchen is inspected before the permit is issued."
+                },
+                {
+                    "es": "Necesita el certificado de gerente de alimentos (Food Protection Manager), y quien le ayude necesita su tarjeta de manipulador de alimentos.",
+                    "en": "You need the Food Protection Manager certificate, and anyone who helps you needs a food handler card."
+                },
+                {
+                    "es": "Solo se permite una por casa, y no puede ser también un registro de comida hecha en casa (Cottage Food).",
+                    "en": "Only one is allowed per home, and it can't also be a Cottage Food Operation."
+                }
+            ]
+        },
+        {
+            "id": "ca-bbc-personal",
+            "order": 7,
+            "name": {
+                "es": "Licencia personal de belleza (cosmetología, barbería, uñas o piel)",
+                "en": "Personal beauty license (cosmetology, barbering, nails or skin care)"
+            },
+            "agency": {
+                "es": "Junta de Barbería y Cosmetología de California (BBC)",
+                "en": "California Board of Barbering and Cosmetology (BBC)"
+            },
+            "method": "info",
+            "url": "https://www.barbercosmo.ca.gov/applicants/index.shtml",
+            "summary": {
+                "es": "Cada persona que corta o peina cabello, arregla uñas o trata la piel por pago necesita su propia licencia de la Junta, además de la licencia del salón.",
+                "en": "Each person who cuts or styles hair, does nails or treats skin for pay needs their own Board license, in addition to the salon's license."
+            },
+            "when": {
+                "industry": [
+                    "cosmetology"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Para obtenerla se necesitan horas de escuela o de aprendiz y un examen escrito.",
+                    "en": "It requires school or apprenticeship hours and a written exam."
+                },
+                {
+                    "es": "El examen se puede tomar en español, y la Junta tiene las solicitudes del examen en español.",
+                    "en": "The exam can be taken in Spanish, and the Board has the exam applications in Spanish."
+                },
+                {
+                    "es": "La Junta acepta el número ITIN en lugar del Seguro Social.",
+                    "en": "The Board accepts an ITIN instead of a Social Security number."
+                },
+                {
+                    "es": "Si ya tiene licencia, revise que esté vigente. Póngala a la vista donde trabaja.",
+                    "en": "If you already have a license, check that it is current. Display it where you work."
+                }
+            ]
+        },
+        {
+            "id": "ca-bbc-establishment",
+            "order": 7,
+            "name": {
+                "es": "Licencia del salón o barbería (Establishment License)",
+                "en": "Salon or barbershop license (Establishment License)"
+            },
+            "agency": {
+                "es": "Junta de Barbería y Cosmetología de California (BBC)",
+                "en": "California Board of Barbering and Cosmetology (BBC)"
+            },
+            "method": "mail",
+            "output": "copy_sheet",
+            "file_name": "Licencia-del-salon",
+            "url": "https://www.barbercosmo.ca.gov/applicants/index.shtml",
+            "fee": {
+                "es": "$50 (no se devuelve).",
+                "en": "$50 (nonrefundable)."
+            },
+            "deadline": {
+                "es": "Antes de abrir. El salón no puede atender clientes sin esta licencia.",
+                "en": "Before you open. The salon can't serve clients without this license."
+            },
+            "summary": {
+                "es": "Todo local donde se hace trabajo de belleza necesita su propia licencia de la Junta. Se pide con un formulario en papel (Application for Establishment License). Esta hoja le dice qué escribir.",
+                "en": "Every place where beauty work is done needs its own Board license. You apply with a paper form (Application for Establishment License). This sheet tells you what to write."
+            },
+            "when": {
+                "industry": [
+                    "cosmetology"
+                ],
+                "beauty_role": [
+                    "own_shop"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "contact"
+            ],
+            "screens_verified": true,
+            "fields": [
+                {
+                    "id": "est_in_home",
+                    "type": "choice",
+                    "required": true,
+                    "group": "est_questions",
+                    "group_title": {
+                        "es": "Sobre el local",
+                        "en": "About the location"
+                    },
+                    "label": {
+                        "es": "¿El salón está en una casa?",
+                        "en": "Is the salon in a home?"
+                    },
+                    "brief": {
+                        "es": "Por ejemplo, un cuarto o garaje de una casa.",
+                        "en": "For example, a room or garage of a house."
+                    },
+                    "official_text": "Is this establishment in a home?",
+                    "options": [
+                        {
+                            "value": "yes",
+                            "label": {
+                                "es": "Sí",
+                                "en": "Yes"
+                            },
+                            "en": "Yes"
+                        },
+                        {
+                            "value": "no",
+                            "label": {
+                                "es": "No",
+                                "en": "No"
+                            },
+                            "en": "No"
+                        }
+                    ]
+                },
+                {
+                    "id": "est_inside",
+                    "type": "choice",
+                    "required": true,
+                    "group": "est_questions",
+                    "group_title": {
+                        "es": "Sobre el local",
+                        "en": "About the location"
+                    },
+                    "label": {
+                        "es": "¿El salón está dentro de otro negocio?",
+                        "en": "Is the salon inside another business?"
+                    },
+                    "brief": {
+                        "es": "Por ejemplo, dentro de una tienda o un gimnasio.",
+                        "en": "For example, inside a store or a gym."
+                    },
+                    "official_text": "Are you located inside of another business?",
+                    "options": [
+                        {
+                            "value": "yes",
+                            "label": {
+                                "es": "Sí",
+                                "en": "Yes"
+                            },
+                            "en": "Yes"
+                        },
+                        {
+                            "value": "no",
+                            "label": {
+                                "es": "No",
+                                "en": "No"
+                            },
+                            "en": "No"
+                        }
+                    ]
+                },
+                {
+                    "id": "est_takeover",
+                    "type": "choice",
+                    "required": true,
+                    "group": "est_questions",
+                    "group_title": {
+                        "es": "Sobre el local",
+                        "en": "About the location"
+                    },
+                    "label": {
+                        "es": "¿Está comprando o tomando un salón que ya existe?",
+                        "en": "Are you buying or taking over an existing salon?"
+                    },
+                    "brief": {
+                        "es": "Conteste sí si el local ya tenía licencia con otro dueño.",
+                        "en": "Answer yes if the location already had a license under another owner."
+                    },
+                    "official_text": "Are you taking over/buying an existing establishment?",
+                    "options": [
+                        {
+                            "value": "yes",
+                            "label": {
+                                "es": "Sí",
+                                "en": "Yes"
+                            },
+                            "en": "Yes"
+                        },
+                        {
+                            "value": "no",
+                            "label": {
+                                "es": "No",
+                                "en": "No"
+                            },
+                            "en": "No"
+                        }
+                    ]
+                },
+                {
+                    "id": "est_open_date",
+                    "type": "date",
+                    "required": true,
+                    "label": {
+                        "es": "¿Qué día piensa abrir?",
+                        "en": "What day do you plan to open?"
+                    },
+                    "brief": {
+                        "es": "Una fecha aproximada está bien.",
+                        "en": "An approximate date is fine."
+                    },
+                    "official_text": "Date you plan to open",
+                    "official_text_es": "Fecha en que piensa abrir"
+                }
+            ],
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Sección A: datos del salón",
+                        "en": "Section A: establishment information"
+                    },
+                    "rows": [
+                        {
+                            "label": "Establishment Name",
+                            "label_es": "Nombre del salón",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Name (Last, First, Middle)",
+                            "label_es": "Nombre del dueño (apellido, nombre, segundo nombre)",
+                            "template": "{reg1_last}, {reg1_first} {reg1_middle}"
+                        },
+                        {
+                            "label": "Physical Address",
+                            "label_es": "Dirección del salón",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}"
+                        },
+                        {
+                            "label": "Mailing Address (if different)",
+                            "label_es": "Dirección postal (si es otra)",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Telephone Number",
+                            "label_es": "Teléfono",
+                            "template": "{phone}"
+                        },
+                        {
+                            "label": "Email Address (optional)",
+                            "label_es": "Correo electrónico (opcional)",
+                            "note": {
+                                "es": "Opcional. Escríbalo usted si quiere.",
+                                "en": "Optional. Type it yourself if you want."
+                            }
+                        },
+                        {
+                            "label": "Name of Contact Person for this Application",
+                            "label_es": "Persona de contacto para esta solicitud",
+                            "template": "{reg1_first} {reg1_last}",
+                            "note": {
+                                "es": "Usted u otra persona que pueda contestar preguntas sobre la solicitud, con su teléfono.",
+                                "en": "You or someone else who can answer questions about the application, with their phone."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Sección B: preguntas sobre el local",
+                        "en": "Section B: questions about the location"
+                    },
+                    "rows": [
+                        {
+                            "label": "Is this establishment in a home?",
+                            "label_es": "¿El salón está en una casa?",
+                            "template": "{est_in_home}"
+                        },
+                        {
+                            "label": "Are you changing the location of an establishment that you own?",
+                            "label_es": "¿Está cambiando de lugar un salón que ya tiene?",
+                            "note": {
+                                "es": "Conteste usted. Si es sí, escriba el número de licencia de ese salón.",
+                                "en": "Answer it yourself. If yes, write that salon's license number."
+                            }
+                        },
+                        {
+                            "label": "Are you taking over/buying an existing establishment?",
+                            "label_es": "¿Está comprando o tomando un salón que ya existe?",
+                            "template": "{est_takeover}"
+                        },
+                        {
+                            "label": "Previous establishment license number",
+                            "label_es": "Número de licencia anterior del salón",
+                            "note": {
+                                "es": "El dueño anterior también manda a la Junta su propio aviso de cierre.",
+                                "en": "The previous owner also sends the Board their own closure notice."
+                            },
+                            "when": {
+                                "est_takeover": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Are you located inside of another business?",
+                            "label_es": "¿Está dentro de otro negocio?",
+                            "template": "{est_inside}"
+                        },
+                        {
+                            "label": "Date you plan to open",
+                            "label_es": "Fecha en que piensa abrir",
+                            "template": "{est_open_date}"
+                        },
+                        {
+                            "label": "Preferred Language",
+                            "label_es": "Idioma preferido",
+                            "value": {
+                                "es": "Spanish",
+                                "en": "Spanish"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Sección C: certificación",
+                        "en": "Section C: certification"
+                    },
+                    "rows": [
+                        {
+                            "label": "Printed Name, Signature, Date",
+                            "label_es": "Nombre en letra de molde, firma y fecha",
+                            "note": {
+                                "es": "Firme a mano, con tinta.",
+                                "en": "Sign by hand, in ink."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Sección D: tipo de dueño",
+                        "en": "Section D: ownership"
+                    },
+                    "rows": [
+                        {
+                            "label": "Sole Proprietorship / Individual Owner",
+                            "label_es": "Dueño único",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}",
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Partnership",
+                            "label_es": "Sociedad",
+                            "note": {
+                                "es": "El formulario no tiene una opción para esposos. Lea las instrucciones del formulario para ver qué parte les corresponde. La parte de sociedad pide un número EIN.",
+                                "en": "The form has no option for spouses. Read the form's instructions to see which part applies to you. The partnership part asks for an EIN."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Corporation or LLC",
+                            "label_es": "Corporación o LLC",
+                            "template": "{biz_name}",
+                            "note": {
+                                "es": "También pide el número de su LLC del Secretario de Estado y los datos de cada dueño.",
+                                "en": "It also asks for your LLC's Secretary of State number and each owner's information."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Social Security Number or ITIN",
+                            "label_es": "Número de Seguro Social o ITIN",
+                            "sensitive": true,
+                            "note": {
+                                "es": "La Junta acepta el ITIN en lugar del Seguro Social.",
+                                "en": "The Board accepts an ITIN instead of a Social Security number."
+                            }
+                        },
+                        {
+                            "label": "Date of Birth",
+                            "label_es": "Fecha de nacimiento",
+                            "sensitive": true
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Sección E: preguntas 1 a 9",
+                        "en": "Section E: questions 1 to 9"
+                    },
+                    "rows": [
+                        {
+                            "label": "Questions 1–9",
+                            "label_es": "Preguntas 1 a 9",
+                            "note": {
+                                "es": "Preguntas sobre condenas, sanciones, otras licencias, servicio militar y cambio de nombre. Contéstelas usted, con la verdad. El formulario explica qué documentos mandar si contesta que sí.",
+                                "en": "Questions about convictions, discipline, other licenses, military service and name changes. Answer them yourself, truthfully. The form explains what documents to send if you answer yes."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Sección F: firmas",
+                        "en": "Section F: signatures"
+                    },
+                    "rows": [
+                        {
+                            "label": "Signature of each owner",
+                            "label_es": "Firma de cada dueño",
+                            "note": {
+                                "es": "Cada dueño firma y pone la fecha.",
+                                "en": "Each owner signs and dates."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Mande el formulario firmado con el pago de $50 a: Board of Barbering and Cosmetology, P.O. Box 944226, Sacramento, CA 94244-2260.",
+                    "en": "Mail the signed form with the $50 fee to: Board of Barbering and Cosmetology, P.O. Box 944226, Sacramento, CA 94244-2260."
+                },
+                {
+                    "es": "La Junta también publica este formulario en español, para que entienda cada pregunta.",
+                    "en": "The Board also publishes this form in Spanish, so you can understand each question."
+                },
+                {
+                    "es": "Cada persona que trabaje en el salón necesita su propia licencia personal vigente.",
+                    "en": "Each person who works in the salon needs their own current personal license."
+                },
+                {
+                    "es": "Ponga la licencia del salón a la vista. La Junta puede inspeccionar el salón sin avisar.",
+                    "en": "Display the salon license. The Board can inspect the salon without notice."
+                }
+            ]
+        },
+        {
+            "id": "ca-cslb-license",
+            "order": 7,
+            "name": {
+                "es": "Licencia de contratista (CSLB)",
+                "en": "Contractor license (CSLB)"
+            },
+            "agency": {
+                "es": "Junta Estatal de Licencias de Contratistas (CSLB)",
+                "en": "Contractors State License Board (CSLB)"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "Licencia-de-contratista",
+            "url": "https://www.cslb.ca.gov/Contractors/Applicants/Contractors_License/",
+            "fee": {
+                "es": "$450 para aplicar (no se devuelve). Después de pasar los exámenes, $200 por la licencia inicial de dueño único. Aparte: huellas digitales y la fianza.",
+                "en": "$450 to apply (nonrefundable). After passing the exams, $200 for a sole owner's initial license. Separately: fingerprints and the bond."
+            },
+            "summary": {
+                "es": "Necesaria para trabajos de $1,000 o más (mano de obra y materiales juntos), o que necesitan permiso de construcción. Se pide en línea (dueño único) o con el formulario 13A-1. Esta hoja le dice qué escribir.",
+                "en": "Required for jobs of $1,000 or more (labor and materials together), or that need a building permit. You apply online (sole owner) or with form 13A-1. This sheet tells you what to write."
+            },
+            "warning": {
+                "es": "Necesita 4 años de experiencia como oficial (journey-level) en los últimos 10 años, en el oficio que pide. Alguien que conoce su trabajo debe certificarla.",
+                "en": "You need 4 years of journey-level experience in the last 10 years, in the trade you apply for. Someone who knows your work must certify it."
+            },
+            "when": {
+                "industry": [
+                    "contracting"
+                ],
+                "contract_size": [
+                    "over",
+                    "unsure"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "owners",
+                "contact"
+            ],
+            "screens_verified": false,
+            "fields": [
+                {
+                    "id": "cslb_class",
+                    "type": "select",
+                    "required": true,
+                    "label": {
+                        "es": "¿Qué clasificación va a pedir?",
+                        "en": "Which classification will you apply for?"
+                    },
+                    "brief": {
+                        "es": "La clasificación es el tipo de trabajo que hará. Se pide una sola por solicitud.",
+                        "en": "The classification is the kind of work you will do. You apply for only one per application."
+                    },
+                    "expanded": {
+                        "es": "Aquí están las más comunes. La CSLB tiene la lista completa con lo que cubre cada una. Su experiencia debe ser en esa misma clasificación.",
+                        "en": "These are the most common. CSLB has the full list with what each one covers. Your experience must be in that same classification."
+                    },
+                    "official_text": "Classification Requested",
+                    "official_text_es": "Clasificación que pide",
+                    "options": [
+                        {
+                            "value": "b",
+                            "label": {
+                                "es": "B: construcción general (casas y edificios, dos o más oficios)",
+                                "en": "B: general building (houses and buildings, two or more trades)"
+                            },
+                            "en": "B - General Building"
+                        },
+                        {
+                            "value": "c10",
+                            "label": {
+                                "es": "C-10: electricidad",
+                                "en": "C-10: electrical"
+                            },
+                            "en": "C-10 - Electrical"
+                        },
+                        {
+                            "value": "c33",
+                            "label": {
+                                "es": "C-33: pintura y decoración",
+                                "en": "C-33: painting and decorating"
+                            },
+                            "en": "C-33 - Painting and Decorating"
+                        },
+                        {
+                            "value": "c27",
+                            "label": {
+                                "es": "C-27: jardinería y paisajismo",
+                                "en": "C-27: landscaping"
+                            },
+                            "en": "C-27 - Landscaping"
+                        },
+                        {
+                            "value": "c36",
+                            "label": {
+                                "es": "C-36: plomería",
+                                "en": "C-36: plumbing"
+                            },
+                            "en": "C-36 - Plumbing"
+                        },
+                        {
+                            "value": "c20",
+                            "label": {
+                                "es": "C-20: calefacción y aire acondicionado",
+                                "en": "C-20: heating and air conditioning"
+                            },
+                            "en": "C-20 - Warm-Air Heating, Ventilating and Air-Conditioning"
+                        },
+                        {
+                            "value": "c39",
+                            "label": {
+                                "es": "C-39: techos",
+                                "en": "C-39: roofing"
+                            },
+                            "en": "C-39 - Roofing"
+                        },
+                        {
+                            "value": "c54",
+                            "label": {
+                                "es": "C-54: azulejo y cerámica",
+                                "en": "C-54: tile"
+                            },
+                            "en": "C-54 - Ceramic and Mosaic Tile"
+                        },
+                        {
+                            "value": "c15",
+                            "label": {
+                                "es": "C-15: pisos",
+                                "en": "C-15: flooring"
+                            },
+                            "en": "C-15 - Flooring and Floor Covering"
+                        },
+                        {
+                            "value": "c8",
+                            "label": {
+                                "es": "C-8: concreto",
+                                "en": "C-8: concrete"
+                            },
+                            "en": "C-8 - Concrete"
+                        },
+                        {
+                            "value": "c13",
+                            "label": {
+                                "es": "C-13: cercas",
+                                "en": "C-13: fencing"
+                            },
+                            "en": "C-13 - Fencing"
+                        },
+                        {
+                            "value": "c9",
+                            "label": {
+                                "es": "C-9: tablaroca (drywall)",
+                                "en": "C-9: drywall"
+                            },
+                            "en": "C-9 - Drywall"
+                        },
+                        {
+                            "value": "other",
+                            "label": {
+                                "es": "Otra clasificación",
+                                "en": "Another classification"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "cslb_class_other",
+                    "type": "text",
+                    "required": true,
+                    "maxlength": 60,
+                    "show_if": {
+                        "cslb_class": [
+                            "other"
+                        ]
+                    },
+                    "label": {
+                        "es": "Escriba la clasificación",
+                        "en": "Write the classification"
+                    },
+                    "brief": {
+                        "es": "Con su letra y número, como aparece en la lista de la CSLB. Por ejemplo: C-61/D-12.",
+                        "en": "With its letter and number, as it appears on CSLB's list. For example: C-61/D-12."
+                    }
+                }
+            ],
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Sección 1: el negocio",
+                        "en": "Section 1: the business"
+                    },
+                    "rows": [
+                        {
+                            "label": "1. Full New Business Name",
+                            "label_es": "Nombre completo del negocio",
+                            "template": "{biz_name}",
+                            "note": {
+                                "es": "El nombre no puede dar a entender otro tipo de negocio. Por ejemplo, un dueño único no puede usar \"and Associates\" ni \"Inc.\"",
+                                "en": "The name can't suggest another kind of business. For example, a sole owner can't use \"and Associates\" or \"Inc.\""
+                            }
+                        },
+                        {
+                            "label": "2. Classification Requested",
+                            "label_es": "Clasificación que pide",
+                            "template": "{cslb_class}{cslb_class_other}"
+                        },
+                        {
+                            "label": "3a. Business Mailing Address",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "note": {
+                                "es": "Esta dirección es pública.",
+                                "en": "This address is public."
+                            },
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "3a. Business Mailing Address",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Esta dirección es pública.",
+                                "en": "This address is public."
+                            },
+                            "when": {
+                                "mail_same": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "3b. Business Street Address",
+                            "label_es": "Dirección física del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "No puede ser un apartado postal.",
+                                "en": "It can't be a P.O. box."
+                            }
+                        },
+                        {
+                            "label": "3c. Business Phone Number",
+                            "label_es": "Teléfono del negocio",
+                            "template": "{phone}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Sección 2: tipo de negocio",
+                        "en": "Section 2: kind of business"
+                    },
+                    "rows": [
+                        {
+                            "label": "4. New Business Will Operate As A",
+                            "label_es": "El negocio funcionará como",
+                            "value": {
+                                "es": "Sole Ownership",
+                                "en": "Sole Ownership"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "4. New Business Will Operate As A",
+                            "label_es": "El negocio funcionará como",
+                            "note": {
+                                "es": "El formulario no tiene una opción para esposos. Lea las instrucciones para ver si les corresponde \"Sole Ownership\" o \"Partnership\". La sociedad pide un número EIN.",
+                                "en": "The form has no option for spouses. Read the instructions to see whether \"Sole Ownership\" or \"Partnership\" applies to you. A partnership needs an EIN."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "4. New Business Will Operate As A",
+                            "label_es": "El negocio funcionará como",
+                            "value": {
+                                "es": "Limited Liability Company",
+                                "en": "Limited Liability Company"
+                            },
+                            "note": {
+                                "es": "Una LLC también necesita una fianza de $100,000 para sus trabajadores y un seguro de responsabilidad de $1,000,000.",
+                                "en": "An LLC also needs a $100,000 worker bond and $1,000,000 liability insurance."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Sección 3: la persona que califica",
+                        "en": "Section 3: the qualifier"
+                    },
+                    "rows": [
+                        {
+                            "label": "5a. Qualifier's Full Legal Name (Last, First, Middle)",
+                            "label_es": "Nombre legal completo (apellido, nombre, segundo nombre)",
+                            "template": "{reg1_last}, {reg1_first} {reg1_middle|None}",
+                            "note": {
+                                "es": "Si no tiene segundo nombre, el formulario pide escribir \"None\".",
+                                "en": "If you have no middle name, the form asks you to write \"None\"."
+                            }
+                        },
+                        {
+                            "label": "Date of Birth",
+                            "label_es": "Fecha de nacimiento",
+                            "sensitive": true
+                        },
+                        {
+                            "label": "Social Security Number or ITIN",
+                            "label_es": "Número de Seguro Social o ITIN",
+                            "sensitive": true
+                        },
+                        {
+                            "label": "5b. Residence Address",
+                            "label_es": "Dirección de su casa",
+                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}",
+                            "note": {
+                                "es": "No puede ser un apartado postal.",
+                                "en": "It can't be a P.O. box."
+                            }
+                        },
+                        {
+                            "label": "6. Existing or Previous CSLB License Numbers",
+                            "label_es": "Licencias de la CSLB que tiene o tuvo",
+                            "note": {
+                                "es": "Si nunca tuvo una, escriba \"N/A\".",
+                                "en": "If you never had one, write \"N/A\"."
+                            }
+                        },
+                        {
+                            "label": "Percentage of New Business Owned by the Qualifier",
+                            "label_es": "Porcentaje del negocio que es suyo",
+                            "value": {
+                                "es": "100%",
+                                "en": "100%"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Driver License Number",
+                            "label_es": "Número de licencia de manejar",
+                            "sensitive": true
+                        },
+                        {
+                            "label": "7. Title or Position",
+                            "label_es": "Puesto",
+                            "value": {
+                                "es": "Owner (Sole Ownership)",
+                                "en": "Owner (Sole Ownership)"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "8. Signature",
+                            "label_es": "Firma",
+                            "note": {
+                                "es": "Firme usted.",
+                                "en": "Sign it yourself."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Secciones 5 y 6: preguntas",
+                        "en": "Sections 5 and 6: questions"
+                    },
+                    "rows": [
+                        {
+                            "label": "Questions 10–14",
+                            "label_es": "Preguntas 10 a 14",
+                            "note": {
+                                "es": "Preguntas sobre deudas o fallos de construcción, sanciones y cómo supervisará el trabajo. Contéstelas usted, con la verdad.",
+                                "en": "Questions about construction debts or judgments, discipline and how you will supervise the work. Answer them yourself, truthfully."
+                            }
+                        },
+                        {
+                            "label": "15. Translator",
+                            "label_es": "Traductor",
+                            "note": {
+                                "es": "Si necesita un traductor para el examen, aquí lo pide. Debe ser autorizado por la CSLB antes del examen.",
+                                "en": "If you need a translator for the exam, you request it here. CSLB must authorize it before the exam."
+                            }
+                        },
+                        {
+                            "label": "Questions 16–22",
+                            "label_es": "Preguntas 16 a 22",
+                            "note": {
+                                "es": "Educación, aprendizaje, licencias de otros estados y servicio militar. Pueden reducir la experiencia que necesita o acelerar el trámite.",
+                                "en": "Education, apprenticeship, other states' licenses and military service. They can reduce the experience you need or speed up the process."
+                            }
+                        },
+                        {
+                            "label": "Leave no space blank",
+                            "label_es": "No deje espacios en blanco",
+                            "note": {
+                                "es": "Donde algo no aplica, escriba \"N/A\".",
+                                "en": "Where something doesn't apply, write \"N/A\"."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Experiencia",
+                        "en": "Experience"
+                    },
+                    "rows": [
+                        {
+                            "label": "Certification of Work Experience (13A-11)",
+                            "label_es": "Certificación de experiencia (13A-11)",
+                            "note": {
+                                "es": "Una persona que conoce su trabajo (patrón, compañero, cliente o inspector) describe y firma su experiencia. Se manda con la solicitud.",
+                                "en": "Someone who knows your work (employer, coworker, client or inspector) describes and signs your experience. It goes with the application."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Mande la solicitud con el pago de $450. La CSLB revisa su experiencia y le manda la fecha del examen.",
+                    "en": "Send the application with the $450 fee. CSLB reviews your experience and sends you the exam date."
+                },
+                {
+                    "es": "Hay dos exámenes: leyes y negocios, y el de su oficio. La CSLB tiene guías de estudio gratis; pregunte si su examen se ofrece en español.",
+                    "en": "There are two exams: law and business, and your trade. CSLB has free study guides; ask whether your exam is offered in Spanish."
+                },
+                {
+                    "es": "Tiene 18 meses para pasar los exámenes. También le pedirán huellas digitales (Live Scan).",
+                    "en": "You have 18 months to pass the exams. You will also be asked for fingerprints (Live Scan)."
+                },
+                {
+                    "es": "Antes de recibir la licencia: fianza de contratista de $25,000, y seguro de compensación para trabajadores o una exención si no tiene empleados.",
+                    "en": "Before the license is issued: a $25,000 contractor bond, and workers' compensation insurance or an exemption if you have no employees."
+                }
+            ]
+        },
+        {
+            "id": "ca-cslb-minor",
+            "order": 7,
+            "name": {
+                "es": "Trabajos de menos de $1,000",
+                "en": "Jobs under $1,000"
+            },
+            "agency": {
+                "es": "Junta Estatal de Licencias de Contratistas (CSLB)",
+                "en": "Contractors State License Board (CSLB)"
+            },
+            "method": "info",
+            "url": "https://www.cslb.ca.gov/Contractors/Applicants/",
+            "summary": {
+                "es": "Si todos sus trabajos cuestan menos de $1,000 (mano de obra y materiales juntos) y no necesitan permiso de construcción, no necesita la licencia de contratista.",
+                "en": "If all your jobs cost less than $1,000 (labor and materials together) and need no building permit, you don't need a contractor license."
+            },
+            "when": {
+                "industry": [
+                    "contracting"
+                ],
+                "contract_size": [
+                    "under"
+                ]
+            },
+            "after": [
+                {
+                    "es": "No puede dividir un trabajo grande en partes para quedar debajo de $1,000.",
+                    "en": "You can't split a big job into parts to stay under $1,000."
+                },
+                {
+                    "es": "En sus anuncios debe decir que no tiene licencia de contratista.",
+                    "en": "Your ads must say that you don't have a contractor license."
+                },
+                {
+                    "es": "Si algún día acepta un trabajo de $1,000 o más, necesitará la licencia antes de empezarlo.",
+                    "en": "If you ever take a job of $1,000 or more, you will need the license before starting it."
                 }
             ]
         }

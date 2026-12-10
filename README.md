@@ -116,6 +116,8 @@ In templates, `{key}` is a field or intake answer and `{$county}`, `{$state}`, `
 ]
 ```
 
+A filing's `method` says what kind it is: `pdf` (filled official PDF), `portal` (copy sheet for a website), `mail` (copy sheet for a paper form: the wording says "form" instead of "website", and the done screen links to `url` or, for a county filing, to the user's county or city office) or `info` (no form: the card shows `summary`, `after` as bullet points and a link to `url`).
+
 Sections follow the website's screens. A `sensitive` row prints "type it yourself" instead of a value: the sheet never holds an SSN, ITIN, payment or bank detail. `"screens_verified": false` tells the user the website may show its screens differently; set it to `true` only after a person has walked the website and confirmed the order. `line` and `line_es` label each output on the review screen. `after` lists the after-filing steps, which also go into a separate instructions PDF (with the disclaimer), never onto the official form.
 
 Values are formatted for the English form automatically: dates as MM/DD/YYYY, SSN as 123-45-6789, phone as (559) 555-0123, state codes in capitals. Text must use characters the PDF's standard font can print: Latin letters, accents and ñ are fine.
@@ -141,6 +143,10 @@ A filing appears on the checklist when:
 - if it has a `when_any` list, at least one entry in that list matches.
 
 `business_type` is answered on its own screen from the pack's `business_types` list; every other question comes from `intake`. An intake option with `"flag": "industry"` shows the industry-license notice with a link to CalGold.
+
+An intake question with a `when` object is a follow-up: it is asked only when earlier answers match, for example `"when": { "industry": ["food"] }`. When a follow-up stops applying (the user went back and changed an earlier answer), its answer is forgotten.
+
+A `county_specific` filing is filed with the county office in `jurisdictions`, unless the user's city has its own office for that filing (Pasadena, Long Beach and Vernon run their own health departments).
 
 ## Development
 
@@ -171,8 +177,18 @@ Done in this skeleton:
 - Los Angeles market (LA, Orange, Riverside, San Bernardino counties): all 174 cities in the city picker, each linked to its own business license page, with a note where the city has no general license; each county's unincorporated-area office
 
 - Weekly download of the blank official forms, with change detection, email alerts, switch / keep / roll back and manual upload
+- Industry licenses, with follow-up intake questions:
+  - Food: health permit for a restaurant, store, truck or cart (copy sheet); cottage food Class A / B (copy sheet); home meals (MEHKO, explanation). Office, fees and notes for LA, Orange, Riverside and San Bernardino counties, and for Pasadena, Long Beach and Vernon
+  - Beauty: salon or barbershop establishment license (copy sheet for BBC form 1020, rev. 3/25/2024); personal license (explanation)
+  - Construction: CSLB contractor license (copy sheet for application 13A-1, rev. 01/2026); jobs under $1,000 (explanation)
 
 Next:
+
+- Industry licenses, before launch:
+  - Lawyer review of the married-couple notes on the salon and contractor sheets ("read the form's instructions"), and of the "answer it yourself" notes on the background questions
+  - Confirm the fees in the county notes (Riverside's cottage food fees are from its 2025 form; Orange's are not listed)
+  - Confirm with Orange and San Bernardino counties whether they allow home meal kitchens (MEHKO); the cards say to ask
+  - The health permit sheet is general: each county's own application may ask more. Walk one county's application to check the order
 
 - Since 2024 (AB 878, SB 1526), FBN statements ask each registrant for a business mailing address instead of a residence address. The Los Angeles sheet follows this; check the Orange sheet, the generic sheet and the San Bernardino and Riverside PDF mappings against it
 - Check the city links once a year: city sites move pages often (several block automated link checkers, so check them in a browser)
