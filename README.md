@@ -1,0 +1,178 @@
+# Licencias de Negocio (biz-forms)
+
+A free, Spanish-first WordPress plugin for academy.susociodenegocios.com. It walks business owners through the US filings their business needs, explains every field in Spanish, and produces English forms ready to file. Version 1 covers California, for sole proprietors and married couples.
+
+## Security rules
+
+**Read this before changing anything.** These rules exist so that a breach of the site exposes no applicant data, and so that nothing else on the page can read what users type. Do not relax them without revisiting the decision with the site owner.
+
+### 1. Form answers are never stored
+
+- Answers exist only in the open page's memory (the `answers` object in `assets/js/app.js`).
+- They are never sent to the server, and never written to the database, cookies, `localStorage`, `sessionStorage`, IndexedDB or the URL.
+- Reloading or leaving the page erases them, after a warning.
+- PDFs are filled in the browser and downloaded directly. They are never uploaded or stored.
+- **Do not add save, resume, autosave or "email me my form" features.** This includes SSNs, ITINs and dates of birth, but applies to every answer.
+
+The server only ever receives: the acknowledgment (that the user agreed, and when), a filing id with the date when a document is generated, anonymous counts (started, step reached, completed), and problem reports (filing, step, and the comment the user chose to write).
+
+### 2. No third-party scripts on the tool page
+
+On any page containing `[biz_forms]` the plugin:
+
+- dequeues every script except its own,
+- sends a Content Security Policy whose `script-src` only allows a per-request nonce, which also blocks scripts that themes or plugins print directly,
+- restricts `connect-src` to this site (and the media library origin, for blank PDFs),
+- hides the admin bar and disables caching.
+
+Site owners: **do not add analytics, session replay, chat, ads or tag managers to the tool page**, and do not loosen `script-src` or `connect-src` through the `bizforms_csp_directives` filter. Any such script could read what users type.
+
+The PDF library is bundled with the plugin at a fixed version. It is never loaded from a CDN.
+
+### 3. No form values in logs or error reports
+
+- Never `console.log`, `error_log` or report form values, including inside error messages.
+- **If you add error tracking (Sentry or similar) later**, it must not run on the tool page, or it must be configured to capture no input values, breadcrumbs or DOM snapshots there.
+
+### 4. Other protections
+
+- Every REST route checks that the user is logged in and sends a valid `wp_rest` nonce (`BizForms\Access::rest_permission`).
+- Browser autofill is turned off on every field; SSN and ITIN fields never use `type="password"`.
+- Pack text is rendered with `textContent` only, never `innerHTML`.
+- Only administrators can upload data packs; uploads are checked for structure and for forbidden words (see below).
+- After-filing steps remind users to delete the downloaded PDF once they have filed.
+
+## Legal guardrails
+
+- The tool explains what each question asks, never which answer to choose.
+- Users tick a Spanish acknowledgment (not legal or tax advice, not a government agency, the user files and signs) before starting.
+- The disclaimer is never added to an official form.
+- No government seals or logos.
+- **Forbidden words** anywhere in the tool or its data packs: *notario, abogado, asesor legal, garantizado, aprobado* (any gender or plural, any capitalisation or accents). The pack upload rejects any pack that contains them.
+
+## Data packs
+
+All state-specific content lives in one JSON file per state. Adding a state means adding data, not code.
+
+- `data/packs/ca.json` is the bundled California pack (draft, for development).
+- An admin can upload a pack under **Licencias → Data packs**. An uploaded pack replaces the bundled one for that state.
+- The admin screen warns when a pack's `last_verified` date is more than 6 months old.
+
+### Adding a state
+
+The intake starts by asking for the state, from the full list in `data/us-states.json` (all 50 states and DC, with Spanish names). A state with no pack is shown as "próximamente", and choosing it explains that it isn't covered yet and links to the SBA guide. To add a state, upload its pack (or add `data/packs/xx.json`); no code changes are needed.
+
+### Location: county and city
+
+`jurisdictions.counties` lists the state's counties. After the state, the user picks a county, then says whether the business is inside city limits. If the county has a `cities` list, the user picks the city ("other" is always offered). A county with `"consolidated_city": true` (for example San Francisco) skips the city questions.
+
+Offices for local filings are looked up by filing id:
+
+```json
+{ "id": "fresno", "name": "Fresno",
+  "offices": { "ca-fbn": { "name": { "es": "Secretario del Condado de Fresno", "en": "Fresno County Clerk" }, "url": "https://..." } },
+  "cities": [ { "id": "fresno", "name": "Fresno", "offices": { "ca-business-license": { "name": "...", "url": "https://..." } } } ] }
+```
+
+A filing marked `county_specific` uses the county's office; one marked `city_specific` uses the city's office, or the county's when the business is outside city limits. Without an office entry, the checklist names the office in general words. The answers `state`, `county`, `city` and `city_status` can also be used in `when` rules.
+
+The street address is not part of the intake. It is asked inside each form that needs it, as the form's own field.
+
+### Federal pack
+
+`data/packs/us.json` holds filings that are the same in every state (the IRS EIN / Form SS-4). Its intake questions and filings are merged into every state's pack; a state pack can override one by using the same id.
+
+### Guided forms
+
+A filing with `"output": "pdf"` and a `fields` list becomes a guided form. Its `source_url` is the https address of the blank official PDF at the agency (see "Blank official forms" below). Until the plugin has a copy, the checklist says the form isn't available yet.
+
+Each field carries the help model from the spec (`label`, `brief`, `expanded`, `official_text`, `official_text_es`, `example`, `validation`), plus:
+
+| Key | Meaning |
+| --- | --- |
+| `type` | `text`, `textarea`, `choice`, `select`, `date`, `ssn`, `itin`, `ein`, `phone`, `zip`, `state`, `number`, `email` |
+| `no_future` | For dates: refuse dates after today |
+| `group`, `group_title` | Consecutive fields with the same group share one screen |
+| `show_if` | `{ "other_field_or_intake_answer": ["values"] }`; hidden fields use `fixed` or `default` |
+| `default` | A value, or `$state_code`, `$state`, `$county` from the intake |
+| `share` | Reuses the value in other forms during the same visit (in memory only) |
+| `options[].en` | The English text written on the form for that choice |
+| `target` | `{ "pdf_field": "...", "template"?, "when"?, "line"?, "line_es"?, "order"? }` or a list of them |
+
+The filing's `outputs` list writes combined values and checkboxes: `{ "pdf_field": "...", "template": "{owner_first} {owner_last}" }`, `{ "pdf_field": "...", "value": "fixed text" }` or `{ "pdf_checkbox": "..." }`, each with an optional `when`. When one checkbox field has several boxes (one per choice), add `"option": "<export value>"` to check the right box.
+
+In templates, `{key}` is a field or intake answer and `{$county}`, `{$state}`, `{$state_code}` come from the location. `{key:initial}` keeps the first letter only (for "middle initial" boxes), and `{key|-}` writes `-` when the answer is empty.
+
+**Shared questions.** The pack's `field_sets` holds named lists of fields. A filing with `"fields_from": ["core", "owners"]` starts with those fields, then its own. The four California FBN filings use this, so they ask the same questions.
+
+**Copy sheets.** A filing with `"output": "copy_sheet"` and a `sheet` list produces an English sheet for an agency website instead of a PDF form:
+
+```json
+"sheet": [
+  { "section": { "es": "...", "en": "..." }, "when": { ... },
+    "rows": [ { "label": "Label on the website (English)", "label_es": "...",
+                "template": "{biz_name}" | "value": { "es": "...", "en": "..." },
+                "note": { "es": "...", "en": "..." }, "sensitive": true, "when": { ... } } ] }
+]
+```
+
+Sections follow the website's screens. A `sensitive` row prints "type it yourself" instead of a value: the sheet never holds an SSN, ITIN, payment or bank detail. `"screens_verified": false` tells the user the website may show its screens differently; set it to `true` only after a person has walked the website and confirmed the order. `line` and `line_es` label each output on the review screen. `after` lists the after-filing steps, which also go into a separate instructions PDF (with the disclaimer), never onto the official form.
+
+Values are formatted for the English form automatically: dates as MM/DD/YYYY, SSN as 123-45-6789, phone as (559) 555-0123, state codes in capitals. Text must use characters the PDF's standard font can print: Latin letters, accents and ñ are fine.
+
+### Blank official forms
+
+The plugin doesn't bundle government forms, and nobody has to upload them. Once a week (WP-Cron, hook `bizforms_check_templates`) the server downloads each PDF filing's `source_url` and stores it in `wp-content/uploads/bizforms-templates/`. The browser fills that stored copy; it can't fetch agency sites directly.
+
+- **Same file as before:** nothing happens.
+- **First download:** goes into use if every PDF field the pack fills is in the file; otherwise it waits for a person.
+- **Changed file:** waits as "pending". The copy in use keeps working, and the alert email goes to the address in **Settings**. The **Licencias → Blank official forms** table says whether the field names are the same, changed but still compatible, or missing fields the pack fills. An admin chooses **Use the new version** or **Keep the current version** (that file is then ignored), and can **Roll back** one step.
+- **Download fails** (site down, form moved, bot blocking): the copy in use keeps working. The email goes out after two failed weekly checks, or right away if there is no copy yet. **Upload and use** takes the blank PDF by hand, for agencies like Los Angeles County that block automated downloads.
+
+The field check reads each field's own name from the PDF, so a pack's full names such as `topmostSubform[0].Page1[0].f1_2[0]` are compared by their last part (`f1_2[0]`). When a form's fields change, update the pack's mapping before switching.
+
+Only blank forms are downloaded and stored. Nothing a user types reaches the server, as always. The stored settings hold file names, not full URLs, so the site can move to another address.
+
+### Checklist rules
+
+A filing appears on the checklist when:
+
+- every question in its `when` object has one of the listed answers (or, written `{ "not": [...] }`, none of them; `county` works here too), **and**
+- if it has a `when_any` list, at least one entry in that list matches.
+
+`business_type` is answered on its own screen from the pack's `business_types` list; every other question comes from `intake`. An intake option with `"flag": "industry"` shows the industry-license notice with a link to CalGold.
+
+## Development
+
+The plugin has no build step yet: plain PHP and plain JavaScript.
+
+Local test site: LocalWP site `licencias-dev`, with `wp-content/plugins/biz-forms` linked to this repository (a Windows directory junction).
+
+To try it:
+
+1. In the WordPress admin, activate **Licencias de Negocio**.
+2. Create a page containing the shortcode `[biz_forms]` and view it while logged in, and again logged out.
+
+## Status
+
+Done in this skeleton:
+
+- Login + nonce check on every REST route, logged-out message with signup link
+- Tool page script stripping and Content Security Policy
+- Data pack loading, validation and admin upload, forbidden-word check, 6-month warning
+- Acknowledgment, business type, intake and checklist screens (ES/EN toggle, leave-page warning)
+- Counts, daily document limit endpoint, "report a problem"
+
+- State, county and city steps; every state listed, packs added as data
+- Guided form engine (steps, help model, validation, review, PDF filling with the bundled pdf-lib 1.17.1, instructions PDF)
+- Form SS-4 (Rev. December 2026) for sole proprietors and married couples
+- FBN: filled PDFs for San Bernardino (mail-in form, rev. 09-01-2026) and Riverside (mail-in packet); copy sheets for Orange (eFBN, online only) and every other county
+- Copy sheets: city business license (all cities), seller's permit (CDTFA), LLC-1 (bizfile), EIN for a single-member LLC (IRS online)
+
+- Weekly download of the blank official forms, with change detection, email alerts, switch / keep / roll back and manual upload
+
+Next:
+
+- Los Angeles County FBN as a filled PDF (its site blocks automated downloads; the blank form has to be uploaded by hand)
+- A person walks each agency website to confirm the copy-sheet screen order, then sets `screens_verified` to `true`
+- Admin PDF field-mapping screen

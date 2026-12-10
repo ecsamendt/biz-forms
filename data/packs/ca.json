@@ -1,0 +1,3410 @@
+{
+    "state": "CA",
+    "last_verified": "2026-12-10",
+    "status": "draft — Spanish text not yet approved by the reviewer; fees and links to confirm",
+    "name": {
+        "es": "California",
+        "en": "California"
+    },
+    "permit_finder": {
+        "label": {
+            "es": "Buscar en CalGold",
+            "en": "Search CalGold"
+        },
+        "url": "https://www.calgold.ca.gov/"
+    },
+    "jurisdictions": {
+        "county_label": {
+            "es": "condado",
+            "en": "county"
+        },
+        "counties": [
+            {
+                "id": "alameda",
+                "name": "Alameda"
+            },
+            {
+                "id": "alpine",
+                "name": "Alpine"
+            },
+            {
+                "id": "amador",
+                "name": "Amador"
+            },
+            {
+                "id": "butte",
+                "name": "Butte"
+            },
+            {
+                "id": "calaveras",
+                "name": "Calaveras"
+            },
+            {
+                "id": "colusa",
+                "name": "Colusa"
+            },
+            {
+                "id": "contra-costa",
+                "name": "Contra Costa"
+            },
+            {
+                "id": "del-norte",
+                "name": "Del Norte"
+            },
+            {
+                "id": "el-dorado",
+                "name": "El Dorado"
+            },
+            {
+                "id": "fresno",
+                "name": "Fresno"
+            },
+            {
+                "id": "glenn",
+                "name": "Glenn"
+            },
+            {
+                "id": "humboldt",
+                "name": "Humboldt"
+            },
+            {
+                "id": "imperial",
+                "name": "Imperial"
+            },
+            {
+                "id": "inyo",
+                "name": "Inyo"
+            },
+            {
+                "id": "kern",
+                "name": "Kern"
+            },
+            {
+                "id": "kings",
+                "name": "Kings"
+            },
+            {
+                "id": "lake",
+                "name": "Lake"
+            },
+            {
+                "id": "lassen",
+                "name": "Lassen"
+            },
+            {
+                "id": "los-angeles",
+                "name": "Los Angeles"
+            },
+            {
+                "id": "madera",
+                "name": "Madera"
+            },
+            {
+                "id": "marin",
+                "name": "Marin"
+            },
+            {
+                "id": "mariposa",
+                "name": "Mariposa"
+            },
+            {
+                "id": "mendocino",
+                "name": "Mendocino"
+            },
+            {
+                "id": "merced",
+                "name": "Merced"
+            },
+            {
+                "id": "modoc",
+                "name": "Modoc"
+            },
+            {
+                "id": "mono",
+                "name": "Mono"
+            },
+            {
+                "id": "monterey",
+                "name": "Monterey"
+            },
+            {
+                "id": "napa",
+                "name": "Napa"
+            },
+            {
+                "id": "nevada",
+                "name": "Nevada"
+            },
+            {
+                "id": "orange",
+                "name": "Orange"
+            },
+            {
+                "id": "placer",
+                "name": "Placer"
+            },
+            {
+                "id": "plumas",
+                "name": "Plumas"
+            },
+            {
+                "id": "riverside",
+                "name": "Riverside"
+            },
+            {
+                "id": "sacramento",
+                "name": "Sacramento"
+            },
+            {
+                "id": "san-benito",
+                "name": "San Benito"
+            },
+            {
+                "id": "san-bernardino",
+                "name": "San Bernardino"
+            },
+            {
+                "id": "san-diego",
+                "name": "San Diego"
+            },
+            {
+                "id": "san-francisco",
+                "name": "San Francisco",
+                "consolidated_city": true
+            },
+            {
+                "id": "san-joaquin",
+                "name": "San Joaquin"
+            },
+            {
+                "id": "san-luis-obispo",
+                "name": "San Luis Obispo"
+            },
+            {
+                "id": "san-mateo",
+                "name": "San Mateo"
+            },
+            {
+                "id": "santa-barbara",
+                "name": "Santa Barbara"
+            },
+            {
+                "id": "santa-clara",
+                "name": "Santa Clara"
+            },
+            {
+                "id": "santa-cruz",
+                "name": "Santa Cruz"
+            },
+            {
+                "id": "shasta",
+                "name": "Shasta"
+            },
+            {
+                "id": "sierra",
+                "name": "Sierra"
+            },
+            {
+                "id": "siskiyou",
+                "name": "Siskiyou"
+            },
+            {
+                "id": "solano",
+                "name": "Solano"
+            },
+            {
+                "id": "sonoma",
+                "name": "Sonoma"
+            },
+            {
+                "id": "stanislaus",
+                "name": "Stanislaus"
+            },
+            {
+                "id": "sutter",
+                "name": "Sutter"
+            },
+            {
+                "id": "tehama",
+                "name": "Tehama"
+            },
+            {
+                "id": "trinity",
+                "name": "Trinity"
+            },
+            {
+                "id": "tulare",
+                "name": "Tulare"
+            },
+            {
+                "id": "tuolumne",
+                "name": "Tuolumne"
+            },
+            {
+                "id": "ventura",
+                "name": "Ventura"
+            },
+            {
+                "id": "yolo",
+                "name": "Yolo"
+            },
+            {
+                "id": "yuba",
+                "name": "Yuba"
+            }
+        ]
+    },
+    "business_types": [
+        {
+            "id": "sole_prop",
+            "support": "full",
+            "label": {
+                "es": "Soy el único dueño (sole proprietor)",
+                "en": "I am the only owner (sole proprietor)"
+            },
+            "brief": {
+                "es": "Usted es dueño del negocio y no ha formado una LLC ni una corporación.",
+                "en": "You own the business and have not formed an LLC or corporation."
+            }
+        },
+        {
+            "id": "married_couple",
+            "support": "full",
+            "label": {
+                "es": "Somos un matrimonio y somos dueños juntos",
+                "en": "We are a married couple who own it together"
+            },
+            "brief": {
+                "es": "Usted y su esposo o esposa son los dos únicos dueños.",
+                "en": "You and your spouse are the only two owners."
+            }
+        },
+        {
+            "id": "single_llc",
+            "support": "copy_sheet_only",
+            "label": {
+                "es": "Quiero formar una LLC de un solo dueño",
+                "en": "I want to form a single-member LLC"
+            },
+            "brief": {
+                "es": "Una LLC es una compañía registrada con el estado. En California cuesta por lo menos $800 al año en impuestos.",
+                "en": "An LLC is a company registered with the state. In California it costs at least $800 a year in taxes."
+            }
+        },
+        {
+            "id": "partnership",
+            "support": "none",
+            "label": {
+                "es": "Tengo socios (partnership o LLC con varios dueños)",
+                "en": "I have partners (partnership or multi-member LLC)"
+            },
+            "brief": {
+                "es": "Hay dos o más dueños que no son un matrimonio.",
+                "en": "There are two or more owners who are not a married couple."
+            },
+            "message": {
+                "es": "Esta herramienta todavía no cubre negocios con socios. Puede pedir ayuda gratis en un centro SBDC o con SCORE.",
+                "en": "This tool does not cover businesses with partners yet. You can get free help at an SBDC or from SCORE."
+            },
+            "links": [
+                {
+                    "label": {
+                        "es": "Buscar un centro SBDC",
+                        "en": "Find an SBDC"
+                    },
+                    "url": "https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdc"
+                },
+                {
+                    "label": {
+                        "es": "SCORE (mentores gratis)",
+                        "en": "SCORE (free mentors)"
+                    },
+                    "url": "https://www.score.org/"
+                }
+            ]
+        },
+        {
+            "id": "corporation",
+            "support": "none",
+            "label": {
+                "es": "Es una corporación",
+                "en": "It is a corporation"
+            },
+            "brief": {
+                "es": "El negocio está registrado como corporación con el estado.",
+                "en": "The business is registered as a corporation with the state."
+            },
+            "message": {
+                "es": "Esta herramienta todavía no cubre corporaciones. El Secretario de Estado de California tiene los formularios y las tarifas.",
+                "en": "This tool does not cover corporations yet. The California Secretary of State has the forms and fees."
+            },
+            "links": [
+                {
+                    "label": {
+                        "es": "Secretario de Estado de California (bizfile)",
+                        "en": "California Secretary of State (bizfile)"
+                    },
+                    "url": "https://bizfileonline.sos.ca.gov/"
+                }
+            ]
+        }
+    ],
+    "intake": [
+        {
+            "id": "name_has_surname",
+            "label": {
+                "es": "¿El nombre de su negocio incluye su apellido?",
+                "en": "Does your business name include your last name?"
+            },
+            "brief": {
+                "es": "Por ejemplo, \"Jardinería Ramírez\" incluye el apellido Ramírez. \"Tacos El Güero\" no lo incluye.",
+                "en": "For example, \"Ramirez Gardening\" includes the last name Ramirez. \"Tacos El Güero\" does not."
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "es": "Sí",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "es": "No",
+                        "en": "No"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "sells_goods",
+            "label": {
+                "es": "¿Vende o renta productos (cosas, no solo servicios)?",
+                "en": "Do you sell or rent products (goods, not only services)?"
+            },
+            "brief": {
+                "es": "Por ejemplo, comida, ropa, piezas o materiales que el cliente se lleva.",
+                "en": "For example, food, clothing, parts or materials the customer takes."
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "es": "Sí",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "es": "No, solo servicios",
+                        "en": "No, only services"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "industry",
+            "label": {
+                "es": "¿A qué se dedica su negocio?",
+                "en": "What does your business do?"
+            },
+            "brief": {
+                "es": "Algunos trabajos necesitan una licencia especial además de los registros generales.",
+                "en": "Some kinds of work need a special license in addition to the general registrations."
+            },
+            "options": [
+                {
+                    "value": "general",
+                    "label": {
+                        "es": "Otro tipo de negocio",
+                        "en": "Another kind of business"
+                    }
+                },
+                {
+                    "value": "food",
+                    "label": {
+                        "es": "Comida o bebidas",
+                        "en": "Food or drinks"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "contracting",
+                    "label": {
+                        "es": "Construcción o remodelación",
+                        "en": "Construction or remodeling"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "cosmetology",
+                    "label": {
+                        "es": "Belleza (cabello, uñas, maquillaje)",
+                        "en": "Beauty (hair, nails, makeup)"
+                    },
+                    "flag": "industry"
+                }
+            ]
+        }
+    ],
+    "industry_notice": {
+        "es": "Su tipo de negocio puede necesitar una licencia especial del estado o del condado. Esta herramienta todavía no la cubre. Búsquela en CalGold, el buscador de permisos de California, con su ciudad y su tipo de negocio.",
+        "en": "Your kind of business may need a special state or county license. This tool does not cover it yet. Look it up in CalGold, California's permit finder, with your city and business type."
+    },
+    "field_sets": {
+        "core": [
+            {
+                "id": "biz_name",
+                "type": "text",
+                "required": true,
+                "share": "business_name",
+                "maxlength": 80,
+                "label": {
+                    "es": "Nombre de su negocio",
+                    "en": "Your business name"
+                },
+                "brief": {
+                    "es": "El nombre que usa con sus clientes, como aparece en su letrero, tarjetas o facturas.",
+                    "en": "The name you use with customers, as it appears on your sign, cards or invoices."
+                },
+                "expanded": {
+                    "es": "Escríbalo exactamente igual en todos sus registros. Si usa un nombre que no incluye su apellido, ese es su nombre comercial (DBA). Antes de registrarlo, busque en el índice del condado que nadie más lo tenga.",
+                    "en": "Write it exactly the same on all your registrations. If the name doesn't include your last name, it is your fictitious business name (DBA). Before registering it, search the county index to make sure no one else has it."
+                },
+                "official_text": "Fictitious Business Name(s)",
+                "official_text_es": "Nombre(s) comercial(es) ficticio(s)",
+                "example": "Tacos El Güero"
+            },
+            {
+                "id": "reg1_first",
+                "type": "text",
+                "required": true,
+                "group": "owner",
+                "share": "owner_first",
+                "maxlength": 40,
+                "group_title": {
+                    "es": "Su nombre completo",
+                    "en": "Your full name"
+                },
+                "label": {
+                    "es": "Primer nombre",
+                    "en": "First name"
+                },
+                "brief": {
+                    "es": "Como aparece en su identificación.",
+                    "en": "As it appears on your ID."
+                },
+                "expanded": {
+                    "es": "Si son un matrimonio, escriba aquí el nombre de uno de los esposos. El otro se pide más adelante.",
+                    "en": "For a married couple, enter one spouse here. The other is asked later."
+                },
+                "official_text": "Name of Individual Registrant (First name)",
+                "official_text_es": "Nombre de la persona registrada (primer nombre)",
+                "example": "María"
+            },
+            {
+                "id": "reg1_middle",
+                "type": "text",
+                "group": "owner",
+                "share": "owner_middle",
+                "maxlength": 20,
+                "label": {
+                    "es": "Segundo nombre o inicial",
+                    "en": "Middle name or initial"
+                },
+                "brief": {
+                    "es": "Si no tiene, déjelo en blanco.",
+                    "en": "Leave blank if you don't have one."
+                }
+            },
+            {
+                "id": "reg1_last",
+                "type": "text",
+                "required": true,
+                "group": "owner",
+                "share": "owner_last",
+                "maxlength": 50,
+                "label": {
+                    "es": "Apellido(s)",
+                    "en": "Last name(s)"
+                },
+                "brief": {
+                    "es": "Como aparecen en su identificación.",
+                    "en": "As they appear on your ID."
+                },
+                "example": "López Ramírez"
+            },
+            {
+                "id": "biz_street",
+                "type": "text",
+                "required": true,
+                "group": "biz",
+                "share": "biz_street",
+                "maxlength": 60,
+                "group_title": {
+                    "es": "Dirección del negocio",
+                    "en": "Business address"
+                },
+                "label": {
+                    "es": "Calle y número",
+                    "en": "Street and number"
+                },
+                "brief": {
+                    "es": "Donde funciona el negocio. Si trabaja desde su casa, es la dirección de su casa. No puede ser un apartado postal (P.O. Box).",
+                    "en": "Where the business operates. If you work from home, it is your home address. It cannot be a P.O. box."
+                },
+                "official_text": "Street Address of Principal Place of Business (P.O. Box or PMB address NOT acceptable)",
+                "official_text_es": "Dirección del lugar principal del negocio (no se acepta apartado postal ni buzón privado)",
+                "example": "1234 Main St"
+            },
+            {
+                "id": "biz_city",
+                "type": "text",
+                "required": true,
+                "group": "biz",
+                "share": "biz_city",
+                "maxlength": 40,
+                "label": {
+                    "es": "Ciudad",
+                    "en": "City"
+                },
+                "brief": {
+                    "es": "La ciudad donde está el negocio. Escríbala completa, sin abreviar.",
+                    "en": "The city where the business is. Write it in full, without abbreviations."
+                }
+            },
+            {
+                "id": "biz_zip",
+                "type": "zip",
+                "required": true,
+                "group": "biz",
+                "share": "biz_zip",
+                "label": {
+                    "es": "Código postal (ZIP)",
+                    "en": "ZIP code"
+                },
+                "brief": {
+                    "es": "Los 5 números del código postal.",
+                    "en": "The 5-digit ZIP code."
+                }
+            },
+            {
+                "id": "mail_same",
+                "type": "choice",
+                "required": true,
+                "share": "mail_same",
+                "label": {
+                    "es": "¿Recibe correo en esa misma dirección?",
+                    "en": "Do you get mail at that same address?"
+                },
+                "brief": {
+                    "es": "Si usa un apartado postal u otra dirección para el correo, conteste que no.",
+                    "en": "If you use a P.O. box or another address for mail, answer no."
+                },
+                "options": [
+                    {
+                        "value": "yes",
+                        "label": {
+                            "es": "Sí",
+                            "en": "Yes"
+                        }
+                    },
+                    {
+                        "value": "no",
+                        "label": {
+                            "es": "No, uso otra dirección",
+                            "en": "No, I use another address"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "mail_street",
+                "type": "text",
+                "required": true,
+                "group": "mail",
+                "share": "mail_street",
+                "maxlength": 60,
+                "show_if": {
+                    "mail_same": [
+                        "no"
+                    ]
+                },
+                "group_title": {
+                    "es": "Dirección donde recibe correo",
+                    "en": "Mailing address"
+                },
+                "label": {
+                    "es": "Calle y número (o apartado postal)",
+                    "en": "Street and number (or P.O. box)"
+                },
+                "brief": {
+                    "es": "Incluya el número de apartamento o suite.",
+                    "en": "Include the apartment or suite number."
+                }
+            },
+            {
+                "id": "mail_city",
+                "type": "text",
+                "required": true,
+                "group": "mail",
+                "share": "mail_city",
+                "maxlength": 40,
+                "show_if": {
+                    "mail_same": [
+                        "no"
+                    ]
+                },
+                "label": {
+                    "es": "Ciudad",
+                    "en": "City"
+                },
+                "brief": {
+                    "es": "La ciudad de esa dirección.",
+                    "en": "The city of that address."
+                }
+            },
+            {
+                "id": "mail_state",
+                "type": "state",
+                "required": true,
+                "group": "mail",
+                "share": "mail_state",
+                "default": "$state_code",
+                "show_if": {
+                    "mail_same": [
+                        "no"
+                    ]
+                },
+                "label": {
+                    "es": "Estado (2 letras)",
+                    "en": "State (2 letters)"
+                },
+                "brief": {
+                    "es": "Por ejemplo, CA para California.",
+                    "en": "For example, CA for California."
+                }
+            },
+            {
+                "id": "mail_zip",
+                "type": "zip",
+                "required": true,
+                "group": "mail",
+                "share": "mail_zip",
+                "show_if": {
+                    "mail_same": [
+                        "no"
+                    ]
+                },
+                "label": {
+                    "es": "Código postal (ZIP)",
+                    "en": "ZIP code"
+                },
+                "brief": {
+                    "es": "Los 5 números del código postal.",
+                    "en": "The 5-digit ZIP code."
+                }
+            }
+        ],
+        "owners": [
+            {
+                "id": "res1_street",
+                "type": "text",
+                "required": true,
+                "group": "res1",
+                "share": "home_street",
+                "maxlength": 60,
+                "group_title": {
+                    "es": "Su domicilio (donde vive)",
+                    "en": "Your home address"
+                },
+                "label": {
+                    "es": "Calle y número",
+                    "en": "Street and number"
+                },
+                "brief": {
+                    "es": "La dirección de su casa. Este registro es público: cualquier persona puede verlo.",
+                    "en": "Your home address. This record is public: anyone can see it."
+                },
+                "expanded": {
+                    "es": "El condado pide la dirección donde vive cada dueño. Si su negocio funciona en su casa, es la misma dirección del negocio.",
+                    "en": "The county asks for each owner's home address. If your business runs from your home, it is the same as the business address."
+                },
+                "official_text": "Residence Street Address",
+                "official_text_es": "Dirección de su domicilio"
+            },
+            {
+                "id": "res1_city",
+                "type": "text",
+                "required": true,
+                "group": "res1",
+                "share": "home_city",
+                "maxlength": 40,
+                "label": {
+                    "es": "Ciudad",
+                    "en": "City"
+                },
+                "brief": {
+                    "es": "La ciudad donde vive.",
+                    "en": "The city where you live."
+                }
+            },
+            {
+                "id": "res1_state",
+                "type": "state",
+                "required": true,
+                "group": "res1",
+                "share": "home_state",
+                "default": "$state_code",
+                "label": {
+                    "es": "Estado (2 letras)",
+                    "en": "State (2 letters)"
+                },
+                "brief": {
+                    "es": "Por ejemplo, CA para California.",
+                    "en": "For example, CA for California."
+                }
+            },
+            {
+                "id": "res1_zip",
+                "type": "zip",
+                "required": true,
+                "group": "res1",
+                "share": "home_zip",
+                "label": {
+                    "es": "Código postal (ZIP)",
+                    "en": "ZIP code"
+                },
+                "brief": {
+                    "es": "Los 5 números del código postal.",
+                    "en": "The 5-digit ZIP code."
+                }
+            },
+            {
+                "id": "reg2_first",
+                "type": "text",
+                "required": true,
+                "group": "reg2",
+                "share": "spouse_first",
+                "maxlength": 40,
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ]
+                },
+                "group_title": {
+                    "es": "Nombre completo de su esposo o esposa",
+                    "en": "Your spouse's full name"
+                },
+                "label": {
+                    "es": "Primer nombre",
+                    "en": "First name"
+                },
+                "brief": {
+                    "es": "Los dos esposos aparecen como dueños en el registro.",
+                    "en": "Both spouses are listed as owners on the registration."
+                }
+            },
+            {
+                "id": "reg2_middle",
+                "type": "text",
+                "group": "reg2",
+                "share": "spouse_middle",
+                "maxlength": 20,
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ]
+                },
+                "label": {
+                    "es": "Segundo nombre o inicial",
+                    "en": "Middle name or initial"
+                },
+                "brief": {
+                    "es": "Si no tiene, déjelo en blanco.",
+                    "en": "Leave blank if none."
+                }
+            },
+            {
+                "id": "reg2_last",
+                "type": "text",
+                "required": true,
+                "group": "reg2",
+                "share": "spouse_last",
+                "maxlength": 50,
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ]
+                },
+                "label": {
+                    "es": "Apellido(s)",
+                    "en": "Last name(s)"
+                },
+                "brief": {
+                    "es": "Como aparecen en su identificación.",
+                    "en": "As they appear on their ID."
+                }
+            },
+            {
+                "id": "res2_same",
+                "type": "choice",
+                "required": true,
+                "share": "spouse_same_home",
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ]
+                },
+                "label": {
+                    "es": "¿Su esposo o esposa vive en la misma dirección que usted?",
+                    "en": "Does your spouse live at the same address as you?"
+                },
+                "brief": {
+                    "es": "El registro pide el domicilio de cada dueño.",
+                    "en": "The registration asks for each owner's home address."
+                },
+                "options": [
+                    {
+                        "value": "yes",
+                        "label": {
+                            "es": "Sí",
+                            "en": "Yes"
+                        }
+                    },
+                    {
+                        "value": "no",
+                        "label": {
+                            "es": "No",
+                            "en": "No"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "res2_street",
+                "type": "text",
+                "required": true,
+                "group": "res2",
+                "share": "spouse_street",
+                "maxlength": 60,
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ],
+                    "res2_same": [
+                        "no"
+                    ]
+                },
+                "group_title": {
+                    "es": "Domicilio de su esposo o esposa",
+                    "en": "Your spouse's home address"
+                },
+                "label": {
+                    "es": "Calle y número",
+                    "en": "Street and number"
+                },
+                "brief": {
+                    "es": "Donde vive su esposo o esposa.",
+                    "en": "Where your spouse lives."
+                }
+            },
+            {
+                "id": "res2_city",
+                "type": "text",
+                "required": true,
+                "group": "res2",
+                "share": "spouse_city",
+                "maxlength": 40,
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ],
+                    "res2_same": [
+                        "no"
+                    ]
+                },
+                "label": {
+                    "es": "Ciudad",
+                    "en": "City"
+                },
+                "brief": {
+                    "es": "La ciudad de esa dirección.",
+                    "en": "The city of that address."
+                }
+            },
+            {
+                "id": "res2_state",
+                "type": "state",
+                "required": true,
+                "group": "res2",
+                "share": "spouse_state",
+                "default": "$state_code",
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ],
+                    "res2_same": [
+                        "no"
+                    ]
+                },
+                "label": {
+                    "es": "Estado (2 letras)",
+                    "en": "State (2 letters)"
+                },
+                "brief": {
+                    "es": "Por ejemplo, CA para California.",
+                    "en": "For example, CA for California."
+                }
+            },
+            {
+                "id": "res2_zip",
+                "type": "zip",
+                "required": true,
+                "group": "res2",
+                "share": "spouse_zip",
+                "show_if": {
+                    "business_type": [
+                        "married_couple"
+                    ],
+                    "res2_same": [
+                        "no"
+                    ]
+                },
+                "label": {
+                    "es": "Código postal (ZIP)",
+                    "en": "ZIP code"
+                },
+                "brief": {
+                    "es": "Los 5 números del código postal.",
+                    "en": "The 5-digit ZIP code."
+                }
+            }
+        ],
+        "started": [
+            {
+                "id": "started",
+                "type": "choice",
+                "required": true,
+                "share": "started",
+                "label": {
+                    "es": "¿Ya empezó a hacer negocios con este nombre?",
+                    "en": "Have you already started doing business under this name?"
+                },
+                "brief": {
+                    "es": "Por ejemplo, si ya vende o da servicios usando este nombre.",
+                    "en": "For example, if you already sell or provide services using this name."
+                },
+                "options": [
+                    {
+                        "value": "yes",
+                        "label": {
+                            "es": "Sí",
+                            "en": "Yes"
+                        }
+                    },
+                    {
+                        "value": "no",
+                        "label": {
+                            "es": "Todavía no",
+                            "en": "Not yet"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "started_date",
+                "type": "date",
+                "required": true,
+                "no_future": true,
+                "share": "started_date",
+                "show_if": {
+                    "started": [
+                        "yes"
+                    ]
+                },
+                "label": {
+                    "es": "¿Desde qué fecha?",
+                    "en": "Since what date?"
+                },
+                "brief": {
+                    "es": "La fecha en que empezó a usar el nombre. Si no la sabe exacta, use la más cercana. No puede ser una fecha futura.",
+                    "en": "The date you started using the name. If unsure, use the closest date. It cannot be in the future."
+                },
+                "official_text": "Registrant commenced to transact business under the fictitious business name(s) listed above on",
+                "official_text_es": "El dueño empezó a hacer negocios con el nombre comercial de arriba el día"
+            }
+        ],
+        "contact": [
+            {
+                "id": "phone",
+                "type": "phone",
+                "required": true,
+                "share": "phone",
+                "label": {
+                    "es": "Teléfono del negocio",
+                    "en": "Business phone number"
+                },
+                "brief": {
+                    "es": "Con el código de área.",
+                    "en": "Include the area code."
+                },
+                "example": "(559) 555-0123"
+            },
+            {
+                "id": "activity",
+                "type": "select",
+                "required": true,
+                "share": "activity",
+                "label": {
+                    "es": "¿A qué se dedica su negocio?",
+                    "en": "What does your business do?"
+                },
+                "brief": {
+                    "es": "Elija la opción más parecida. La hoja la escribirá en inglés.",
+                    "en": "Choose the closest option. The sheet will write it in English."
+                },
+                "options": [
+                    {
+                        "value": "food_truck",
+                        "en": "Mobile food vendor (food truck)",
+                        "label": {
+                            "es": "Venta de comida en camión (food truck)",
+                            "en": "Food truck"
+                        }
+                    },
+                    {
+                        "value": "street_food",
+                        "en": "Street food vendor",
+                        "label": {
+                            "es": "Venta de comida en la calle o puesto",
+                            "en": "Street food stand"
+                        }
+                    },
+                    {
+                        "value": "restaurant",
+                        "en": "Restaurant",
+                        "label": {
+                            "es": "Restaurante",
+                            "en": "Restaurant"
+                        }
+                    },
+                    {
+                        "value": "catering",
+                        "en": "Catering services",
+                        "label": {
+                            "es": "Comida para eventos (catering)",
+                            "en": "Catering"
+                        }
+                    },
+                    {
+                        "value": "remodeling",
+                        "en": "Residential remodeling and repair",
+                        "label": {
+                            "es": "Remodelación y reparación de casas",
+                            "en": "Home remodeling and repair"
+                        }
+                    },
+                    {
+                        "value": "painting",
+                        "en": "Residential painting",
+                        "label": {
+                            "es": "Pintura de casas",
+                            "en": "House painting"
+                        }
+                    },
+                    {
+                        "value": "landscaping",
+                        "en": "Landscaping and gardening services",
+                        "label": {
+                            "es": "Jardinería",
+                            "en": "Landscaping and gardening"
+                        }
+                    },
+                    {
+                        "value": "cleaning",
+                        "en": "House cleaning services",
+                        "label": {
+                            "es": "Limpieza de casas",
+                            "en": "House cleaning"
+                        }
+                    },
+                    {
+                        "value": "hair",
+                        "en": "Hair salon services",
+                        "label": {
+                            "es": "Salón de belleza o peluquería",
+                            "en": "Hair salon"
+                        }
+                    },
+                    {
+                        "value": "auto_repair",
+                        "en": "Auto repair services",
+                        "label": {
+                            "es": "Taller mecánico",
+                            "en": "Auto repair"
+                        }
+                    },
+                    {
+                        "value": "trucking",
+                        "en": "Freight trucking",
+                        "label": {
+                            "es": "Transporte de carga (troca)",
+                            "en": "Freight trucking"
+                        }
+                    },
+                    {
+                        "value": "child_care",
+                        "en": "Child care services",
+                        "label": {
+                            "es": "Cuidado de niños",
+                            "en": "Child care"
+                        }
+                    },
+                    {
+                        "value": "retail_clothing",
+                        "en": "Retail sales of clothing",
+                        "label": {
+                            "es": "Tienda de ropa",
+                            "en": "Clothing store"
+                        }
+                    },
+                    {
+                        "value": "retail_general",
+                        "en": "Retail sales of general merchandise",
+                        "label": {
+                            "es": "Tienda de productos variados",
+                            "en": "General merchandise store"
+                        }
+                    },
+                    {
+                        "value": "other",
+                        "en": "",
+                        "label": {
+                            "es": "Otro",
+                            "en": "Other"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": "activity_other",
+                "type": "text",
+                "required": true,
+                "share": "activity_other",
+                "maxlength": 60,
+                "show_if": {
+                    "activity": [
+                        "other"
+                    ]
+                },
+                "label": {
+                    "es": "Describa su negocio en inglés",
+                    "en": "Describe your business in English"
+                },
+                "brief": {
+                    "es": "Pocas palabras en inglés, por ejemplo \"Tailoring services\". Si necesita ayuda, pídasela a un familiar bilingüe.",
+                    "en": "A few words in English, for example \"Tailoring services\"."
+                },
+                "example": "Tailoring services"
+            }
+        ]
+    },
+    "filings": [
+        {
+            "id": "ca-fbn-san-bernardino",
+            "order": 1,
+            "name": {
+                "es": "Nombre comercial (DBA) — Condado de San Bernardino",
+                "en": "Fictitious Business Name (DBA) — San Bernardino County"
+            },
+            "agency": {
+                "es": "Secretario del Condado de San Bernardino (County Clerk)",
+                "en": "San Bernardino County Clerk"
+            },
+            "method": "pdf",
+            "output": "pdf",
+            "template": "FBN-Statement-09-01-2026.pdf",
+            "source_url": "https://arc.sbcounty.gov/wp-content/uploads/sites/70/arcforms/FBN-Statement-09-01-2026.pdf",
+            "form_revision": "2026-09-01",
+            "file_name": "FBN-San-Bernardino",
+            "url": "https://arc.sbcounty.gov/fbn/",
+            "fee": {
+                "es": "$90, más $2 por cada nombre o dueño adicional (un matrimonio paga $92). Con tarjeta se cobra 3.5% extra.",
+                "en": "$90, plus $2 for each additional name or owner (a married couple pays $92). Card payments add 3.5%."
+            },
+            "deadline": {
+                "es": "Dentro de 40 días después de empezar a usar el nombre.",
+                "en": "Within 40 days of starting to use the name."
+            },
+            "summary": {
+                "es": "Registra el nombre que usa su negocio cuando ese nombre no incluye su apellido. Este formulario es para enviarlo por correo. El condado también acepta solicitudes en línea.",
+                "en": "Registers the name your business uses when it doesn't include your last name. This form is for filing by mail. The county also accepts online applications."
+            },
+            "need": [
+                {
+                    "es": "El nombre del negocio, escrito exactamente como lo usa",
+                    "en": "The business name, written exactly as you use it"
+                },
+                {
+                    "es": "La dirección del negocio y la de su casa",
+                    "en": "The business address and your home address"
+                },
+                {
+                    "es": "La fecha en que empezó a usar el nombre",
+                    "en": "The date you started using the name"
+                }
+            ],
+            "after_summary": {
+                "es": "Usted firma, envía el formulario con un cheque o giro postal, y después publica un aviso en un periódico por 4 semanas.",
+                "en": "You sign, mail the form with a check or money order, then publish a notice in a newspaper for 4 weeks."
+            },
+            "when": {
+                "business_type": [
+                    "sole_prop",
+                    "married_couple"
+                ],
+                "name_has_surname": [
+                    "no"
+                ],
+                "county": [
+                    "san-bernardino"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "owners",
+                "started"
+            ],
+            "outputs": [
+                {
+                    "pdf_checkbox": "FBN Statement",
+                    "option": "Filing",
+                    "line": "Fictitious Business Name Statement — Filing",
+                    "line_es": "Declaración de nombre comercial — registro nuevo",
+                    "order": 1
+                },
+                {
+                    "pdf_field": "LIST  FICTITIOUS BUSINESS NAME  BELOW as shown in the Articles of IncOrgReg",
+                    "template": "{biz_name}",
+                    "line": "1 Fictitious Business Name",
+                    "line_es": "1 Nombre comercial",
+                    "order": 10
+                },
+                {
+                    "pdf_field": "County of Principal Place of Business",
+                    "template": "{$county}",
+                    "line": "County of Principal Place of Business",
+                    "line_es": "Condado del lugar principal del negocio",
+                    "order": 11
+                },
+                {
+                    "pdf_field": "Street Address of Principal Place of Business PO Box or PMB address NOT acceptable",
+                    "template": "{biz_street}",
+                    "line": "2 Street Address of Principal Place of Business",
+                    "line_es": "2 Dirección del negocio",
+                    "order": 20
+                },
+                {
+                    "pdf_field": "City 1",
+                    "template": "{biz_city}",
+                    "line": "City",
+                    "line_es": "Ciudad",
+                    "order": 21
+                },
+                {
+                    "pdf_field": "State",
+                    "value": "CA",
+                    "line": "State",
+                    "line_es": "Estado",
+                    "order": 22
+                },
+                {
+                    "pdf_field": "Zip Code",
+                    "template": "{biz_zip}",
+                    "line": "Zip Code",
+                    "line_es": "Código postal",
+                    "order": 23
+                },
+                {
+                    "pdf_field": "Mailing Address Optional",
+                    "template": "{mail_street}",
+                    "when": {
+                        "mail_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "Mailing Address (Optional)",
+                    "line_es": "Dirección postal (opcional)",
+                    "order": 24
+                },
+                {
+                    "pdf_field": "City 2",
+                    "template": "{mail_city}",
+                    "when": {
+                        "mail_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "City",
+                    "line_es": "Ciudad",
+                    "order": 25
+                },
+                {
+                    "pdf_field": "State_2",
+                    "template": "{mail_state}",
+                    "when": {
+                        "mail_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "State",
+                    "line_es": "Estado",
+                    "order": 26
+                },
+                {
+                    "pdf_field": "Zip Code_2",
+                    "template": "{mail_zip}",
+                    "when": {
+                        "mail_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "Zip Code",
+                    "line_es": "Código postal",
+                    "order": 27
+                },
+                {
+                    "pdf_field": "1 Name of  Individual  Registrant First name",
+                    "template": "{reg1_first}",
+                    "line": "3 (1) Name of Individual Registrant (First name)",
+                    "line_es": "3 (1) Primer nombre del dueño",
+                    "order": 30
+                },
+                {
+                    "pdf_field": "Middle initial only",
+                    "template": "{reg1_middle:initial}",
+                    "line": "(Middle initial only)",
+                    "line_es": "(Solo la inicial del segundo nombre)",
+                    "order": 31
+                },
+                {
+                    "pdf_field": "Last name",
+                    "template": "{reg1_last}",
+                    "line": "(Last name)",
+                    "line_es": "(Apellido)",
+                    "order": 32
+                },
+                {
+                    "pdf_field": "Residence Street AddressCorporation or LLC Street Address",
+                    "template": "{res1_street}",
+                    "line": "Residence Street Address",
+                    "line_es": "Domicilio",
+                    "order": 33
+                },
+                {
+                    "pdf_field": "City 3",
+                    "template": "{res1_city}",
+                    "line": "City",
+                    "line_es": "Ciudad",
+                    "order": 34
+                },
+                {
+                    "pdf_field": "State_3",
+                    "template": "{res1_state}",
+                    "line": "State",
+                    "line_es": "Estado",
+                    "order": 35
+                },
+                {
+                    "pdf_field": "Zip Code_3",
+                    "template": "{res1_zip}",
+                    "line": "Zip Code",
+                    "line_es": "Código postal",
+                    "order": 36
+                },
+                {
+                    "pdf_field": "2 Name of Individual Registrant First name",
+                    "template": "{reg2_first}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ]
+                    },
+                    "line": "(2) Name of Individual Registrant (First name)",
+                    "line_es": "(2) Primer nombre del segundo dueño",
+                    "order": 40
+                },
+                {
+                    "pdf_field": "Middle initial only_2",
+                    "template": "{reg2_middle:initial}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ]
+                    },
+                    "line": "(Middle initial only)",
+                    "line_es": "(Solo la inicial del segundo nombre)",
+                    "order": 41
+                },
+                {
+                    "pdf_field": "Last Name",
+                    "template": "{reg2_last}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ]
+                    },
+                    "line": "(Last name)",
+                    "line_es": "(Apellido)",
+                    "order": 42
+                },
+                {
+                    "pdf_field": "Residence Street AddressCorporation or LLC Street Address_2",
+                    "template": "{res1_street}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "yes"
+                        ]
+                    },
+                    "line": "Residence Street Address",
+                    "line_es": "Domicilio",
+                    "order": 43
+                },
+                {
+                    "pdf_field": "City 4",
+                    "template": "{res1_city}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "yes"
+                        ]
+                    },
+                    "line": "City",
+                    "line_es": "Ciudad",
+                    "order": 44
+                },
+                {
+                    "pdf_field": "State_4",
+                    "template": "{res1_state}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "yes"
+                        ]
+                    },
+                    "line": "State",
+                    "line_es": "Estado",
+                    "order": 45
+                },
+                {
+                    "pdf_field": "Zip Code_4",
+                    "template": "{res1_zip}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "yes"
+                        ]
+                    },
+                    "line": "Zip Code",
+                    "line_es": "Código postal",
+                    "order": 46
+                },
+                {
+                    "pdf_field": "Residence Street AddressCorporation or LLC Street Address_2",
+                    "template": "{res2_street}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "Residence Street Address",
+                    "line_es": "Domicilio",
+                    "order": 43
+                },
+                {
+                    "pdf_field": "City 4",
+                    "template": "{res2_city}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "City",
+                    "line_es": "Ciudad",
+                    "order": 44
+                },
+                {
+                    "pdf_field": "State_4",
+                    "template": "{res2_state}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "State",
+                    "line_es": "Estado",
+                    "order": 45
+                },
+                {
+                    "pdf_field": "Zip Code_4",
+                    "template": "{res2_zip}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "Zip Code",
+                    "line_es": "Código postal",
+                    "order": 46
+                },
+                {
+                    "pdf_checkbox": "Additonal Names",
+                    "option": "Individual",
+                    "when": {
+                        "business_type": [
+                            "sole_prop"
+                        ]
+                    },
+                    "line": "4 This business is conducted by: An Individual",
+                    "line_es": "4 Este negocio lo maneja: una persona",
+                    "order": 50
+                },
+                {
+                    "pdf_checkbox": "Additonal Names",
+                    "option": "married couple",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ]
+                    },
+                    "line": "4 This business is conducted by: A Married Couple",
+                    "line_es": "4 Este negocio lo maneja: un matrimonio",
+                    "order": 50
+                },
+                {
+                    "pdf_field": "Registrant  commenced  to transact business under the fictitious business name or names listed above on do not enter a future date",
+                    "template": "{started_date}",
+                    "when": {
+                        "started": [
+                            "yes"
+                        ]
+                    },
+                    "line": "5 Registrant commenced to transact business under the fictitious business name(s) listed above on",
+                    "line_es": "5 Empezó a usar el nombre comercial el día",
+                    "order": 60
+                },
+                {
+                    "pdf_field": "Registrant  commenced  to transact business under the fictitious business name or names listed above on do not enter a future date",
+                    "value": "Not applicable",
+                    "when": {
+                        "started": [
+                            "no"
+                        ]
+                    },
+                    "line": "5 Registrant commenced to transact business ... on",
+                    "line_es": "5 Todavía no empieza (el formulario pide escribir \"Not applicable\")",
+                    "order": 60
+                },
+                {
+                    "pdf_field": "Person Signing",
+                    "template": "{reg1_first} {reg1_middle} {reg1_last}",
+                    "line": "6 Printed Name of Person Signing",
+                    "line_es": "6 Nombre de quien firma",
+                    "order": 70
+                },
+                {
+                    "pdf_field": "Person Signing_2",
+                    "value": "Owner",
+                    "line": "Printed Title of Person Signing",
+                    "line_es": "Cargo de quien firma",
+                    "order": 71
+                }
+            ],
+            "after": [
+                {
+                    "es": "Revise el formulario. Si algo está mal, corríjalo en esta herramienta y cree el PDF otra vez. El condado no acepta tachones.",
+                    "en": "Check the form. If something is wrong, fix it in this tool and create the PDF again. The county does not accept crossed-out text."
+                },
+                {
+                    "es": "Firme en la línea \"Signature\" y escriba la fecha. Si son un matrimonio, firma uno de los dos.",
+                    "en": "Sign on the \"Signature\" line and write the date. For a married couple, one spouse signs."
+                },
+                {
+                    "es": "Envíelo por correo con un cheque o giro postal a nombre de \"San Bernardino County\" a: County Clerk, 222 W. Hospitality Lane, San Bernardino, CA 92415-0022.",
+                    "en": "Mail it with a check or money order payable to \"San Bernardino County\" to: County Clerk, 222 W. Hospitality Lane, San Bernardino, CA 92415-0022."
+                },
+                {
+                    "es": "Si prefiere ir en persona o hacerlo en línea, el condado le pide llenar su solicitud en línea primero. Puede copiar los datos de este formulario.",
+                    "en": "If you prefer to go in person or file online, the county asks you to complete its online application first. You can copy the details from this form."
+                },
+                {
+                    "es": "Dentro de 45 días después de registrarlo, publique el aviso en un periódico autorizado (adjudicated newspaper) del condado, una vez por semana durante 4 semanas seguidas. El condado tiene la lista de periódicos.",
+                    "en": "Within 45 days after filing, publish the notice in an adjudicated newspaper in the county, once a week for 4 weeks in a row. The county has the list of newspapers."
+                },
+                {
+                    "es": "El registro vence a los 5 años. Guarde su copia: el banco se la puede pedir.",
+                    "en": "The registration expires after 5 years. Keep your copy: your bank may ask for it."
+                }
+            ]
+        },
+        {
+            "id": "ca-fbn-riverside",
+            "order": 1,
+            "name": {
+                "es": "Nombre comercial (DBA) — Condado de Riverside",
+                "en": "Fictitious Business Name (DBA) — Riverside County"
+            },
+            "agency": {
+                "es": "Secretario y Registrador del Condado de Riverside (County Clerk-Recorder)",
+                "en": "Riverside County Clerk-Recorder"
+            },
+            "method": "pdf",
+            "output": "pdf",
+            "template": "Packet 03 - FBN Packet.pdf",
+            "source_url": "https://rivcoacr.org/media/Forms/County_Clerk/Fictitious_Business_Names/Packet%2003%20-%20FBN%20Packet.pdf",
+            "form_revision": "ACR 500",
+            "file_name": "FBN-Riverside",
+            "url": "https://rivcoacr.org/FictitiousBusinessNames",
+            "fee": {
+                "es": "$66 por un nombre y un dueño (incluye una copia certificada). Revise la tarifa nueva de 2027 en el sitio del condado.",
+                "en": "$66 for one name and one owner (includes a certified copy). Check the new 2027 fee on the county's website."
+            },
+            "deadline": {
+                "es": "Dentro de 40 días después de empezar a usar el nombre.",
+                "en": "Within 40 days of starting to use the name."
+            },
+            "summary": {
+                "es": "Registra el nombre que usa su negocio cuando ese nombre no incluye su apellido. Este formulario es para enviarlo por correo. El condado también acepta solicitudes en línea.",
+                "en": "Registers the name your business uses when it doesn't include your last name. This form is for filing by mail. The county also accepts online applications."
+            },
+            "need": [
+                {
+                    "es": "El nombre del negocio, escrito exactamente como lo usa",
+                    "en": "The business name, written exactly as you use it"
+                },
+                {
+                    "es": "La dirección del negocio y la de su casa",
+                    "en": "The business address and your home address"
+                },
+                {
+                    "es": "La fecha en que empezó a usar el nombre",
+                    "en": "The date you started using the name"
+                }
+            ],
+            "after_summary": {
+                "es": "Usted firma, envía el formulario con el pago, y después publica un aviso en un periódico por 4 semanas.",
+                "en": "You sign, mail the form with payment, then publish a notice in a newspaper for 4 weeks."
+            },
+            "when": {
+                "business_type": [
+                    "sole_prop",
+                    "married_couple"
+                ],
+                "name_has_surname": [
+                    "no"
+                ],
+                "county": [
+                    "riverside"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "owners",
+                "started"
+            ],
+            "outputs": [
+                {
+                    "pdf_field": "1a Fictitious Business Name If more than one business name at same address Attach Supplemental Sheet",
+                    "template": "{biz_name}",
+                    "line": "1a. Fictitious Business Name",
+                    "line_es": "1a. Nombre comercial",
+                    "order": 10
+                },
+                {
+                    "pdf_field": "1b List COMPLETE Physical Business Address No PO Boxes or Postal Facilities",
+                    "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                    "line": "1b. Complete Physical Business Address",
+                    "line_es": "1b. Dirección completa del negocio",
+                    "order": 11
+                },
+                {
+                    "pdf_field": "1c Name of County where business is located",
+                    "template": "{$county}",
+                    "line": "1c. Name of County",
+                    "line_es": "1c. Condado",
+                    "order": 12
+                },
+                {
+                    "pdf_field": "Mailing Address If different than business address  optional",
+                    "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                    "when": {
+                        "mail_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "Mailing Address (if different than business address)",
+                    "line_es": "Dirección postal (si es diferente)",
+                    "order": 13
+                },
+                {
+                    "pdf_field": "2a Registrant Information Individual Corp LLC Gen Partner etc",
+                    "template": "{reg1_first} {reg1_middle|-} {reg1_last}",
+                    "line": "2a. Registrant — first, middle and last names (dash if no middle name)",
+                    "line_es": "2a. Dueño — nombre, segundo nombre y apellido (guion si no tiene segundo nombre)",
+                    "order": 20
+                },
+                {
+                    "pdf_field": "Business Mailing Address if Corp or LLC enter the address as set out in its Articles of Inc",
+                    "template": "{res1_street}",
+                    "line": "Address",
+                    "line_es": "Dirección (su domicilio)",
+                    "order": 21
+                },
+                {
+                    "pdf_field": "City",
+                    "template": "{res1_city}, {res1_state} {res1_zip}",
+                    "line": "City, State, Zip",
+                    "line_es": "Ciudad, estado y código postal",
+                    "order": 22
+                },
+                {
+                    "pdf_field": "2b Registrant Information Individual Corp LLC Gen Partner etc",
+                    "template": "{reg2_first} {reg2_middle|-} {reg2_last}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ]
+                    },
+                    "line": "2b. Registrant — first, middle and last names",
+                    "line_es": "2b. Segundo dueño — nombre completo",
+                    "order": 30
+                },
+                {
+                    "pdf_field": "Business Mailing Address if Corp or LLC enter the address as set out in its Articles of Inc_2",
+                    "template": "{res1_street}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "yes"
+                        ]
+                    },
+                    "line": "Address",
+                    "line_es": "Dirección",
+                    "order": 31
+                },
+                {
+                    "pdf_field": "City_2",
+                    "template": "{res1_city}, {res1_state} {res1_zip}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "yes"
+                        ]
+                    },
+                    "line": "City, State, Zip",
+                    "line_es": "Ciudad, estado y código postal",
+                    "order": 32
+                },
+                {
+                    "pdf_field": "Business Mailing Address if Corp or LLC enter the address as set out in its Articles of Inc_2",
+                    "template": "{res2_street}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "Address",
+                    "line_es": "Dirección",
+                    "order": 31
+                },
+                {
+                    "pdf_field": "City_2",
+                    "template": "{res2_city}, {res2_state} {res2_zip}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "res2_same": [
+                            "no"
+                        ]
+                    },
+                    "line": "City, State, Zip",
+                    "line_es": "Ciudad, estado y código postal",
+                    "order": 32
+                },
+                {
+                    "pdf_checkbox": "Individual",
+                    "when": {
+                        "business_type": [
+                            "sole_prop"
+                        ]
+                    },
+                    "line": "3. This business is conducted by: Individual",
+                    "line_es": "3. Este negocio lo maneja: una persona",
+                    "order": 40
+                },
+                {
+                    "pdf_checkbox": "Married Couple",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ]
+                    },
+                    "line": "3. This business is conducted by: Married Couple",
+                    "line_es": "3. Este negocio lo maneja: un matrimonio",
+                    "order": 40
+                },
+                {
+                    "pdf_checkbox": "Registrant",
+                    "when": {
+                        "started": [
+                            "no"
+                        ]
+                    },
+                    "line": "4. Registrant has not yet begun to transact business under the fictitious name(s)",
+                    "line_es": "4. Todavía no empieza a usar el nombre",
+                    "order": 50
+                },
+                {
+                    "pdf_checkbox": "Registrant commenced to transact business under the fictitious business names listed above on",
+                    "when": {
+                        "started": [
+                            "yes"
+                        ]
+                    },
+                    "line": "4. Registrant commenced to transact business ... on",
+                    "line_es": "4. Empezó a usar el nombre el día",
+                    "order": 50
+                },
+                {
+                    "pdf_field": "undefined_2",
+                    "template": "{started_date}",
+                    "when": {
+                        "started": [
+                            "yes"
+                        ]
+                    },
+                    "line": "Date",
+                    "line_es": "Fecha",
+                    "order": 51
+                },
+                {
+                    "pdf_field": "Typed or Printed Names",
+                    "template": "{reg1_first} {reg1_middle} {reg1_last}",
+                    "when": {
+                        "business_type": [
+                            "sole_prop"
+                        ]
+                    },
+                    "line": "Typed or Printed Name(s)",
+                    "line_es": "Nombre(s) en letra de molde",
+                    "order": 60
+                },
+                {
+                    "pdf_field": "Typed or Printed Names",
+                    "template": "{reg1_first} {reg1_middle} {reg1_last} and {reg2_first} {reg2_middle} {reg2_last}",
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ]
+                    },
+                    "line": "Typed or Printed Name(s)",
+                    "line_es": "Nombre(s) en letra de molde",
+                    "order": 60
+                }
+            ],
+            "after": [
+                {
+                    "es": "El PDF incluye todo el paquete del condado. Lea las instrucciones de las primeras páginas; el formulario que se presenta es la página 4.",
+                    "en": "The PDF includes the county's whole packet. Read the instructions on the first pages; the form you file is page 4."
+                },
+                {
+                    "es": "Revise el formulario. El condado no permite cambios ni tachones después de registrarlo, y no devuelve el dinero.",
+                    "en": "Check the form. The county allows no changes or crossed-out text after filing, and gives no refunds."
+                },
+                {
+                    "es": "Firme en la línea de firma. Si son un matrimonio, firmen los dos.",
+                    "en": "Sign on the signature line. For a married couple, both sign."
+                },
+                {
+                    "es": "Envíelo por correo con el pago a: County Clerk-Recorder, P.O. Box 751, Riverside, CA 92502-0751. O llévelo a una de las oficinas del condado (con cita es más rápido).",
+                    "en": "Mail it with payment to: County Clerk-Recorder, P.O. Box 751, Riverside, CA 92502-0751. Or take it to one of the county offices (an appointment is faster)."
+                },
+                {
+                    "es": "Dentro de 45 días después de registrarlo, publique el aviso en un periódico autorizado (adjudicated newspaper) del condado, una vez por semana durante 4 semanas seguidas.",
+                    "en": "Within 45 days after filing, publish the notice in an adjudicated newspaper in the county, once a week for 4 weeks in a row."
+                },
+                {
+                    "es": "El registro vence a los 5 años. Guarde la copia certificada: el banco se la puede pedir.",
+                    "en": "The registration expires after 5 years. Keep the certified copy: your bank may ask for it."
+                }
+            ]
+        },
+        {
+            "id": "ca-fbn-orange",
+            "order": 1,
+            "name": {
+                "es": "Nombre comercial (DBA) — Condado de Orange",
+                "en": "Fictitious Business Name (DBA) — Orange County"
+            },
+            "agency": {
+                "es": "Secretario y Registrador del Condado de Orange (Clerk-Recorder)",
+                "en": "Orange County Clerk-Recorder"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "FBN-Orange",
+            "url": "https://cr.occlerkrecorder.gov/FBNInternet/FBNSearch/Default.aspx",
+            "fee": {
+                "es": "$23 por un nombre y un dueño si termina y paga antes del 31 de diciembre de 2026. Desde el 1 de enero de 2027 cuesta $30.",
+                "en": "$23 for one name and one owner if you finish and pay by December 31, 2026. From January 1, 2027 it costs $30."
+            },
+            "deadline": {
+                "es": "Dentro de 40 días después de empezar a usar el nombre.",
+                "en": "Within 40 days of starting to use the name."
+            },
+            "summary": {
+                "es": "En el Condado de Orange, el nombre comercial se pide en línea (eFBN). Allí mismo verifica su identidad, firma y paga. Esta hoja le dice qué escribir.",
+                "en": "In Orange County, the business name is filed online (eFBN). There you verify your identity, sign and pay. This sheet tells you what to type."
+            },
+            "when": {
+                "business_type": [
+                    "sole_prop",
+                    "married_couple"
+                ],
+                "name_has_surname": [
+                    "no"
+                ],
+                "county": [
+                    "orange"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "owners",
+                "started"
+            ],
+            "screens_verified": false,
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Buscar el nombre",
+                        "en": "Search the name"
+                    },
+                    "rows": [
+                        {
+                            "label": "Business Name",
+                            "label_es": "Nombre del negocio",
+                            "template": "{biz_name}",
+                            "note": {
+                                "es": "Primero busque el nombre para ver si alguien más lo tiene registrado.",
+                                "en": "First search the name to see if someone else has registered it."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Información del negocio",
+                        "en": "Business information"
+                    },
+                    "rows": [
+                        {
+                            "label": "Fictitious Business Name",
+                            "label_es": "Nombre comercial",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Business Address",
+                            "label_es": "Dirección del negocio",
+                            "template": "{biz_street}"
+                        },
+                        {
+                            "label": "City / State / Zip",
+                            "label_es": "Ciudad, estado y código postal",
+                            "template": "{biz_city}, CA {biz_zip}"
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Dueños (registrants)",
+                        "en": "Owners (registrants)"
+                    },
+                    "rows": [
+                        {
+                            "label": "Business conducted by",
+                            "label_es": "Quién maneja el negocio",
+                            "value": {
+                                "es": "An Individual",
+                                "en": "An Individual"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business conducted by",
+                            "label_es": "Quién maneja el negocio",
+                            "value": {
+                                "es": "A Married Couple",
+                                "en": "A Married Couple"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Registrant Name",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}"
+                        },
+                        {
+                            "label": "Residence Address",
+                            "label_es": "Domicilio",
+                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}"
+                        },
+                        {
+                            "label": "Registrant Name (2)",
+                            "label_es": "Nombre del segundo dueño",
+                            "template": "{reg2_first} {reg2_middle} {reg2_last}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Residence Address (2)",
+                            "label_es": "Domicilio del segundo dueño",
+                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ],
+                                "res2_same": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Residence Address (2)",
+                            "label_es": "Domicilio del segundo dueño",
+                            "template": "{res2_street}, {res2_city}, {res2_state} {res2_zip}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ],
+                                "res2_same": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Fecha de inicio",
+                        "en": "Start date"
+                    },
+                    "rows": [
+                        {
+                            "label": "Date registrant commenced to transact business",
+                            "label_es": "Fecha en que empezó a usar el nombre",
+                            "template": "{started_date}",
+                            "when": {
+                                "started": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Date registrant commenced to transact business",
+                            "label_es": "Fecha en que empezó a usar el nombre",
+                            "value": {
+                                "es": "Not applicable",
+                                "en": "Not applicable"
+                            },
+                            "note": {
+                                "es": "Todavía no empieza. Elija la opción que lo indica.",
+                                "en": "Not started yet. Choose the option that says so."
+                            },
+                            "when": {
+                                "started": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Identidad, firma y pago",
+                        "en": "Identity, signature and payment"
+                    },
+                    "rows": [
+                        {
+                            "label": "Identity verification",
+                            "label_es": "Verificación de identidad",
+                            "value": {
+                                "es": "",
+                                "en": ""
+                            },
+                            "note": {
+                                "es": "El sitio verifica su identidad en línea. Tenga su identificación a la mano.",
+                                "en": "The site verifies your identity online. Have your ID ready."
+                            }
+                        },
+                        {
+                            "label": "Electronic signature",
+                            "label_es": "Firma electrónica",
+                            "value": {
+                                "es": "",
+                                "en": ""
+                            },
+                            "note": {
+                                "es": "Firma usted mismo, declarando que la información es verdadera.",
+                                "en": "You sign yourself, declaring the information is true."
+                            }
+                        },
+                        {
+                            "label": "Payment",
+                            "label_es": "Pago",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Pague en línea con tarjeta.",
+                                "en": "Pay online by card."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Guarde el número de confirmación que le da el sitio.",
+                    "en": "Keep the confirmation number the site gives you."
+                },
+                {
+                    "es": "Dentro de 45 días después de registrarlo, publique el aviso en un periódico autorizado (adjudicated newspaper) del condado, una vez por semana durante 4 semanas seguidas. El condado tiene la lista de periódicos.",
+                    "en": "Within 45 days after filing, publish the notice in an adjudicated newspaper in the county, once a week for 4 weeks in a row. The county has the list of newspapers."
+                },
+                {
+                    "es": "El registro vence a los 5 años.",
+                    "en": "The registration expires after 5 years."
+                }
+            ]
+        },
+        {
+            "id": "ca-fbn",
+            "order": 1,
+            "name": {
+                "es": "Nombre comercial (DBA / Fictitious Business Name)",
+                "en": "Fictitious Business Name (DBA)"
+            },
+            "agency": {
+                "es": "Secretario del condado (County Clerk)",
+                "en": "County Clerk"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "FBN",
+            "fee": {
+                "es": "La fija cada condado.",
+                "en": "Set by each county."
+            },
+            "deadline": {
+                "es": "Dentro de 40 días después de empezar a usar el nombre. Después debe publicarse en un periódico local por 4 semanas.",
+                "en": "Within 40 days of starting to use the name. It must then be published in a local newspaper for 4 weeks."
+            },
+            "summary": {
+                "es": "Registra el nombre que usa su negocio cuando ese nombre no incluye su apellido. Cada condado tiene su propio formulario o solicitud en línea. Esta hoja reúne los datos que casi todos piden.",
+                "en": "Registers the name your business uses when it doesn't include your last name. Each county has its own form or online application. This sheet gathers the details almost all of them ask for."
+            },
+            "when": {
+                "business_type": [
+                    "sole_prop",
+                    "married_couple"
+                ],
+                "name_has_surname": [
+                    "no"
+                ],
+                "county": {
+                    "not": [
+                        "san-bernardino",
+                        "riverside",
+                        "orange"
+                    ]
+                }
+            },
+            "county_specific": true,
+            "fields_from": [
+                "core",
+                "owners",
+                "started"
+            ],
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Nombre y dirección del negocio",
+                        "en": "Business name and address"
+                    },
+                    "rows": [
+                        {
+                            "label": "Fictitious Business Name(s)",
+                            "label_es": "Nombre comercial",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Street Address of Principal Place of Business",
+                            "label_es": "Dirección del negocio",
+                            "template": "{biz_street}"
+                        },
+                        {
+                            "label": "City, State, Zip",
+                            "label_es": "Ciudad, estado y código postal",
+                            "template": "{biz_city}, CA {biz_zip}"
+                        },
+                        {
+                            "label": "County of Principal Place of Business",
+                            "label_es": "Condado",
+                            "template": "{$county}"
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Dueños (registrants)",
+                        "en": "Owners (registrants)"
+                    },
+                    "rows": [
+                        {
+                            "label": "Name of Registrant",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}"
+                        },
+                        {
+                            "label": "Residence Address",
+                            "label_es": "Domicilio",
+                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}"
+                        },
+                        {
+                            "label": "Name of Registrant (2)",
+                            "label_es": "Nombre del segundo dueño",
+                            "template": "{reg2_first} {reg2_middle} {reg2_last}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Residence Address (2)",
+                            "label_es": "Domicilio del segundo dueño",
+                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ],
+                                "res2_same": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Residence Address (2)",
+                            "label_es": "Domicilio del segundo dueño",
+                            "template": "{res2_street}, {res2_city}, {res2_state} {res2_zip}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ],
+                                "res2_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "This business is conducted by",
+                            "label_es": "Quién maneja el negocio",
+                            "value": {
+                                "es": "An Individual",
+                                "en": "An Individual"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "This business is conducted by",
+                            "label_es": "Quién maneja el negocio",
+                            "value": {
+                                "es": "A Married Couple",
+                                "en": "A Married Couple"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Fecha de inicio",
+                        "en": "Start date"
+                    },
+                    "rows": [
+                        {
+                            "label": "Registrant commenced to transact business under the fictitious business name(s) listed above on",
+                            "label_es": "Empezó a usar el nombre el día",
+                            "template": "{started_date}",
+                            "when": {
+                                "started": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Registrant commenced to transact business under the fictitious business name(s) listed above on",
+                            "label_es": "Empezó a usar el nombre el día",
+                            "value": {
+                                "es": "Not applicable",
+                                "en": "Not applicable"
+                            },
+                            "note": {
+                                "es": "Si el formulario tiene una casilla para \"todavía no ha empezado\", márquela en vez de escribir esto.",
+                                "en": "If the form has a box for \"has not yet begun\", check it instead of writing this."
+                            },
+                            "when": {
+                                "started": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Busque en el sitio de su condado el formulario o la solicitud en línea de \"Fictitious Business Name Statement\" y copie los datos de esta hoja.",
+                    "en": "Find your county's \"Fictitious Business Name Statement\" form or online application and copy the details from this sheet."
+                },
+                {
+                    "es": "En el Condado de Los Ángeles, si envía el formulario por correo, también debe enviar una declaración de identidad (Affidavit of Identity) firmada ante un notary public. Un notary public en EE. UU. solo certifica firmas: no da servicios legales.",
+                    "en": "In Los Angeles County, if you file by mail you must also send an Affidavit of Identity signed before a notary public. A US notary public only certifies signatures: they do not provide legal services."
+                },
+                {
+                    "es": "Dentro de 45 días después de registrarlo, publique el aviso en un periódico autorizado (adjudicated newspaper) del condado, una vez por semana durante 4 semanas seguidas.",
+                    "en": "Within 45 days after filing, publish the notice in an adjudicated newspaper in the county, once a week for 4 weeks in a row."
+                },
+                {
+                    "es": "El registro vence a los 5 años.",
+                    "en": "The registration expires after 5 years."
+                }
+            ]
+        },
+        {
+            "id": "ca-business-license",
+            "order": 2,
+            "name": {
+                "es": "Licencia de negocio de la ciudad o del condado",
+                "en": "City or county business license"
+            },
+            "agency": {
+                "es": "Su ciudad, o el condado si está fuera de los límites de una ciudad",
+                "en": "Your city, or the county outside city limits"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "Licencia-de-negocio",
+            "fee": {
+                "es": "La fija cada ciudad. Muchas cobran según lo que vende o gana el negocio al año.",
+                "en": "Set by each city. Many charge based on the business's yearly sales or income."
+            },
+            "summary": {
+                "es": "Casi todas las ciudades piden que los negocios tengan esta licencia. Cada ciudad tiene su propia solicitud. Esta hoja reúne los datos que casi todas piden.",
+                "en": "Almost every city requires businesses to have this license. Each city has its own application. This sheet gathers the details almost all of them ask for."
+            },
+            "when": {
+                "business_type": [
+                    "sole_prop",
+                    "married_couple",
+                    "single_llc"
+                ]
+            },
+            "city_specific": true,
+            "fields_from": [
+                "core",
+                "contact",
+                "started"
+            ],
+            "fields": [
+                {
+                    "id": "emp_count",
+                    "type": "number",
+                    "required": true,
+                    "default": "0",
+                    "label": {
+                        "es": "¿Cuántos empleados tiene?",
+                        "en": "How many employees do you have?"
+                    },
+                    "brief": {
+                        "es": "Sin contarse usted. Escriba 0 si no tiene.",
+                        "en": "Not counting yourself. Enter 0 if none."
+                    }
+                },
+                {
+                    "id": "home_based",
+                    "type": "choice",
+                    "required": true,
+                    "label": {
+                        "es": "¿El negocio funciona desde su casa?",
+                        "en": "Does the business run from your home?"
+                    },
+                    "brief": {
+                        "es": "Muchas ciudades tienen un permiso especial para negocios en casa (home occupation permit).",
+                        "en": "Many cities have a special permit for home-based businesses (home occupation permit)."
+                    },
+                    "options": [
+                        {
+                            "value": "yes",
+                            "en": "Yes",
+                            "label": {
+                                "es": "Sí",
+                                "en": "Yes"
+                            }
+                        },
+                        {
+                            "value": "no",
+                            "en": "No",
+                            "label": {
+                                "es": "No",
+                                "en": "No"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Datos del negocio",
+                        "en": "Business details"
+                    },
+                    "rows": [
+                        {
+                            "label": "Business Name / DBA",
+                            "label_es": "Nombre del negocio",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Business Address",
+                            "label_es": "Dirección del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}"
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Phone",
+                            "label_es": "Teléfono del negocio",
+                            "template": "{phone}"
+                        },
+                        {
+                            "label": "Description of Business",
+                            "label_es": "Descripción del negocio",
+                            "template": "{activity}{activity_other}"
+                        },
+                        {
+                            "label": "Business Start Date",
+                            "label_es": "Fecha de inicio",
+                            "template": "{started_date}",
+                            "when": {
+                                "started": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Number of Employees",
+                            "label_es": "Número de empleados",
+                            "template": "{emp_count}"
+                        },
+                        {
+                            "label": "Home-Based Business",
+                            "label_es": "¿Negocio en casa?",
+                            "template": "{home_based}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Dueño",
+                        "en": "Owner"
+                    },
+                    "rows": [
+                        {
+                            "label": "Owner Name",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}"
+                        },
+                        {
+                            "label": "Ownership Type",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Sole Proprietor",
+                                "en": "Sole Proprietor"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Ownership Type",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Married Couple",
+                                "en": "Married Couple"
+                            },
+                            "note": {
+                                "es": "Si no aparece esta opción, elija la que mejor describa un negocio de dos esposos.",
+                                "en": "If this option isn't listed, choose the one that best describes a business owned by two spouses."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Ownership Type",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Limited Liability Company (LLC)",
+                                "en": "Limited Liability Company (LLC)"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Números que le pueden pedir",
+                        "en": "Numbers you may be asked for"
+                    },
+                    "rows": [
+                        {
+                            "label": "Federal EIN or SSN",
+                            "label_es": "EIN o número de Seguro Social",
+                            "sensitive": true
+                        },
+                        {
+                            "label": "California Seller's Permit Number",
+                            "label_es": "Número de permiso de vendedor",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Solo si vende productos. Es el número que le da el CDTFA.",
+                                "en": "Only if you sell goods. It is the number CDTFA gives you."
+                            }
+                        },
+                        {
+                            "label": "Estimated Annual Gross Receipts",
+                            "label_es": "Ventas o ingresos que espera al año",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Muchas ciudades calculan la tarifa con este número. Escriba su mejor estimado.",
+                                "en": "Many cities calculate the fee with this number. Enter your best estimate."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Busque en el sitio de su ciudad \"Business License\" o \"Business Tax Certificate\". Si su negocio está fuera de los límites de una ciudad, búsquelo en el sitio del condado.",
+                    "en": "Search your city's website for \"Business License\" or \"Business Tax Certificate\". If your business is outside city limits, search the county's website."
+                },
+                {
+                    "es": "Copie los datos de esta hoja en la solicitud y pague la tarifa a la ciudad.",
+                    "en": "Copy the details from this sheet into the application and pay the fee to the city."
+                },
+                {
+                    "es": "Si trabaja desde su casa, pregunte si también necesita un permiso para negocio en casa (home occupation permit).",
+                    "en": "If you work from home, ask whether you also need a home occupation permit."
+                },
+                {
+                    "es": "Ponga la licencia a la vista en su negocio y renuévela cada año.",
+                    "en": "Display the license at your business and renew it every year."
+                }
+            ]
+        },
+        {
+            "id": "ca-sellers-permit",
+            "order": 4,
+            "name": {
+                "es": "Permiso de vendedor (Seller's Permit)",
+                "en": "Seller's permit"
+            },
+            "agency": {
+                "es": "CDTFA (Departamento de Administración de Impuestos y Tarifas de California)",
+                "en": "California Department of Tax and Fee Administration (CDTFA)"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "Permiso-de-vendedor",
+            "url": "https://onlineservices.cdtfa.ca.gov/",
+            "fee": {
+                "es": "Gratis. A veces piden un depósito de seguridad.",
+                "en": "Free. A security deposit is sometimes required."
+            },
+            "summary": {
+                "es": "Lo necesita si vende o renta productos que pagan impuesto de venta. Se pide en línea en el sitio del CDTFA. Esta hoja le dice qué escribir.",
+                "en": "Needed if you sell or lease goods that are subject to sales tax. You apply online on the CDTFA website. This sheet tells you what to type."
+            },
+            "when": {
+                "sells_goods": [
+                    "yes"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "contact",
+                "started"
+            ],
+            "screens_verified": false,
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Empezar el registro",
+                        "en": "Start the registration"
+                    },
+                    "rows": [
+                        {
+                            "label": "Register a New Business Activity",
+                            "label_es": "Registrar una actividad de negocio nueva",
+                            "value": {
+                                "es": "Sales and Use Tax — Seller's Permit",
+                                "en": "Sales and Use Tax — Seller's Permit"
+                            },
+                            "note": {
+                                "es": "En la página del CDTFA, elija registrarse y luego el permiso de vendedor.",
+                                "en": "On the CDTFA page, choose to register and then the seller's permit."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Tipo de dueño",
+                        "en": "Ownership"
+                    },
+                    "rows": [
+                        {
+                            "label": "Ownership Type",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Sole Proprietor",
+                                "en": "Sole Proprietor"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Ownership Type",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Married Co-Ownership",
+                                "en": "Married Co-Ownership"
+                            },
+                            "note": {
+                                "es": "Si el sitio no tiene esta opción, elija la que describa un negocio de dos esposos.",
+                                "en": "If the site doesn't show this option, choose the one for a business owned by two spouses."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Ownership Type",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Limited Liability Company",
+                                "en": "Limited Liability Company"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Owner Name",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}"
+                        },
+                        {
+                            "label": "Social Security Number",
+                            "label_es": "Número de Seguro Social",
+                            "sensitive": true
+                        },
+                        {
+                            "label": "Driver License or State ID Number",
+                            "label_es": "Número de licencia de manejar o identificación",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Le pueden pedir este dato para confirmar quién es.",
+                                "en": "You may be asked for this to confirm your identity."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Datos del negocio",
+                        "en": "Business information"
+                    },
+                    "rows": [
+                        {
+                            "label": "Business Name (DBA)",
+                            "label_es": "Nombre del negocio",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Business Location Address",
+                            "label_es": "Dirección del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}"
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Phone",
+                            "label_es": "Teléfono",
+                            "template": "{phone}"
+                        },
+                        {
+                            "label": "Start Date",
+                            "label_es": "Fecha de inicio de ventas",
+                            "template": "{started_date}",
+                            "when": {
+                                "started": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Description of Products Sold",
+                            "label_es": "Qué vende",
+                            "template": "{activity}{activity_other}"
+                        },
+                        {
+                            "label": "Estimated Monthly Taxable Sales",
+                            "label_es": "Ventas con impuesto que espera al mes",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Su mejor estimado, en dólares. El CDTFA lo usa para decidir cada cuánto declara.",
+                                "en": "Your best estimate, in dollars. CDTFA uses it to decide how often you file."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Banco y proveedores",
+                        "en": "Bank and suppliers"
+                    },
+                    "rows": [
+                        {
+                            "label": "Bank Information",
+                            "label_es": "Datos de su banco",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Le pueden pedir el nombre de su banco. Escríbalo usted.",
+                                "en": "You may be asked for your bank's name. Type it yourself."
+                            }
+                        },
+                        {
+                            "label": "Major Suppliers",
+                            "label_es": "Proveedores principales",
+                            "sensitive": true,
+                            "note": {
+                                "es": "A quién le compra lo que vende.",
+                                "en": "Who you buy your goods from."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Revise todo antes de enviar. Guarde el número de confirmación.",
+                    "en": "Review everything before you submit. Keep the confirmation number."
+                },
+                {
+                    "es": "El CDTFA le enviará su permiso. Si le pide un depósito de seguridad, se lo dirá por escrito.",
+                    "en": "CDTFA will send your permit. If it requires a security deposit, it will tell you in writing."
+                },
+                {
+                    "es": "Ponga el permiso a la vista en su negocio.",
+                    "en": "Display the permit at your business."
+                },
+                {
+                    "es": "Cobre el impuesto de venta y declare sus ventas al CDTFA en las fechas que le indique, aunque no haya vendido nada.",
+                    "en": "Collect sales tax and report your sales to CDTFA on the dates it gives you, even if you sold nothing."
+                }
+            ]
+        },
+        {
+            "id": "ca-llc-1",
+            "order": 5,
+            "name": {
+                "es": "Formación de LLC (Articles of Organization, LLC-1)",
+                "en": "LLC Articles of Organization (LLC-1)"
+            },
+            "agency": {
+                "es": "Secretario de Estado de California (bizfile Online)",
+                "en": "California Secretary of State (bizfile Online)"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "LLC-1",
+            "url": "https://bizfileonline.sos.ca.gov/",
+            "fee": {
+                "es": "$70, más $20 por la Declaración de Información (Statement of Information) dentro de 90 días.",
+                "en": "$70, plus $20 for the Statement of Information within 90 days."
+            },
+            "warning": {
+                "es": "Toda LLC en California debe pagar por lo menos $800 al año a la Junta de Impuestos (Franchise Tax Board), aunque no tenga ganancias.",
+                "en": "Every California LLC owes the Franchise Tax Board at least $800 a year, even with no profit."
+            },
+            "summary": {
+                "es": "Registra su LLC con el estado. Se hace solo en línea, en bizfile. Esta hoja le dice qué escribir.",
+                "en": "Registers your LLC with the state. Online only, on bizfile. This sheet tells you what to type."
+            },
+            "when": {
+                "business_type": [
+                    "single_llc"
+                ]
+            },
+            "screens_verified": false,
+            "fields": [
+                {
+                    "id": "llc_name",
+                    "type": "text",
+                    "required": true,
+                    "share": "business_name",
+                    "maxlength": 100,
+                    "label": {
+                        "es": "Nombre de la LLC",
+                        "en": "LLC name"
+                    },
+                    "brief": {
+                        "es": "Debe terminar en \"LLC\" o \"Limited Liability Company\". Por ejemplo: Tacos El Güero LLC.",
+                        "en": "It must end in \"LLC\" or \"Limited Liability Company\". For example: Tacos El Güero LLC."
+                    },
+                    "expanded": {
+                        "es": "Busque primero en bizfile que nadie más tenga ese nombre. Escríbalo exactamente como quiere que quede registrado.",
+                        "en": "First search bizfile to make sure no one else has the name. Write it exactly as you want it registered."
+                    },
+                    "official_text": "LLC Name",
+                    "official_text_es": "Nombre de la LLC",
+                    "example": "Tacos El Güero LLC"
+                },
+                {
+                    "id": "llc_street",
+                    "type": "text",
+                    "required": true,
+                    "group": "llc_addr",
+                    "share": "biz_street",
+                    "maxlength": 60,
+                    "group_title": {
+                        "es": "Dirección principal de la LLC",
+                        "en": "LLC principal address"
+                    },
+                    "label": {
+                        "es": "Calle y número",
+                        "en": "Street and number"
+                    },
+                    "brief": {
+                        "es": "Una dirección física. No puede ser un apartado postal.",
+                        "en": "A physical address. It cannot be a P.O. box."
+                    },
+                    "official_text": "Principal Office Address",
+                    "official_text_es": "Dirección de la oficina principal"
+                },
+                {
+                    "id": "llc_city",
+                    "type": "text",
+                    "required": true,
+                    "group": "llc_addr",
+                    "share": "biz_city",
+                    "maxlength": 40,
+                    "label": {
+                        "es": "Ciudad",
+                        "en": "City"
+                    },
+                    "brief": {
+                        "es": "La ciudad de esa dirección.",
+                        "en": "The city of that address."
+                    }
+                },
+                {
+                    "id": "llc_zip",
+                    "type": "zip",
+                    "required": true,
+                    "group": "llc_addr",
+                    "share": "biz_zip",
+                    "label": {
+                        "es": "Código postal (ZIP)",
+                        "en": "ZIP code"
+                    },
+                    "brief": {
+                        "es": "Los 5 números del código postal.",
+                        "en": "The 5-digit ZIP code."
+                    }
+                },
+                {
+                    "id": "agent_type",
+                    "type": "choice",
+                    "required": true,
+                    "label": {
+                        "es": "¿Quién recibirá los documentos legales de la LLC?",
+                        "en": "Who will receive the LLC's legal papers?"
+                    },
+                    "brief": {
+                        "es": "Se llama agente para recibir notificaciones (agent for service of process). Debe tener una dirección en California.",
+                        "en": "This is the agent for service of process. They must have a California address."
+                    },
+                    "expanded": {
+                        "es": "Puede ser usted mismo u otra persona que viva en California, o una compañía que ofrece este servicio. Esta herramienta no puede decirle cuál le conviene.",
+                        "en": "It can be you, another person living in California, or a company that offers this service. This tool can't tell you which is best for you."
+                    },
+                    "official_text": "Agent for Service of Process",
+                    "official_text_es": "Agente para recibir notificaciones legales",
+                    "options": [
+                        {
+                            "value": "me",
+                            "en": "Individual",
+                            "label": {
+                                "es": "Yo mismo",
+                                "en": "Myself"
+                            }
+                        },
+                        {
+                            "value": "person",
+                            "en": "Individual",
+                            "label": {
+                                "es": "Otra persona",
+                                "en": "Another person"
+                            }
+                        },
+                        {
+                            "value": "company",
+                            "en": "Corporation",
+                            "label": {
+                                "es": "Una compañía de agentes registrados",
+                                "en": "A registered agent company"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "agent_name",
+                    "type": "text",
+                    "required": true,
+                    "maxlength": 80,
+                    "show_if": {
+                        "agent_type": [
+                            "person",
+                            "company"
+                        ]
+                    },
+                    "label": {
+                        "es": "Nombre del agente",
+                        "en": "Agent's name"
+                    },
+                    "brief": {
+                        "es": "El nombre completo de la persona o de la compañía.",
+                        "en": "The full name of the person or company."
+                    }
+                },
+                {
+                    "id": "agent_street",
+                    "type": "text",
+                    "required": true,
+                    "group": "agent_addr",
+                    "maxlength": 60,
+                    "show_if": {
+                        "agent_type": [
+                            "me",
+                            "person"
+                        ]
+                    },
+                    "group_title": {
+                        "es": "Dirección del agente en California",
+                        "en": "Agent's California address"
+                    },
+                    "label": {
+                        "es": "Calle y número",
+                        "en": "Street and number"
+                    },
+                    "brief": {
+                        "es": "Una dirección física en California donde se puedan entregar documentos.",
+                        "en": "A physical California address where papers can be delivered."
+                    }
+                },
+                {
+                    "id": "agent_city",
+                    "type": "text",
+                    "required": true,
+                    "group": "agent_addr",
+                    "maxlength": 40,
+                    "show_if": {
+                        "agent_type": [
+                            "me",
+                            "person"
+                        ]
+                    },
+                    "label": {
+                        "es": "Ciudad",
+                        "en": "City"
+                    },
+                    "brief": {
+                        "es": "La ciudad de esa dirección.",
+                        "en": "The city of that address."
+                    }
+                },
+                {
+                    "id": "agent_zip",
+                    "type": "zip",
+                    "required": true,
+                    "group": "agent_addr",
+                    "show_if": {
+                        "agent_type": [
+                            "me",
+                            "person"
+                        ]
+                    },
+                    "label": {
+                        "es": "Código postal (ZIP)",
+                        "en": "ZIP code"
+                    },
+                    "brief": {
+                        "es": "Los 5 números del código postal.",
+                        "en": "The 5-digit ZIP code."
+                    }
+                },
+                {
+                    "id": "management",
+                    "type": "choice",
+                    "required": true,
+                    "label": {
+                        "es": "¿Quién va a manejar la LLC?",
+                        "en": "Who will manage the LLC?"
+                    },
+                    "brief": {
+                        "es": "Bizfile pregunta si la manejan sus dueños (members) o uno o más gerentes (managers).",
+                        "en": "Bizfile asks whether its owners (members) or one or more managers run it."
+                    },
+                    "expanded": {
+                        "es": "Si usted es el único dueño y la va a manejar usted, normalmente se elige \"All LLC Member(s)\". Esta herramienta no puede decirle cuál le conviene; puede pedir ayuda gratis en un centro SBDC.",
+                        "en": "If you are the only owner and will run it, people usually choose \"All LLC Member(s)\". This tool can't tell you which is best; you can get free help at an SBDC."
+                    },
+                    "official_text": "Management Structure",
+                    "official_text_es": "Estructura de administración",
+                    "options": [
+                        {
+                            "value": "members",
+                            "en": "All LLC Member(s)",
+                            "label": {
+                                "es": "Los dueños (members)",
+                                "en": "The owners (members)"
+                            }
+                        },
+                        {
+                            "value": "one_manager",
+                            "en": "One Manager",
+                            "label": {
+                                "es": "Un gerente (manager)",
+                                "en": "One manager"
+                            }
+                        },
+                        {
+                            "value": "managers",
+                            "en": "More than One Manager",
+                            "label": {
+                                "es": "Más de un gerente",
+                                "en": "More than one manager"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "org_first",
+                    "type": "text",
+                    "required": true,
+                    "group": "organizer",
+                    "share": "owner_first",
+                    "maxlength": 40,
+                    "group_title": {
+                        "es": "Quién presenta la solicitud (organizer)",
+                        "en": "Who files it (organizer)"
+                    },
+                    "label": {
+                        "es": "Primer nombre",
+                        "en": "First name"
+                    },
+                    "brief": {
+                        "es": "Normalmente es usted, el dueño.",
+                        "en": "Usually you, the owner."
+                    }
+                },
+                {
+                    "id": "org_last",
+                    "type": "text",
+                    "required": true,
+                    "group": "organizer",
+                    "share": "owner_last",
+                    "maxlength": 50,
+                    "label": {
+                        "es": "Apellido(s)",
+                        "en": "Last name(s)"
+                    },
+                    "brief": {
+                        "es": "Como aparecen en su identificación.",
+                        "en": "As they appear on your ID."
+                    }
+                }
+            ],
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Empezar",
+                        "en": "Start"
+                    },
+                    "rows": [
+                        {
+                            "label": "Register a Business",
+                            "label_es": "Registrar un negocio",
+                            "value": {
+                                "es": "Articles of Organization - CA LLC",
+                                "en": "Articles of Organization - CA LLC"
+                            },
+                            "note": {
+                                "es": "Inicie sesión en bizfile y elija este formulario.",
+                                "en": "Log in to bizfile and choose this form."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Nombre",
+                        "en": "Name"
+                    },
+                    "rows": [
+                        {
+                            "label": "LLC Name",
+                            "label_es": "Nombre de la LLC",
+                            "template": "{llc_name}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Direcciones",
+                        "en": "Addresses"
+                    },
+                    "rows": [
+                        {
+                            "label": "Principal Office Address",
+                            "label_es": "Dirección principal",
+                            "template": "{llc_street}, {llc_city}, CA {llc_zip}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Agente para notificaciones",
+                        "en": "Agent for service of process"
+                    },
+                    "rows": [
+                        {
+                            "label": "Agent Type",
+                            "label_es": "Tipo de agente",
+                            "template": "{agent_type}"
+                        },
+                        {
+                            "label": "Agent Name",
+                            "label_es": "Nombre del agente",
+                            "template": "{org_first} {org_last}",
+                            "when": {
+                                "agent_type": [
+                                    "me"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Agent Name",
+                            "label_es": "Nombre del agente",
+                            "template": "{agent_name}",
+                            "when": {
+                                "agent_type": [
+                                    "person",
+                                    "company"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Agent Address (California)",
+                            "label_es": "Dirección del agente",
+                            "template": "{agent_street}, {agent_city}, CA {agent_zip}",
+                            "when": {
+                                "agent_type": [
+                                    "me",
+                                    "person"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Administración",
+                        "en": "Management"
+                    },
+                    "rows": [
+                        {
+                            "label": "Management Structure",
+                            "label_es": "Quién maneja la LLC",
+                            "template": "{management}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Firma y pago",
+                        "en": "Signature and payment"
+                    },
+                    "rows": [
+                        {
+                            "label": "Organizer Name",
+                            "label_es": "Nombre de quien presenta",
+                            "template": "{org_first} {org_last}"
+                        },
+                        {
+                            "label": "Payment",
+                            "label_es": "Pago",
+                            "sensitive": true,
+                            "note": {
+                                "es": "$70, con tarjeta en bizfile.",
+                                "en": "$70, by card on bizfile."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Guarde el número de confirmación y el certificado que le envíe el Secretario de Estado.",
+                    "en": "Keep the confirmation number and the certificate the Secretary of State sends you."
+                },
+                {
+                    "es": "Dentro de 90 días, presente la Declaración de Información (Statement of Information, LLC-12) en bizfile. Cuesta $20.",
+                    "en": "Within 90 days, file the Statement of Information (LLC-12) on bizfile. It costs $20."
+                },
+                {
+                    "es": "Pida el EIN de la LLC al IRS después de formarla.",
+                    "en": "Apply for the LLC's EIN with the IRS after forming it."
+                },
+                {
+                    "es": "Recuerde: la LLC debe pagar por lo menos $800 al año a la Junta de Impuestos de California (Franchise Tax Board).",
+                    "en": "Remember: the LLC owes at least $800 a year to the California Franchise Tax Board."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,614 @@
+{
+  "state": "US",
+  "last_verified": "2026-12-10",
+  "status": "draft — Spanish text not yet approved by the reviewer. SS-4 mapped to Rev. December 2026. Fax number and mailing address to confirm against the current SS-4 instructions.",
+  "name": { "es": "Federal", "en": "Federal" },
+
+  "intake": [
+    {
+      "id": "has_employees",
+      "label": { "es": "¿Tiene empleados o piensa contratar pronto?", "en": "Do you have employees, or plan to hire soon?" },
+      "brief": { "es": "Un empleado es alguien a quien usted le paga un sueldo de forma regular.", "en": "An employee is someone you pay wages to on a regular basis." },
+      "options": [
+        { "value": "yes", "label": { "es": "Sí", "en": "Yes" } },
+        { "value": "no", "label": { "es": "No", "en": "No" } }
+      ]
+    },
+    {
+      "id": "ein_requested",
+      "label": { "es": "¿Su banco o su ciudad le pidió un número EIN?", "en": "Has your bank or city asked you for an EIN?" },
+      "brief": { "es": "El EIN es un número de identificación del negocio que da el IRS. Es gratis.", "en": "An EIN is a business ID number issued by the IRS. It is free." },
+      "options": [
+        { "value": "yes", "label": { "es": "Sí", "en": "Yes" } },
+        { "value": "no", "label": { "es": "No / no sé", "en": "No / not sure" } }
+      ]
+    }
+  ],
+
+  "filings": [
+    {
+      "id": "irs-ss4",
+      "order": 3,
+      "name": { "es": "Número EIN del IRS (Formulario SS-4)", "en": "IRS Employer Identification Number (Form SS-4)" },
+      "agency": { "es": "IRS (Servicio de Impuestos Internos)", "en": "IRS (Internal Revenue Service)" },
+      "method": "pdf",
+      "output": "pdf",
+      "template": "fss4.pdf",
+      "source_url": "https://www.irs.gov/pub/irs-pdf/fss4.pdf",
+      "form_revision": "2026-12",
+      "file_name": "SS-4",
+      "url": "https://www.irs.gov/forms-pubs/about-form-ss-4",
+      "fee": { "es": "Gratis.", "en": "Free." },
+      "summary": { "es": "El EIN es un número de 9 dígitos que el IRS le da a su negocio. Es gratis. Aquí llena el Formulario SS-4 para enviarlo al IRS por fax o por correo.", "en": "An EIN is a 9-digit number the IRS gives your business. It is free. Here you fill in Form SS-4 to send to the IRS by fax or mail." },
+      "intro": { "es": "Si tiene SSN o ITIN, también puede pedir el EIN en línea en el sitio del IRS y recibirlo el mismo día. Este formulario es para enviarlo por fax o por correo.", "en": "If you have an SSN or ITIN, you can also apply online on the IRS website and get the EIN the same day. This form is for applying by fax or mail." },
+      "need": [
+        { "es": "Su número de Seguro Social (SSN) o ITIN", "en": "Your Social Security number (SSN) or ITIN" },
+        { "es": "La dirección del negocio y la dirección donde recibe correo", "en": "Your business address and mailing address" },
+        { "es": "La fecha en que empezó el negocio", "en": "The date your business started" },
+        { "es": "Un número de teléfono", "en": "A phone number" }
+      ],
+      "after_summary": { "es": "Usted firma el formulario y lo envía al IRS. Por fax, el IRS normalmente responde en unos 4 días hábiles. Por correo, tarda unas 4 semanas.", "en": "You sign the form and send it to the IRS. By fax, the IRS usually replies in about 4 business days. By mail, it takes about 4 weeks." },
+      "when": { "business_type": ["sole_prop", "married_couple"] },
+      "when_any": [
+        { "has_employees": ["yes"] },
+        { "ein_requested": ["yes"] }
+      ],
+
+      "fields": [
+        {
+          "id": "entity_type",
+          "type": "choice",
+          "required": true,
+          "show_if": { "business_type": ["married_couple"] },
+          "fixed": "sole_prop",
+          "label": { "es": "¿Cómo van a pedir el EIN?", "en": "How will you apply for the EIN?" },
+          "brief": { "es": "El IRS trata de forma distinta a los matrimonios que tienen un negocio juntos. Esta herramienta no puede decirle cuál opción le conviene.", "en": "The IRS treats married couples who own a business together in different ways. This tool cannot tell you which option is right for you." },
+          "expanded": { "es": "Por lo general, el IRS considera que un negocio de dos esposos es una sociedad (partnership). En algunos casos, y en estados como California donde los bienes del matrimonio son de los dos, los esposos pueden elegir otra forma. Esta decisión afecta sus impuestos. Antes de elegir, puede pedir ayuda gratis en un centro SBDC, con SCORE o con un preparador de impuestos.", "en": "Generally, the IRS treats a business owned by two spouses as a partnership. In some cases, and in community property states such as California, spouses can choose another treatment. This decision affects your taxes. Before choosing, you can get free help at an SBDC, from SCORE or from a tax preparer." },
+          "official_text": "9a Type of entity (check only one box)",
+          "official_text_es": "9a Tipo de entidad (marque solo una casilla)",
+          "options": [
+            { "value": "sole_prop", "en": "Sole proprietor", "label": { "es": "A nombre de uno de nosotros (sole proprietor)", "en": "In one spouse's name (sole proprietor)" }, "brief": { "es": "El formulario se llena a nombre de uno de los esposos.", "en": "The form is filled in one spouse's name." } },
+            { "value": "partnership", "en": "Partnership", "label": { "es": "Como sociedad de los dos (partnership)", "en": "As a partnership of both of us" }, "brief": { "es": "El formulario se llena a nombre del negocio de los dos.", "en": "The form is filled in the name of the business you both own." } }
+          ]
+        },
+        {
+          "id": "owner_first",
+          "type": "text",
+          "required": true,
+          "group": "owner",
+          "group_title": { "es": "Nombre del dueño", "en": "Owner's name" },
+          "share": "owner_first",
+          "maxlength": 40,
+          "label": { "es": "Primer nombre", "en": "First name" },
+          "brief": { "es": "Escríbalo como aparece en su tarjeta de Seguro Social o en su carta del ITIN.", "en": "Write it as it appears on your Social Security card or ITIN letter." },
+          "expanded": { "es": "Es la persona responsable del negocio ante el IRS. Si son un matrimonio, escriba el nombre del esposo o la esposa que será la persona responsable.", "en": "This is the person responsible for the business with the IRS. For a married couple, enter the spouse who will be the responsible party." },
+          "official_text": "7c Name of responsible party",
+          "official_text_es": "7c Nombre de la persona responsable",
+          "example": "María"
+        },
+        {
+          "id": "owner_middle",
+          "type": "text",
+          "group": "owner",
+          "share": "owner_middle",
+          "maxlength": 20,
+          "label": { "es": "Segundo nombre o inicial", "en": "Middle name or initial" },
+          "brief": { "es": "Si no tiene, déjelo en blanco.", "en": "Leave blank if you don't have one." },
+          "example": "G."
+        },
+        {
+          "id": "owner_last",
+          "type": "text",
+          "required": true,
+          "group": "owner",
+          "share": "owner_last",
+          "maxlength": 50,
+          "label": { "es": "Apellido(s)", "en": "Last name(s)" },
+          "brief": { "es": "Escriba sus apellidos como aparecen en su tarjeta de Seguro Social o carta del ITIN.", "en": "Write your last names as they appear on your Social Security card or ITIN letter." },
+          "example": "López Ramírez"
+        },
+        {
+          "id": "partnership_name",
+          "type": "text",
+          "required": true,
+          "show_if": { "entity_type": ["partnership"] },
+          "maxlength": 80,
+          "label": { "es": "Nombre legal de la sociedad", "en": "Legal name of the partnership" },
+          "brief": { "es": "El nombre oficial de la sociedad de ustedes dos, como aparece en su acuerdo de sociedad (partnership agreement), si tienen uno.", "en": "The official name of your partnership, as it appears in your partnership agreement, if you have one." },
+          "official_text": "1 Legal name of entity (or individual) for whom the EIN is being requested",
+          "official_text_es": "1 Nombre legal de la entidad (o persona) que pide el EIN",
+          "example": "López and Pérez Partnership",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_2[0]", "order": 10 }
+        },
+        {
+          "id": "trade_name",
+          "type": "text",
+          "share": "business_name",
+          "maxlength": 60,
+          "label": { "es": "Nombre comercial del negocio", "en": "Business trade name" },
+          "brief": { "es": "El nombre que usa su negocio con los clientes, si es diferente de su nombre. Por ejemplo, el nombre de su DBA.", "en": "The name your business uses with customers, if different from your own name. For example, your DBA name." },
+          "expanded": { "es": "Escríbalo igual que en su registro de nombre comercial (DBA), si ya lo tiene. Si su negocio usa solo su nombre, déjelo en blanco.", "en": "Write it the same as on your DBA registration, if you have one. If your business only uses your own name, leave it blank." },
+          "official_text": "2 Trade name of business (if different from name on line 1)",
+          "official_text_es": "2 Nombre comercial del negocio (si es diferente del nombre de la línea 1)",
+          "example": "Tacos El Güero",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_3[0]", "order": 20 }
+        },
+        {
+          "id": "tax_id",
+          "type": "ssn",
+          "required": true,
+          "label": { "es": "Número de Seguro Social (SSN) o ITIN", "en": "Social Security number (SSN) or ITIN" },
+          "brief": { "es": "Son 9 números. Este número no se guarda: solo se escribe en su formulario.", "en": "It has 9 digits. This number is not saved: it is only written on your form." },
+          "expanded": { "es": "El IRS usa este número para saber quién es la persona responsable del negocio. Si no tiene SSN ni ITIN, esta herramienta todavía no puede ayudarle con este formulario: consulte las instrucciones del Formulario SS-4 o pida ayuda gratis en un centro SBDC.", "en": "The IRS uses this number to identify the person responsible for the business. If you have neither an SSN nor an ITIN, this tool cannot help with this form yet: see the Form SS-4 instructions or get free help at an SBDC." },
+          "official_text": "7d SSN, ITIN, or EIN",
+          "official_text_es": "7d Número de Seguro Social, ITIN o EIN",
+          "example": "123-45-6789",
+          "target": [
+            { "pdf_field": "topmostSubform[0].Page1[0].f1_12[0]", "order": 71 },
+            { "pdf_field": "topmostSubform[0].Page1[0].f1_14[0]", "when": { "entity_type": ["sole_prop"] }, "line": "9a Sole proprietor (SSN)", "line_es": "9a Dueño único (SSN)", "order": 91 }
+          ]
+        },
+        {
+          "id": "mail_street",
+          "type": "text",
+          "required": true,
+          "group": "mail",
+          "group_title": { "es": "Dirección donde recibe correo", "en": "Mailing address" },
+          "share": "mail_street",
+          "maxlength": 60,
+          "label": { "es": "Calle y número (o apartado postal)", "en": "Street and number (or P.O. box)" },
+          "brief": { "es": "Aquí le enviará cartas el IRS. Incluya el número de apartamento o suite.", "en": "The IRS will send letters here. Include the apartment or suite number." },
+          "official_text": "4a Mailing address (room, apt., suite no. and street, or P.O. box)",
+          "official_text_es": "4a Dirección postal (número de cuarto, apartamento o suite y calle, o apartado postal)",
+          "example": "1234 Main St Apt 5",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].Line4ReadOrder[0].f1_5[0]", "order": 40 }
+        },
+        {
+          "id": "mail_city",
+          "type": "text",
+          "required": true,
+          "group": "mail",
+          "share": "mail_city",
+          "maxlength": 40,
+          "label": { "es": "Ciudad", "en": "City" },
+          "brief": { "es": "La ciudad de esa dirección.", "en": "The city of that address." },
+          "example": "Fresno"
+        },
+        {
+          "id": "mail_state",
+          "type": "state",
+          "required": true,
+          "group": "mail",
+          "share": "mail_state",
+          "default": "$state_code",
+          "label": { "es": "Estado (2 letras)", "en": "State (2 letters)" },
+          "brief": { "es": "Por ejemplo, CA para California.", "en": "For example, CA for California." }
+        },
+        {
+          "id": "mail_zip",
+          "type": "zip",
+          "required": true,
+          "group": "mail",
+          "share": "mail_zip",
+          "label": { "es": "Código postal (ZIP)", "en": "ZIP code" },
+          "brief": { "es": "Los 5 números del código postal.", "en": "The 5-digit ZIP code." },
+          "example": "93721",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].Line4ReadOrder[0].f1_6[0]", "template": "{mail_city}, {mail_state} {mail_zip}", "line": "4b City, state, and ZIP code", "line_es": "4b Ciudad, estado y código postal", "order": 41 }
+        },
+        {
+          "id": "street_same",
+          "type": "choice",
+          "required": true,
+          "label": { "es": "¿El negocio está en esa misma dirección?", "en": "Is the business at that same address?" },
+          "brief": { "es": "Si el negocio funciona en otro lugar (un local, un puesto), conteste que no.", "en": "If the business operates somewhere else (a shop, a stand), answer no." },
+          "expanded": { "es": "El IRS pide la dirección física del negocio solo si es diferente de la dirección donde recibe correo. No puede ser un apartado postal (P.O. box).", "en": "The IRS asks for the business's physical address only if it is different from the mailing address. It cannot be a P.O. box." },
+          "official_text": "5a Street address (if different) (Don't enter a P.O. box.)",
+          "official_text_es": "5a Dirección física (si es diferente). No escriba un apartado postal.",
+          "options": [
+            { "value": "yes", "label": { "es": "Sí, es la misma", "en": "Yes, the same" } },
+            { "value": "no", "label": { "es": "No, el negocio está en otra dirección", "en": "No, the business is at another address" } }
+          ]
+        },
+        {
+          "id": "biz_street",
+          "type": "text",
+          "required": true,
+          "group": "biz",
+          "group_title": { "es": "Dirección física del negocio", "en": "Business street address" },
+          "show_if": { "street_same": ["no"] },
+          "share": "biz_street",
+          "maxlength": 60,
+          "label": { "es": "Calle y número", "en": "Street and number" },
+          "brief": { "es": "Donde funciona el negocio. No escriba un apartado postal.", "en": "Where the business operates. Don't enter a P.O. box." },
+          "official_text": "5a Street address (if different) (Don't enter a P.O. box.)",
+          "official_text_es": "5a Dirección física (si es diferente). No escriba un apartado postal.",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_7[0]", "order": 50 }
+        },
+        {
+          "id": "biz_city",
+          "type": "text",
+          "required": true,
+          "group": "biz",
+          "show_if": { "street_same": ["no"] },
+          "share": "biz_city",
+          "maxlength": 40,
+          "label": { "es": "Ciudad", "en": "City" },
+          "brief": { "es": "La ciudad donde está el negocio.", "en": "The city where the business is." }
+        },
+        {
+          "id": "biz_state",
+          "type": "state",
+          "required": true,
+          "group": "biz",
+          "show_if": { "street_same": ["no"] },
+          "share": "biz_state",
+          "default": "$state_code",
+          "label": { "es": "Estado (2 letras)", "en": "State (2 letters)" },
+          "brief": { "es": "Por ejemplo, CA para California.", "en": "For example, CA for California." }
+        },
+        {
+          "id": "biz_zip",
+          "type": "zip",
+          "required": true,
+          "group": "biz",
+          "show_if": { "street_same": ["no"] },
+          "share": "biz_zip",
+          "label": { "es": "Código postal (ZIP)", "en": "ZIP code" },
+          "brief": { "es": "Los 5 números del código postal.", "en": "The 5-digit ZIP code." },
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_8[0]", "template": "{biz_city}, {biz_state} {biz_zip}", "line": "5b City, state, and ZIP code", "line_es": "5b Ciudad, estado y código postal", "order": 51 }
+        },
+        {
+          "id": "reason",
+          "type": "choice",
+          "required": true,
+          "label": { "es": "¿Por qué pide el EIN?", "en": "Why are you applying for an EIN?" },
+          "brief": { "es": "Elija la razón principal. El formulario permite marcar solo una.", "en": "Choose the main reason. The form allows only one." },
+          "expanded": { "es": "\"Empezar un negocio\" es para un negocio que necesita un EIN para funcionar. \"Contratar empleados\" es si va a pagar sueldos. \"Abrir una cuenta de banco\" es solo si el banco se lo pide y no necesita el EIN para otra cosa.", "en": "\"Starting a business\" is for a business that needs an EIN to operate. \"Hiring employees\" is if you will pay wages. \"Opening a bank account\" is only if the bank asks for it and you don't need the EIN for anything else." },
+          "official_text": "10 Reason for applying (check only one box)",
+          "official_text_es": "10 Razón por la que pide el EIN (marque solo una casilla)",
+          "options": [
+            { "value": "started", "en": "Started new business", "label": { "es": "Empezar un negocio", "en": "Starting a business" } },
+            { "value": "hired", "en": "Hired employees", "label": { "es": "Contratar empleados", "en": "Hiring employees" } },
+            { "value": "banking", "en": "Banking purpose", "label": { "es": "Abrir una cuenta de banco del negocio", "en": "Opening a business bank account" } }
+          ]
+        },
+        {
+          "id": "date_started",
+          "type": "date",
+          "required": true,
+          "label": { "es": "¿Cuándo empezó su negocio?", "en": "When did your business start?" },
+          "brief": { "es": "La fecha en que empezó a vender o a dar servicios. Si no la sabe exacta, use la más cercana.", "en": "The date you started selling or providing services. If you don't know it exactly, use the closest date." },
+          "official_text": "11 Date business started or acquired (month, day, year)",
+          "official_text_es": "11 Fecha en que empezó o compró el negocio (mes, día, año)",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_31[0]", "order": 110 }
+        },
+        {
+          "id": "closing_month",
+          "type": "select",
+          "required": true,
+          "label": { "es": "Mes en que cierra su año de contabilidad", "en": "Closing month of your accounting year" },
+          "brief": { "es": "Para la mayoría de los dueños únicos es diciembre, porque su año de impuestos es el año calendario.", "en": "For most sole proprietors it is December, because their tax year is the calendar year." },
+          "expanded": { "es": "Es el último mes del año que usa su negocio para sus cuentas e impuestos. Si tiene dudas, consulte las instrucciones del formulario o a un preparador de impuestos.", "en": "It is the last month of the year your business uses for its books and taxes. If unsure, see the form instructions or ask a tax preparer." },
+          "official_text": "12 Closing month of accounting year",
+          "official_text_es": "12 Mes de cierre del año de contabilidad",
+          "options": [
+            { "value": "1", "en": "January", "label": { "es": "Enero", "en": "January" } },
+            { "value": "2", "en": "February", "label": { "es": "Febrero", "en": "February" } },
+            { "value": "3", "en": "March", "label": { "es": "Marzo", "en": "March" } },
+            { "value": "4", "en": "April", "label": { "es": "Abril", "en": "April" } },
+            { "value": "5", "en": "May", "label": { "es": "Mayo", "en": "May" } },
+            { "value": "6", "en": "June", "label": { "es": "Junio", "en": "June" } },
+            { "value": "7", "en": "July", "label": { "es": "Julio", "en": "July" } },
+            { "value": "8", "en": "August", "label": { "es": "Agosto", "en": "August" } },
+            { "value": "9", "en": "September", "label": { "es": "Septiembre", "en": "September" } },
+            { "value": "10", "en": "October", "label": { "es": "Octubre", "en": "October" } },
+            { "value": "11", "en": "November", "label": { "es": "Noviembre", "en": "November" } },
+            { "value": "12", "en": "December", "label": { "es": "Diciembre", "en": "December" } }
+          ],
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_32[0]", "order": 120 }
+        },
+        {
+          "id": "emp_agri",
+          "type": "number",
+          "required": true,
+          "group": "employees",
+          "group_title": { "es": "Empleados en los próximos 12 meses", "en": "Employees in the next 12 months" },
+          "show_if": { "has_employees": ["yes"] },
+          "default": "0",
+          "label": { "es": "Trabajadores del campo (agrícolas)", "en": "Agricultural workers" },
+          "brief": { "es": "El mayor número que espera tener al mismo tiempo. Escriba 0 si no tendrá.", "en": "The most you expect to have at one time. Enter 0 if none." },
+          "official_text": "13 Highest number of employees expected in the next 12 months — Agricultural",
+          "official_text_es": "13 Número más alto de empleados que espera en los próximos 12 meses — Agrícolas",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_33[0]", "order": 130 }
+        },
+        {
+          "id": "emp_household",
+          "type": "number",
+          "required": true,
+          "group": "employees",
+          "show_if": { "has_employees": ["yes"] },
+          "default": "0",
+          "label": { "es": "Trabajadores de casa (domésticos)", "en": "Household workers" },
+          "brief": { "es": "Por ejemplo, alguien que limpia o cuida niños en su casa. Escriba 0 si no tendrá.", "en": "For example, someone who cleans or cares for children in your home. Enter 0 if none." },
+          "official_text": "13 — Household",
+          "official_text_es": "13 — Domésticos",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_34[0]", "order": 131 }
+        },
+        {
+          "id": "emp_other",
+          "type": "number",
+          "required": true,
+          "group": "employees",
+          "show_if": { "has_employees": ["yes"] },
+          "default": "0",
+          "label": { "es": "Otros empleados", "en": "Other employees" },
+          "brief": { "es": "Todos los demás empleados del negocio.", "en": "All other employees of the business." },
+          "official_text": "13 — Other",
+          "official_text_es": "13 — Otros",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_35[0]", "order": 132 }
+        },
+        {
+          "id": "form_944",
+          "type": "choice",
+          "required": true,
+          "show_if": { "has_employees": ["yes"] },
+          "label": { "es": "¿Quiere presentar los impuestos de nómina una vez al año (Formulario 944)?", "en": "Do you want to file payroll taxes once a year (Form 944)?" },
+          "brief": { "es": "Solo marque \"sí\" si está seguro de que sus impuestos de nómina serán de $1,000 o menos al año.", "en": "Only answer \"yes\" if you are sure your payroll taxes will be $1,000 or less a year." },
+          "expanded": { "es": "Si no marca esta casilla, normalmente presentará el Formulario 941 cada tres meses. El formulario oficial advierte que marcarla sin estar seguro puede causar retrasos. Si tiene dudas, elija \"no\" o pregunte a un preparador de impuestos.", "en": "If you don't check this box, you will usually file Form 941 every quarter. The official form warns that checking it when unsure can cause delays. If unsure, choose \"no\" or ask a tax preparer." },
+          "official_text": "14 Only check this box if you are certain your annual employment tax liability will be $1,000 or less and want to file Form 944 annually instead of Form 941 quarterly.",
+          "official_text_es": "14 Marque esta casilla solo si está seguro de que sus impuestos de empleo serán de $1,000 o menos al año y quiere presentar el Formulario 944 una vez al año en vez del 941 cada tres meses.",
+          "options": [
+            { "value": "no", "label": { "es": "No", "en": "No" } },
+            { "value": "yes", "label": { "es": "Sí, estoy seguro", "en": "Yes, I am sure" } }
+          ]
+        },
+        {
+          "id": "first_wages",
+          "type": "date",
+          "required": true,
+          "show_if": { "has_employees": ["yes"] },
+          "label": { "es": "¿Cuándo pagó (o pagará) sueldos por primera vez?", "en": "When did (or will) you first pay wages?" },
+          "brief": { "es": "La fecha del primer pago a un empleado.", "en": "The date of your first payment to an employee." },
+          "official_text": "15 First date wages or annuities were paid (month, day, year)",
+          "official_text_es": "15 Primera fecha en que pagó sueldos (mes, día, año)",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_36[0]", "order": 150 }
+        },
+        {
+          "id": "activity",
+          "type": "select",
+          "required": true,
+          "label": { "es": "¿A qué se dedica su negocio?", "en": "What does your business do?" },
+          "brief": { "es": "Elija la opción más parecida. El formulario la escribirá en inglés.", "en": "Choose the closest option. The form will write it in English." },
+          "expanded": { "es": "El IRS pide la actividad principal del negocio y una descripción corta. Si su negocio no aparece, elija \"Otro\" y escríbalo en inglés.", "en": "The IRS asks for the business's main activity and a short description. If yours isn't listed, choose \"Other\" and write it in English." },
+          "official_text": "17 Indicate principal line of merchandise sold, specific construction work done, products produced, or services provided.",
+          "official_text_es": "17 Indique los productos principales que vende, el tipo de construcción que hace, lo que produce o los servicios que ofrece.",
+          "options": [
+            { "value": "food_truck", "en": "Mobile food vendor (food truck)", "label": { "es": "Venta de comida en camión (food truck)", "en": "Food truck" } },
+            { "value": "street_food", "en": "Street food vendor", "label": { "es": "Venta de comida en la calle o puesto", "en": "Street food stand" } },
+            { "value": "restaurant", "en": "Restaurant", "label": { "es": "Restaurante", "en": "Restaurant" } },
+            { "value": "catering", "en": "Catering services", "label": { "es": "Comida para eventos (catering)", "en": "Catering" } },
+            { "value": "remodeling", "en": "Residential remodeling and repair", "label": { "es": "Remodelación y reparación de casas", "en": "Home remodeling and repair" } },
+            { "value": "painting", "en": "Residential painting", "label": { "es": "Pintura de casas", "en": "House painting" } },
+            { "value": "landscaping", "en": "Landscaping and gardening services", "label": { "es": "Jardinería", "en": "Landscaping and gardening" } },
+            { "value": "cleaning", "en": "House cleaning services", "label": { "es": "Limpieza de casas", "en": "House cleaning" } },
+            { "value": "hair", "en": "Hair salon services", "label": { "es": "Salón de belleza o peluquería", "en": "Hair salon" } },
+            { "value": "auto_repair", "en": "Auto repair services", "label": { "es": "Taller mecánico", "en": "Auto repair" } },
+            { "value": "trucking", "en": "Freight trucking", "label": { "es": "Transporte de carga (troca)", "en": "Freight trucking" } },
+            { "value": "child_care", "en": "Child care services", "label": { "es": "Cuidado de niños", "en": "Child care" } },
+            { "value": "retail_clothing", "en": "Retail sales of clothing", "label": { "es": "Tienda de ropa", "en": "Clothing store" } },
+            { "value": "retail_general", "en": "Retail sales of general merchandise", "label": { "es": "Tienda de productos variados", "en": "General merchandise store" } },
+            { "value": "other", "en": "", "label": { "es": "Otro", "en": "Other" } }
+          ],
+          "target": [
+            { "pdf_field": "topmostSubform[0].Page1[0].f1_38[0]", "template": "{activity}{activity_other}", "order": 170 },
+            { "pdf_field": "topmostSubform[0].Page1[0].f1_24[0]", "template": "{activity}{activity_other}", "when": { "reason": ["started"] }, "line": "10 Started new business (specify type)", "line_es": "10 Empezó un negocio nuevo (indique el tipo)", "order": 101 }
+          ]
+        },
+        {
+          "id": "activity_other",
+          "type": "text",
+          "required": true,
+          "show_if": { "activity": ["other"] },
+          "maxlength": 60,
+          "label": { "es": "Describa su negocio en inglés", "en": "Describe your business in English" },
+          "brief": { "es": "Pocas palabras en inglés, por ejemplo \"Tailoring services\" o \"Party supply rental\". Si necesita ayuda, pídasela a un familiar bilingüe.", "en": "A few words in English, for example \"Tailoring services\" or \"Party supply rental\"." },
+          "official_text": "17 Indicate principal line of merchandise sold, specific construction work done, products produced, or services provided.",
+          "official_text_es": "17 Indique los productos principales que vende, el tipo de construcción que hace, lo que produce o los servicios que ofrece.",
+          "example": "Tailoring services"
+        },
+        {
+          "id": "prior_ein",
+          "type": "choice",
+          "required": true,
+          "label": { "es": "¿Usted (o este negocio) ya recibió un EIN antes?", "en": "Have you (or this business) received an EIN before?" },
+          "brief": { "es": "Por ejemplo, para otro negocio que tuvo antes como dueño único.", "en": "For example, for another business you had before as a sole proprietor." },
+          "official_text": "18 Has the applicant entity shown on line 1 ever applied for and received an EIN?",
+          "official_text_es": "18 ¿La persona o entidad de la línea 1 ya pidió y recibió un EIN?",
+          "options": [
+            { "value": "no", "label": { "es": "No", "en": "No" } },
+            { "value": "yes", "label": { "es": "Sí", "en": "Yes" } }
+          ]
+        },
+        {
+          "id": "prior_ein_number",
+          "type": "ein",
+          "required": true,
+          "show_if": { "prior_ein": ["yes"] },
+          "label": { "es": "¿Cuál era ese EIN?", "en": "What was that EIN?" },
+          "brief": { "es": "Son 9 números. Lo encuentra en cartas del IRS o en declaraciones de impuestos.", "en": "It has 9 digits. You can find it on IRS letters or tax returns." },
+          "official_text": "If \"Yes,\" write previous EIN here",
+          "official_text_es": "Si contestó \"Sí\", escriba aquí el EIN anterior",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_39[0]", "order": 181 }
+        },
+        {
+          "id": "phone",
+          "type": "phone",
+          "required": true,
+          "group": "contact",
+          "group_title": { "es": "Cómo contactarle", "en": "How to reach you" },
+          "share": "phone",
+          "label": { "es": "Teléfono", "en": "Phone number" },
+          "brief": { "es": "Con el código de área. El IRS puede llamarle si tiene preguntas.", "en": "Include the area code. The IRS may call you with questions." },
+          "official_text": "Applicant's telephone number (include area code)",
+          "official_text_es": "Teléfono de quien pide el EIN (con código de área)",
+          "example": "(559) 555-0123",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_45[0]", "order": 210 }
+        },
+        {
+          "id": "fax",
+          "type": "phone",
+          "group": "contact",
+          "label": { "es": "Fax", "en": "Fax number" },
+          "brief": { "es": "Si escribe un número de fax, el IRS puede enviarle su EIN por fax. Puede ser el de una tienda de copias que reciba faxes.", "en": "If you enter a fax number, the IRS can fax your EIN back to you. It can be a copy shop that receives faxes." },
+          "official_text": "Applicant's fax number (include area code)",
+          "official_text_es": "Fax de quien pide el EIN (con código de área)",
+          "target": { "pdf_field": "topmostSubform[0].Page1[0].f1_46[0]", "order": 211 }
+        }
+      ],
+
+      "outputs": [
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_2[0]", "template": "{owner_first} {owner_middle} {owner_last}", "when": { "entity_type": ["sole_prop"] }, "line": "1 Legal name of entity (or individual) for whom the EIN is being requested", "line_es": "1 Nombre legal de la entidad (o persona) que pide el EIN", "order": 10 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_9[0]", "template": "{$county} County, {$state_code}", "line": "6 County and state where principal business is located", "line_es": "6 Condado y estado donde está el negocio principal", "order": 60 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_11[0]", "template": "{owner_first} {owner_middle} {owner_last}", "line": "7c Name of responsible party", "line_es": "7c Nombre de la persona responsable", "order": 70 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_2[1]", "line": "8a Is this application for a limited liability company (LLC)? — No", "line_es": "8a ¿Es para una LLC? — No", "order": 80 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_4[0]", "when": { "entity_type": ["sole_prop"] }, "line": "9a Sole proprietor (SSN)", "line_es": "9a Dueño único (SSN)", "order": 90 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_4[2]", "when": { "entity_type": ["partnership"] }, "line": "9a Partnership", "line_es": "9a Sociedad (partnership)", "order": 90 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_22[0]", "template": "{$state}", "when": { "entity_type": ["partnership"] }, "line": "9b State where created or organized", "line_es": "9b Estado donde se formó", "order": 95 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_5[0]", "when": { "reason": ["started"] }, "line": "10 Started new business", "line_es": "10 Empezó un negocio nuevo", "order": 100 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_5[3]", "when": { "reason": ["hired"] }, "line": "10 Hired employees", "line_es": "10 Contrató empleados", "order": 100 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_5[8]", "when": { "reason": ["banking"] }, "line": "10 Banking purpose", "line_es": "10 Para el banco", "order": 100 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_29[0]", "value": "Open business bank account", "when": { "reason": ["banking"] }, "line": "10 Banking purpose (specify purpose)", "line_es": "10 Para el banco (indique para qué)", "order": 102 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_33[0]", "value": "0", "when": { "has_employees": ["no"] }, "line": "13 Highest number of employees expected — Agricultural", "line_es": "13 Empleados que espera — Agrícolas", "order": 130 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_34[0]", "value": "0", "when": { "has_employees": ["no"] }, "line": "13 — Household", "line_es": "13 — Domésticos", "order": 131 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_35[0]", "value": "0", "when": { "has_employees": ["no"] }, "line": "13 — Other", "line_es": "13 — Otros", "order": 132 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_6[0]", "when": { "form_944": ["yes"] }, "line": "14 File Form 944 annually", "line_es": "14 Presentar el Formulario 944 una vez al año", "order": 140 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_7[5]", "when": { "activity": ["food_truck", "street_food", "restaurant", "catering"] }, "line": "16 Accommodation & food service", "line_es": "16 Alojamiento y comida", "order": 160 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_7[2]", "when": { "activity": ["remodeling", "painting"] }, "line": "16 Construction", "line_es": "16 Construcción", "order": 160 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_7[4]", "when": { "activity": ["trucking"] }, "line": "16 Transportation & warehousing", "line_es": "16 Transporte y almacenes", "order": 160 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_7[0]", "when": { "activity": ["child_care"] }, "line": "16 Health care & social assistance", "line_es": "16 Salud y asistencia social", "order": 160 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_7[7]", "when": { "activity": ["retail_clothing", "retail_general"] }, "line": "16 Retail", "line_es": "16 Venta al público", "order": 160 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_7[11]", "when": { "activity": ["landscaping", "cleaning", "hair", "auto_repair", "other"] }, "line": "16 Other (specify)", "line_es": "16 Otro (indique)", "order": 160 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_37[0]", "template": "{activity}{activity_other}", "when": { "activity": ["landscaping", "cleaning", "hair", "auto_repair", "other"] }, "line": "16 Other (specify)", "line_es": "16 Otro (indique cuál)", "order": 161 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_8[0]", "when": { "prior_ein": ["yes"] }, "line": "18 Yes", "line_es": "18 Sí", "order": 180 },
+        { "pdf_checkbox": "topmostSubform[0].Page1[0].c1_8[1]", "when": { "prior_ein": ["no"] }, "line": "18 No", "line_es": "18 No", "order": 180 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_44[0]", "template": "{owner_first} {owner_middle} {owner_last}, Owner", "when": { "entity_type": ["sole_prop"] }, "line": "Name and title (type or print clearly)", "line_es": "Nombre y cargo (a máquina o en letra clara)", "order": 200 },
+        { "pdf_field": "topmostSubform[0].Page1[0].f1_44[0]", "template": "{owner_first} {owner_middle} {owner_last}, Partner", "when": { "entity_type": ["partnership"] }, "line": "Name and title (type or print clearly)", "line_es": "Nombre y cargo (a máquina o en letra clara)", "order": 200 }
+      ],
+
+      "after": [
+        { "es": "Revise el formulario. Si algo está mal, vuelva a esta herramienta, corríjalo y cree el PDF otra vez.", "en": "Check the form. If something is wrong, come back to this tool, fix it and create the PDF again." },
+        { "es": "Firme y ponga la fecha al final de la primera página, donde dice \"Signature\" y \"Date\". No necesita notarizarlo.", "en": "Sign and date the bottom of the first page, where it says \"Signature\" and \"Date\". It does not need to be notarized." },
+        { "es": "Envíelo por fax al IRS al 855-641-6935. Si escribió un número de fax en el formulario, normalmente el IRS le envía su EIN por fax en unos 4 días hábiles.", "en": "Fax it to the IRS at 855-641-6935. If you wrote a fax number on the form, the IRS usually faxes your EIN back in about 4 business days." },
+        { "es": "O envíelo por correo a: Internal Revenue Service, Attn: EIN Operation, Cincinnati, OH 45999. Por correo tarda unas 4 semanas.", "en": "Or mail it to: Internal Revenue Service, Attn: EIN Operation, Cincinnati, OH 45999. By mail it takes about 4 weeks." },
+        { "es": "Guarde la carta del IRS con su EIN (se llama CP 575). La necesitará para el banco, la ciudad y otros registros.", "en": "Keep the IRS letter with your EIN (it is called CP 575). You will need it for your bank, your city and other registrations." }
+      ]
+    },
+    {
+      "id": "irs-ein-llc",
+      "order": 3,
+      "name": { "es": "Número EIN del IRS para su LLC", "en": "IRS EIN for your LLC" },
+      "agency": { "es": "IRS (Servicio de Impuestos Internos)", "en": "IRS (Internal Revenue Service)" },
+      "method": "portal",
+      "output": "copy_sheet",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+      "fee": { "es": "Gratis.", "en": "Free." },
+      "summary": { "es": "Un número de identificación para su LLC. Se pide en línea con un SSN o ITIN, después de formar la LLC. Esta hoja le dice qué escribir.", "en": "An ID number for your LLC. Apply online with an SSN or ITIN, after the LLC is formed. This sheet tells you what to type." },
+      "deadline": { "es": "Pídalo después de que el estado apruebe la formación de su LLC. Debe terminar la solicitud en línea en una sola sesión.", "en": "Apply after the state approves your LLC's formation. You must finish the online application in one session." },
+      "when": { "business_type": ["single_llc"] },
+      "file_name": "EIN-LLC",
+      "screens_verified": false,
+      "fields": [
+        {
+          "id": "llc_name", "type": "text", "required": true, "share": "business_name", "maxlength": 100,
+          "label": { "es": "Nombre de la LLC", "en": "LLC name" },
+          "brief": { "es": "Exactamente como aparece en sus documentos de formación (Articles of Organization), incluyendo \"LLC\".", "en": "Exactly as it appears on your Articles of Organization, including \"LLC\"." },
+          "official_text": "Legal name of LLC", "official_text_es": "Nombre legal de la LLC",
+          "example": "Jardines Bonitos LLC"
+        },
+        {
+          "id": "formed_date", "type": "date", "required": true, "no_future": true,
+          "label": { "es": "¿En qué fecha se formó la LLC?", "en": "When was the LLC formed?" },
+          "brief": { "es": "La fecha de registro que aparece en el documento que le envió el estado.", "en": "The filing date on the document the state sent you." },
+          "official_text": "Business start date", "official_text_es": "Fecha de inicio del negocio"
+        },
+        {
+          "id": "org_first", "type": "text", "required": true, "group": "rp", "share": "owner_first", "maxlength": 40,
+          "group_title": { "es": "Su nombre (el dueño de la LLC)", "en": "Your name (the LLC's owner)" },
+          "label": { "es": "Primer nombre", "en": "First name" },
+          "brief": { "es": "El IRS lo llama \"responsible party\": la persona que es dueña y controla la LLC.", "en": "The IRS calls this the \"responsible party\": the person who owns and controls the LLC." },
+          "official_text": "Responsible party", "official_text_es": "Persona responsable"
+        },
+        {
+          "id": "org_middle", "type": "text", "group": "rp", "share": "owner_middle", "maxlength": 20,
+          "label": { "es": "Segundo nombre o inicial", "en": "Middle name or initial" },
+          "brief": { "es": "Si no tiene, déjelo en blanco.", "en": "Leave blank if none." }
+        },
+        {
+          "id": "org_last", "type": "text", "required": true, "group": "rp", "share": "owner_last", "maxlength": 50,
+          "label": { "es": "Apellido(s)", "en": "Last name(s)" },
+          "brief": { "es": "Como aparecen en su tarjeta de Seguro Social o carta del ITIN.", "en": "As they appear on your Social Security card or ITIN letter." }
+        },
+        {
+          "id": "llc_street", "type": "text", "required": true, "group": "addr", "share": "biz_street", "maxlength": 60,
+          "group_title": { "es": "Dirección física de la LLC", "en": "LLC physical address" },
+          "label": { "es": "Calle y número", "en": "Street and number" },
+          "brief": { "es": "Donde funciona el negocio. No puede ser un apartado postal.", "en": "Where the business operates. It cannot be a P.O. box." }
+        },
+        {
+          "id": "llc_city", "type": "text", "required": true, "group": "addr", "share": "biz_city", "maxlength": 40,
+          "label": { "es": "Ciudad", "en": "City" }, "brief": { "es": "La ciudad de esa dirección.", "en": "The city of that address." }
+        },
+        {
+          "id": "llc_zip", "type": "zip", "required": true, "group": "addr", "share": "biz_zip",
+          "label": { "es": "Código postal (ZIP)", "en": "ZIP code" }, "brief": { "es": "Los 5 números del código postal.", "en": "The 5-digit ZIP code." }
+        },
+        {
+          "id": "phone", "type": "phone", "required": true, "share": "phone",
+          "label": { "es": "Teléfono del negocio", "en": "Business phone number" },
+          "brief": { "es": "Con el código de área.", "en": "Include the area code." }
+        },
+        {
+          "id": "activity_en", "type": "text", "required": true, "maxlength": 60,
+          "label": { "es": "¿Qué hace su negocio? (en inglés)", "en": "What does your business do? (in English)" },
+          "brief": { "es": "Pocas palabras en inglés. El sitio del IRS también le pide elegir una categoría de una lista.", "en": "A few words in English. The IRS site also asks you to pick a category from a list." },
+          "example": "Landscaping services"
+        }
+      ],
+      "sheet": [
+        { "section": { "es": "Empezar", "en": "Start" }, "rows": [
+          { "label": "Apply Online Now", "label_es": "Solicitar en línea", "value": { "es": "Begin Application", "en": "Begin Application" }, "note": { "es": "El sitio del IRS solo funciona en ciertos horarios. No se puede guardar a medias.", "en": "The IRS site only works during certain hours. You cannot save partway." } }
+        ] },
+        { "section": { "es": "Tipo de entidad", "en": "Legal structure" }, "rows": [
+          { "label": "What type of legal structure is applying for an EIN?", "label_es": "Tipo de entidad", "value": { "es": "Limited Liability Company (LLC)", "en": "Limited Liability Company (LLC)" } },
+          { "label": "Number of members", "label_es": "Número de dueños (members)", "value": { "es": "1", "en": "1" } },
+          { "label": "State where the LLC is located", "label_es": "Estado de la LLC", "template": "{$state}" },
+          { "label": "Why is the LLC requesting an EIN?", "label_es": "Razón", "value": { "es": "Started a new business", "en": "Started a new business" } }
+        ] },
+        { "section": { "es": "Persona responsable", "en": "Responsible party" }, "rows": [
+          { "label": "Responsible party name", "label_es": "Nombre", "template": "{org_first} {org_middle} {org_last}" },
+          { "label": "SSN / ITIN", "label_es": "Número de Seguro Social o ITIN", "sensitive": true },
+          { "label": "Are you the responsible party?", "label_es": "¿Es usted la persona responsable?", "value": { "es": "Yes / I am one of the owners", "en": "Yes / I am one of the owners" }, "note": { "es": "Elija la opción que diga que usted es el dueño.", "en": "Choose the option that says you are the owner." } }
+        ] },
+        { "section": { "es": "Dirección y datos de la LLC", "en": "LLC address and details" }, "rows": [
+          { "label": "Physical address", "label_es": "Dirección física", "template": "{llc_street}, {llc_city}, {$state_code} {llc_zip}" },
+          { "label": "Phone number", "label_es": "Teléfono", "template": "{phone}" },
+          { "label": "Legal name of LLC", "label_es": "Nombre legal de la LLC", "template": "{llc_name}" },
+          { "label": "County where the LLC is located", "label_es": "Condado", "template": "{$county}" },
+          { "label": "Business start date", "label_es": "Fecha de formación", "template": "{formed_date}" }
+        ] },
+        { "section": { "es": "Actividad y empleados", "en": "Activity and employees" }, "rows": [
+          { "label": "Does your business have or will it have employees?", "label_es": "¿Tiene o tendrá empleados?", "value": { "es": "Yes", "en": "Yes" }, "when": { "has_employees": ["yes"] } },
+          { "label": "Does your business have or will it have employees?", "label_es": "¿Tiene o tendrá empleados?", "value": { "es": "No", "en": "No" }, "when": { "has_employees": ["no"] } },
+          { "label": "What does your business or organization do?", "label_es": "A qué se dedica", "template": "{activity_en}", "note": { "es": "Elija la categoría más parecida de la lista del IRS.", "en": "Choose the closest category from the IRS list." } }
+        ] },
+        { "section": { "es": "Recibir el EIN", "en": "Receive the EIN" }, "rows": [
+          { "label": "How would you like to receive your EIN Confirmation Letter?", "label_es": "Cómo recibir la carta", "value": { "es": "Receive letter online", "en": "Receive letter online" }, "note": { "es": "Descárguela en ese momento. No podrá volver a verla en línea.", "en": "Download it right away. You cannot view it online again." } }
+        ] }
+      ],
+      "after": [
+        { "es": "Guarde la carta del EIN (CP 575) en un lugar seguro. El banco y la ciudad se la van a pedir.", "en": "Keep the EIN letter (CP 575) somewhere safe. Your bank and city will ask for it." },
+        { "es": "Use el EIN de la LLC para abrir una cuenta de banco del negocio.", "en": "Use the LLC's EIN to open a business bank account." }
+      ]
+    }
+  ]
+}
