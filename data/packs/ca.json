@@ -3524,19 +3524,19 @@
             },
             "options": [
                 {
-                    "value": "general",
-                    "label": {
-                        "es": "Otro tipo de negocio",
-                        "en": "Another kind of business"
-                    }
-                },
-                {
                     "value": "food",
                     "label": {
                         "es": "Comida o bebidas",
                         "en": "Food or drinks"
                     },
                     "flag": "industry"
+                },
+                {
+                    "value": "retail_store",
+                    "label": {
+                        "es": "Tienda (abarrotes, carnicería, ropa u otros productos)",
+                        "en": "Store (groceries, butcher shop, clothing or other goods)"
+                    }
                 },
                 {
                     "value": "contracting",
@@ -3547,12 +3547,90 @@
                     "flag": "industry"
                 },
                 {
+                    "value": "landscaping",
+                    "label": {
+                        "es": "Jardinería",
+                        "en": "Landscaping and gardening"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "cleaning",
+                    "label": {
+                        "es": "Limpieza de casas, oficinas o edificios",
+                        "en": "Cleaning homes, offices or buildings"
+                    }
+                },
+                {
                     "value": "cosmetology",
                     "label": {
                         "es": "Belleza (cabello, uñas, maquillaje)",
                         "en": "Beauty (hair, nails, makeup)"
                     },
                     "flag": "industry"
+                },
+                {
+                    "value": "auto_repair",
+                    "label": {
+                        "es": "Taller mecánico (reparación de carros)",
+                        "en": "Auto repair shop"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "car_wash",
+                    "label": {
+                        "es": "Lavado o pulido de carros (car wash)",
+                        "en": "Car washing or polishing"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "trucking",
+                    "label": {
+                        "es": "Transporte de carga (troca o camión)",
+                        "en": "Freight trucking"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "child_care",
+                    "label": {
+                        "es": "Cuidado de niños",
+                        "en": "Child care"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "farm_labor",
+                    "label": {
+                        "es": "Contratista de trabajadores del campo",
+                        "en": "Farm labor contractor"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "garment",
+                    "label": {
+                        "es": "Costura o fabricación de ropa para otros negocios",
+                        "en": "Sewing or making clothing for other businesses"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "tax_prep",
+                    "label": {
+                        "es": "Preparación de declaraciones de impuestos (income tax)",
+                        "en": "Tax return preparation"
+                    },
+                    "flag": "industry"
+                },
+                {
+                    "value": "general",
+                    "label": {
+                        "es": "Otro tipo de negocio",
+                        "en": "Another kind of business"
+                    }
                 }
             ]
         },
@@ -3669,6 +3747,175 @@
                     "label": {
                         "es": "No estoy seguro",
                         "en": "I'm not sure"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "child_care_place",
+            "when": {
+                "industry": [
+                    "child_care"
+                ]
+            },
+            "label": {
+                "es": "¿Dónde va a cuidar a los niños?",
+                "en": "Where will you care for the children?"
+            },
+            "brief": {
+                "es": "La licencia depende del lugar y de cuántos niños cuida.",
+                "en": "The license depends on the place and how many children you care for."
+            },
+            "options": [
+                {
+                    "value": "home_small",
+                    "label": {
+                        "es": "En mi casa, hasta 8 niños",
+                        "en": "In my home, up to 8 children"
+                    }
+                },
+                {
+                    "value": "home_large",
+                    "label": {
+                        "es": "En mi casa, de 9 a 14 niños",
+                        "en": "In my home, 9 to 14 children"
+                    }
+                },
+                {
+                    "value": "center",
+                    "label": {
+                        "es": "En un local (guardería o centro de cuidado infantil)",
+                        "en": "At a location (a child care center)"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "pesticides",
+            "when": {
+                "industry": [
+                    "landscaping"
+                ]
+            },
+            "label": {
+                "es": "¿Va a aplicar pesticidas o herbicidas, por ejemplo para matar hierba mala o plagas?",
+                "en": "Will you apply pesticides or herbicides, for example to kill weeds or pests?"
+            },
+            "brief": {
+                "es": "Cuenta aunque sean productos que se compran en la tienda.",
+                "en": "This counts even for products bought at a store."
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "es": "Sí",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "es": "No",
+                        "en": "No"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "alcohol",
+            "when_any": [
+                {
+                    "food_type": [
+                        "restaurant"
+                    ]
+                },
+                {
+                    "industry": [
+                        "retail_store"
+                    ]
+                }
+            ],
+            "label": {
+                "es": "¿Va a vender cerveza, vino o licor?",
+                "en": "Will you sell beer, wine or liquor?"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "es": "Sí",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "es": "No",
+                        "en": "No"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "tobacco",
+            "when": {
+                "industry": [
+                    "retail_store"
+                ]
+            },
+            "label": {
+                "es": "¿Va a vender cigarros, tabaco o vapes?",
+                "en": "Will you sell cigarettes, tobacco or vapes?"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "es": "Sí",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "es": "No",
+                        "en": "No"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "by_weight",
+            "when_any": [
+                {
+                    "food_type": [
+                        "restaurant"
+                    ]
+                },
+                {
+                    "industry": [
+                        "retail_store"
+                    ]
+                }
+            ],
+            "label": {
+                "es": "¿Va a vender productos por peso, con una báscula (por ejemplo carne, queso, dulces o fruta)?",
+                "en": "Will you sell goods by weight on a scale (for example meat, cheese, candy or fruit)?"
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "es": "Sí",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "es": "No",
+                        "en": "No"
                     }
                 }
             ]
@@ -6078,6 +6325,14 @@
                 {
                     "es": "Si trabaja desde su casa, pregunte si también necesita un permiso para negocio en casa (home occupation permit).",
                     "en": "If you work from home, ask whether you also need a home occupation permit."
+                },
+                {
+                    "es": "Si va a abrir un local, antes de firmar la renta pregunte en la ciudad si la zonificación permite su tipo de negocio. Muchas ciudades piden además un certificado de ocupación (Certificate of Occupancy), una inspección de bomberos y un permiso para el letrero.",
+                    "en": "If you will open a location, before signing a lease ask the city whether zoning allows your kind of business. Many cities also require a Certificate of Occupancy, a fire inspection and a sign permit."
+                },
+                {
+                    "es": "Algunos negocios, como masajes o la venta de cosas usadas, necesitan además un permiso de la policía o del sheriff.",
+                    "en": "Some businesses, such as massage or selling used goods, also need a police or sheriff permit."
                 },
                 {
                     "es": "Ponga la licencia a la vista en su negocio y renuévela cada año.",
@@ -9168,6 +9423,617 @@
                 {
                     "es": "Lleve su permiso a la vista mientras vende.",
                     "en": "Keep your permit visible while you sell."
+                }
+            ]
+        },
+        {
+            "id": "ca-bar-ard",
+            "order": 7,
+            "name": {
+                "es": "Registro de taller mecánico (Automotive Repair Dealer)",
+                "en": "Automotive repair dealer registration"
+            },
+            "agency": {
+                "es": "Oficina de Reparación Automotriz de California (BAR)",
+                "en": "California Bureau of Automotive Repair (BAR)"
+            },
+            "method": "info",
+            "url": "https://www.bar.ca.gov/apply",
+            "fee": {
+                "es": "$200 por cada local, y $200 cada año para renovar.",
+                "en": "$200 per location, and $200 a year to renew."
+            },
+            "summary": {
+                "es": "Todo taller que repara carros a cambio de pago necesita registrarse con el BAR antes de empezar. Se pide en línea.",
+                "en": "Every shop that repairs vehicles for pay must register with BAR before starting. You apply online."
+            },
+            "when": {
+                "industry": [
+                    "auto_repair"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Tenga listos su número de Seguro Social o ITIN, una identificación oficial y una tarjeta para pagar. Si es una LLC, también el EIN y el número de la LLC en la Secretaría de Estado.",
+                    "en": "Have ready your SSN or ITIN, a government ID and a card to pay. For an LLC, also the EIN and the LLC's Secretary of State number."
+                },
+                {
+                    "es": "El BAR le puede pedir más datos. Conteste pronto: si no contesta, le pueden negar la solicitud.",
+                    "en": "BAR may ask for more information. Answer quickly: if you don't, the application can be denied."
+                },
+                {
+                    "es": "Antes de cada trabajo, dé al cliente un presupuesto por escrito y pida su autorización.",
+                    "en": "Before each job, give the customer a written estimate and get their authorization."
+                },
+                {
+                    "es": "Para hacer pruebas de smog necesita además otra licencia (Smog Check station).",
+                    "en": "To do smog checks you also need a separate Smog Check station license."
+                }
+            ]
+        },
+        {
+            "id": "ca-motor-carrier",
+            "order": 7,
+            "name": {
+                "es": "Permiso de transportista (Motor Carrier Permit) y número USDOT",
+                "en": "Motor Carrier Permit and USDOT number"
+            },
+            "agency": {
+                "es": "FMCSA (gobierno federal), CHP y DMV de California",
+                "en": "FMCSA (federal), California Highway Patrol and DMV"
+            },
+            "method": "info",
+            "url": "https://www.dmv.ca.gov/portal/vehicle-industry-services/motor-carrier-services-mcs/motor-carrier-permits/motor-carrier-permit-application/",
+            "fee": {
+                "es": "El número USDOT es gratis. El permiso del DMV depende de cuántos camiones tenga y de si lleva carga de otros por pago.",
+                "en": "The USDOT number is free. The DMV permit depends on how many trucks you have and whether you haul for pay."
+            },
+            "summary": {
+                "es": "Lo necesita si tiene un camión de 2 ejes o más con peso bruto (GVWR) de más de 10,000 libras, o si lleva carga de otros a cambio de pago. Son 3 pasos, en este orden.",
+                "en": "You need it if you have a truck with 2 or more axles and a GVWR over 10,000 pounds, or if you haul other people's property for pay. There are 3 steps, in this order."
+            },
+            "when": {
+                "industry": [
+                    "trucking"
+                ]
+            },
+            "after": [
+                {
+                    "es": "1. Pida su número USDOT a la FMCSA (fmcsa.dot.gov/registration), aunque solo trabaje dentro de California.",
+                    "en": "1. Get a USDOT number from FMCSA (fmcsa.dot.gov/registration), even if you only work inside California."
+                },
+                {
+                    "es": "2. Con ese número, pida su número CA a la CHP con el formulario CHP 362.",
+                    "en": "2. With that number, get a CA number from the CHP with form CHP 362."
+                },
+                {
+                    "es": "3. Después pida el permiso al DMV con el formulario MC 706 M, con prueba de seguro, prueba de seguro de compensación para trabajadores (workers' comp) y la lista de sus camiones.",
+                    "en": "3. Then apply for the permit at the DMV with form MC 706 M, with proof of insurance, proof of workers' comp and the list of your trucks."
+                },
+                {
+                    "es": "Si lleva carga de otros a otros estados, necesita además la autoridad federal para operar (MC number).",
+                    "en": "If you haul for others across state lines, you also need federal operating authority (MC number)."
+                },
+                {
+                    "es": "Según el peso del camión, el chofer necesita licencia de manejar comercial (Class A o B).",
+                    "en": "Depending on the truck's weight, the driver needs a commercial driver license (Class A or B)."
+                }
+            ]
+        },
+        {
+            "id": "ca-ccl-family",
+            "order": 7,
+            "name": {
+                "es": "Licencia de cuidado de niños en casa (Family Child Care Home)",
+                "en": "Family child care home license"
+            },
+            "agency": {
+                "es": "Departamento de Servicios Sociales de California, Licencias de Cuidado Comunitario",
+                "en": "California Department of Social Services, Community Care Licensing"
+            },
+            "method": "info",
+            "url": "https://www.cdss.ca.gov/inforesources/child-care-licensing/how-to-become-licensed/fcch-licensing-information",
+            "fee": {
+                "es": "Orientación: $25. Solicitud: $73 (hasta 8 niños) o $140 (de 9 a 14 niños).",
+                "en": "Orientation: $25. Application: $73 (up to 8 children) or $140 (9 to 14 children)."
+            },
+            "summary": {
+                "es": "Para cuidar en su casa, a cambio de pago, a niños de otras familias necesita esta licencia. Primero toma una orientación obligatoria.",
+                "en": "To care for other families' children in your home for pay you need this license. First you take a required orientation."
+            },
+            "when": {
+                "industry": [
+                    "child_care"
+                ],
+                "child_care_place": [
+                    "home_small",
+                    "home_large"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Inscríbase en la orientación: en persona, en vivo por internet o en línea.",
+                    "en": "Sign up for the orientation: in person, live online or self-paced online."
+                },
+                {
+                    "es": "Después mande la solicitud a su oficina regional de licencias. Usted y los adultos que viven en la casa necesitan huellas digitales y revisión de antecedentes.",
+                    "en": "Then send the application to your regional licensing office. You and the adults living in the home need fingerprints and a background check."
+                },
+                {
+                    "es": "Una analista de licencias inspecciona su casa antes de darle la licencia.",
+                    "en": "A licensing analyst inspects your home before issuing the license."
+                },
+                {
+                    "es": "Para 9 a 14 niños piden experiencia, por ejemplo un año con licencia para hasta 8 niños.",
+                    "en": "For 9 to 14 children they ask for experience, for example one year licensed for up to 8 children."
+                }
+            ]
+        },
+        {
+            "id": "ca-ccl-center",
+            "order": 7,
+            "name": {
+                "es": "Licencia de centro de cuidado infantil (Child Care Center)",
+                "en": "Child care center license"
+            },
+            "agency": {
+                "es": "Departamento de Servicios Sociales de California, Licencias de Cuidado Comunitario",
+                "en": "California Department of Social Services, Community Care Licensing"
+            },
+            "method": "info",
+            "url": "https://cdss.ca.gov/inforesources/child-care-licensing/how-to-become-licensed/ccc-online-orientations",
+            "fee": {
+                "es": "Orientación: $50. La solicitud depende de cuántos niños cuida, desde $400 (confirme antes de pagar).",
+                "en": "Orientation: $50. The application depends on capacity, from $400 (confirm before paying)."
+            },
+            "summary": {
+                "es": "Una guardería en un local necesita licencia del estado. Primero toma la orientación; no aceptan la solicitud antes.",
+                "en": "A child care center needs a state license. First you take the orientation; applications are not accepted before it."
+            },
+            "when": {
+                "industry": [
+                    "child_care"
+                ],
+                "child_care_place": [
+                    "center"
+                ]
+            },
+            "after": [
+                {
+                    "es": "El director o directora necesita estudios de desarrollo infantil y experiencia. La orientación explica los requisitos.",
+                    "en": "The director needs early childhood education units and experience. The orientation explains the requirements."
+                },
+                {
+                    "es": "Antes de rentar el local, pregunte en la ciudad si la zonificación permite una guardería. El local necesita también la inspección de bomberos.",
+                    "en": "Before renting the space, ask the city whether zoning allows a child care center. It also needs a fire inspection."
+                },
+                {
+                    "es": "El personal necesita huellas digitales y revisión de antecedentes antes de empezar.",
+                    "en": "Staff need fingerprints and a background check before starting."
+                }
+            ]
+        },
+        {
+            "id": "ca-abc",
+            "order": 7,
+            "name": {
+                "es": "Licencia para vender alcohol (ABC)",
+                "en": "Alcohol license (ABC)"
+            },
+            "agency": {
+                "es": "Departamento de Control de Bebidas Alcohólicas de California (ABC)",
+                "en": "California Department of Alcoholic Beverage Control (ABC)"
+            },
+            "method": "info",
+            "url": "https://www.abc.ca.gov/licensing/apply-for-a-new-license/online-license-application/",
+            "fee": {
+                "es": "Depende del tipo de licencia. Por ejemplo, la cuota anual del tipo 41 (cerveza y vino en un restaurante) es $565. Las cuotas suben 3.31% en enero de 2027.",
+                "en": "It depends on the license type. For example, the Type 41 annual fee (beer and wine in a restaurant) is $565. Fees rise 3.31% in January 2027."
+            },
+            "summary": {
+                "es": "Para vender cerveza, vino o licor necesita una licencia del ABC antes de vender. Las más comunes son el tipo 41 (cerveza y vino en un restaurante) y el tipo 20 (cerveza y vino para llevar, en una tienda). Las licencias de licor tienen un número limitado en cada condado y pueden costar mucho más.",
+                "en": "To sell beer, wine or liquor you need an ABC license before selling. The most common are Type 41 (beer and wine in a restaurant) and Type 20 (beer and wine to go, in a store). Liquor licenses are limited in each county and can cost much more."
+            },
+            "when": {
+                "alcohol": [
+                    "yes"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Antes de rentar el local, pregunte en la ciudad si la zonificación permite vender alcohol ahí.",
+                    "en": "Before renting, ask the city whether zoning allows alcohol sales there."
+                },
+                {
+                    "es": "Pida la licencia en línea. Pague las cuotas dentro de 24 horas, o la solicitud se puede anular.",
+                    "en": "Apply online. Pay the fees within 24 hours, or the application can be voided."
+                },
+                {
+                    "es": "El ABC pone un aviso en su local por 30 días para que los vecinos lo vean.",
+                    "en": "ABC posts a notice at your location for 30 days so neighbors can see it."
+                },
+                {
+                    "es": "Si sirve alcohol en el local, usted y quienes lo sirven deben tomar el entrenamiento de servicio responsable (RBS).",
+                    "en": "If you serve alcohol on site, you and your servers must take Responsible Beverage Service (RBS) training."
+                }
+            ]
+        },
+        {
+            "id": "ca-tobacco",
+            "order": 7,
+            "name": {
+                "es": "Licencia de venta de tabaco (CDTFA)",
+                "en": "Tobacco retailer license (CDTFA)"
+            },
+            "agency": {
+                "es": "CDTFA (Departamento de Administración de Impuestos y Tarifas de California)",
+                "en": "California Department of Tax and Fee Administration (CDTFA)"
+            },
+            "method": "info",
+            "url": "https://cdtfa.ca.gov/taxes-and-fees/cigarette-and-tobacco-guides/retailer/",
+            "fee": {
+                "es": "$450 por cada local, cada año (desde julio de 2026).",
+                "en": "$450 per location, every year (since July 2026)."
+            },
+            "summary": {
+                "es": "Para vender cigarros, tabaco o vapes necesita esta licencia del CDTFA para cada local. Muchas ciudades piden además su propio permiso de venta de tabaco.",
+                "en": "To sell cigarettes, tobacco or vapes you need this CDTFA license for each location. Many cities also require their own tobacco retail permit."
+            },
+            "when": {
+                "tobacco": [
+                    "yes"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Se pide en línea en el sitio del CDTFA.",
+                    "en": "You apply online on the CDTFA website."
+                },
+                {
+                    "es": "Pregunte en su ciudad si pide su propio permiso, y si prohíbe el tabaco con sabor.",
+                    "en": "Ask your city whether it requires its own permit, and whether it bans flavored tobacco."
+                },
+                {
+                    "es": "Solo puede vender a personas de 21 años o más. Pida identificación.",
+                    "en": "You may only sell to people 21 or older. Check ID."
+                }
+            ]
+        },
+        {
+            "id": "ca-scales",
+            "order": 7,
+            "name": {
+                "es": "Registro de básculas (pesos y medidas)",
+                "en": "Scale registration (weights and measures)"
+            },
+            "agency": {
+                "es": "Oficina de pesos y medidas de su condado (Sealer of Weights and Measures)",
+                "en": "Your county Sealer of Weights and Measures"
+            },
+            "method": "info",
+            "url": "https://www.cdfa.ca.gov/exec/county/countymap/",
+            "fee": {
+                "es": "La fija su condado: una cuota por local y otra por cada báscula, cada año.",
+                "en": "Set by your county: a fee per location and per scale, every year."
+            },
+            "summary": {
+                "es": "Si vende por peso, sus básculas deben estar registradas con el condado. El condado las revisa y les pone un sello. El enlace tiene la oficina de cada condado.",
+                "en": "If you sell by weight, your scales must be registered with the county. The county tests and seals them. The link lists each county's office."
+            },
+            "when": {
+                "by_weight": [
+                    "yes"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Use básculas para uso comercial, marcadas \"Legal for Trade\" (NTEP). Las básculas de cocina no sirven.",
+                    "en": "Use commercial scales marked \"Legal for Trade\" (NTEP). Kitchen scales don't qualify."
+                },
+                {
+                    "es": "Registre sus básculas con el condado antes de usarlas para vender.",
+                    "en": "Register your scales with the county before using them to sell."
+                },
+                {
+                    "es": "Ponga la báscula donde el cliente pueda ver el peso.",
+                    "en": "Place the scale where the customer can see the weight."
+                }
+            ]
+        },
+        {
+            "id": "ca-landscape-cslb",
+            "order": 7,
+            "name": {
+                "es": "Jardinería: cuándo necesita licencia de contratista",
+                "en": "Landscaping: when you need a contractor license"
+            },
+            "agency": {
+                "es": "Junta Estatal de Licencias de Contratistas (CSLB)",
+                "en": "Contractors State License Board (CSLB)"
+            },
+            "method": "info",
+            "url": "https://www.cslb.ca.gov/Contractors/Applicants/",
+            "summary": {
+                "es": "El mantenimiento (cortar pasto, podar, limpiar) no necesita licencia del estado. Pero instalar jardines, riego, cercas o muros en trabajos de $1,000 o más (mano de obra y materiales juntos) necesita la licencia de contratista de jardinería (C-27).",
+                "en": "Maintenance (mowing, pruning, cleanup) needs no state license. But installing landscapes, irrigation, fences or walls on jobs of $1,000 or more (labor and materials together) needs the landscaping contractor license (C-27)."
+            },
+            "when": {
+                "industry": [
+                    "landscaping"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Para la licencia C-27 piden 4 años de experiencia y pasar el examen.",
+                    "en": "The C-27 license requires 4 years of experience and passing the exam."
+                },
+                {
+                    "es": "No puede dividir un trabajo grande en partes para quedar debajo de $1,000.",
+                    "en": "You can't split a big job into parts to stay under $1,000."
+                }
+            ]
+        },
+        {
+            "id": "ca-dpr-mgb",
+            "order": 7,
+            "name": {
+                "es": "Licencia de jardinero para aplicar pesticidas (Maintenance Gardener)",
+                "en": "Maintenance gardener pest control license"
+            },
+            "agency": {
+                "es": "Departamento de Regulación de Pesticidas de California (DPR)",
+                "en": "California Department of Pesticide Regulation (DPR)"
+            },
+            "method": "info",
+            "url": "https://www.cdpr.ca.gov/apply-for-a-license/",
+            "fee": {
+                "es": "$180 la solicitud de la licencia del negocio.",
+                "en": "$180 for the business license application."
+            },
+            "summary": {
+                "es": "Si como parte de su jardinería aplica pesticidas o herbicidas, aunque sean de la tienda, su negocio necesita esta licencia. Alguien del negocio debe tener el certificado de aplicador calificado (QAC, subcategoría Q o categoría B).",
+                "en": "If you apply pesticides or herbicides as part of your gardening, even store-bought ones, your business needs this license. Someone in the business must hold a qualified applicator certificate (QAC, subcategory Q or category B)."
+            },
+            "when": {
+                "industry": [
+                    "landscaping"
+                ],
+                "pesticides": [
+                    "yes"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Primero, alguien del negocio pasa el examen de aplicador calificado.",
+                    "en": "First, someone in the business passes the qualified applicator exam."
+                },
+                {
+                    "es": "Después pida la licencia del negocio (formulario LIC-004) con prueba de seguro.",
+                    "en": "Then apply for the business license (form LIC-004) with proof of insurance."
+                },
+                {
+                    "es": "Antes de trabajar, registre la licencia con el comisionado de agricultura de cada condado donde trabaje.",
+                    "en": "Before working, register the license with the agricultural commissioner of each county where you work."
+                },
+                {
+                    "es": "Si hace control de plagas aparte de la jardinería, necesita la licencia completa de control de plagas.",
+                    "en": "If you do pest control apart from gardening, you need the full pest control business license."
+                }
+            ]
+        },
+        {
+            "id": "ca-janitorial",
+            "order": 7,
+            "name": {
+                "es": "Registro de empleador de limpieza (Janitorial)",
+                "en": "Janitorial employer registration"
+            },
+            "agency": {
+                "es": "Comisionado Laboral de California (Labor Commissioner)",
+                "en": "California Labor Commissioner"
+            },
+            "method": "info",
+            "url": "https://www.dir.ca.gov/dlse/Janitorial_Providers_Contractors.html",
+            "fee": {
+                "es": "$500 al año.",
+                "en": "$500 a year."
+            },
+            "summary": {
+                "es": "Si su negocio tiene al menos un trabajador (empleado o contratista) que hace principalmente trabajo de conserje (janitor), debe registrarse cada año con el Comisionado Laboral.",
+                "en": "If your business has at least one worker (employee or contractor) who works mainly as a janitor, you must register every year with the Labor Commissioner."
+            },
+            "when": {
+                "industry": [
+                    "cleaning"
+                ],
+                "has_employees": [
+                    "yes"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Trabajar sin registro puede costar $100 por día, hasta $10,000.",
+                    "en": "Working without registration can cost $100 a day, up to $10,000."
+                },
+                {
+                    "es": "Sus trabajadores y supervisores deben tomar el entrenamiento para prevenir el acoso sexual cada 2 años.",
+                    "en": "Your workers and supervisors must take sexual harassment prevention training every 2 years."
+                }
+            ]
+        },
+        {
+            "id": "ca-car-wash",
+            "order": 7,
+            "name": {
+                "es": "Registro de lavado de carros (Car Wash)",
+                "en": "Car wash registration"
+            },
+            "agency": {
+                "es": "Comisionado Laboral de California (Labor Commissioner)",
+                "en": "California Labor Commissioner"
+            },
+            "method": "info",
+            "url": "https://www.dir.ca.gov/dlse/Car_Wash_Polishing.htm",
+            "fee": {
+                "es": "$300 por local al año, más una fianza (bond) de $150,000.",
+                "en": "$300 per location a year, plus a $150,000 surety bond."
+            },
+            "summary": {
+                "es": "Los negocios de lavado y pulido de carros deben registrarse cada año con el Comisionado Laboral antes de operar.",
+                "en": "Car washing and polishing businesses must register every year with the Labor Commissioner before operating."
+            },
+            "when": {
+                "industry": [
+                    "car_wash"
+                ]
+            },
+            "after": [
+                {
+                    "es": "La fianza de $150,000 debe ser de una compañía autorizada en California. No se pide si tiene un contrato colectivo con un sindicato.",
+                    "en": "The $150,000 bond must come from a surety licensed in California. It is not required with a valid union collective bargaining agreement."
+                },
+                {
+                    "es": "Mande también prueba de su licencia de negocio de la ciudad.",
+                    "en": "Also send proof of your city business license."
+                },
+                {
+                    "es": "Ponga el registro donde sus empleados lo puedan leer.",
+                    "en": "Post the registration where your employees can read it."
+                }
+            ]
+        },
+        {
+            "id": "ca-garment",
+            "order": 7,
+            "name": {
+                "es": "Registro de fabricación de ropa (Garment)",
+                "en": "Garment manufacturing registration"
+            },
+            "agency": {
+                "es": "Comisionado Laboral de California (Labor Commissioner)",
+                "en": "California Labor Commissioner"
+            },
+            "method": "info",
+            "url": "https://www.dir.ca.gov/dlse/Garment-Manufacturing/faq.html",
+            "fee": {
+                "es": "Contratistas: $250 a $1,000. Fabricantes: $750 a $2,500. Depende de sus ventas del año anterior. Examen: $25.",
+                "en": "Contractors: $250 to $1,000. Manufacturers: $750 to $2,500. It depends on the prior year's sales. Exam: $25."
+            },
+            "summary": {
+                "es": "Si cose, corta o fabrica ropa para otros negocios, debe registrarse cada año con el Comisionado Laboral. No aplica a un sastre que arregla ropa para la persona que la va a usar.",
+                "en": "If you sew, cut or make clothing for other businesses, you must register every year with the Labor Commissioner. It doesn't apply to a tailor altering clothes for the person who will wear them."
+            },
+            "when": {
+                "industry": [
+                    "garment"
+                ]
+            },
+            "after": [
+                {
+                    "es": "La primera vez debe pasar el examen de registro (70% o más).",
+                    "en": "The first time you must pass the registration exam (70% or more)."
+                },
+                {
+                    "es": "Muestre prueba de seguro de compensación para trabajadores (workers' comp). Le pueden pedir una fianza (bond).",
+                    "en": "Show proof of workers' comp insurance. A bond may be required."
+                },
+                {
+                    "es": "El registro es para una dirección. Si se muda, avísele al Comisionado Laboral.",
+                    "en": "The registration covers one address. If you move, notify the Labor Commissioner."
+                }
+            ]
+        },
+        {
+            "id": "ca-flc",
+            "order": 7,
+            "name": {
+                "es": "Licencia de contratista de trabajo agrícola (Farm Labor Contractor)",
+                "en": "Farm labor contractor license"
+            },
+            "agency": {
+                "es": "Comisionado Laboral de California (Labor Commissioner) y Departamento de Trabajo de EE. UU.",
+                "en": "California Labor Commissioner and U.S. Department of Labor"
+            },
+            "method": "info",
+            "url": "https://www.dir.ca.gov/dlse/obtainalicense.html",
+            "fee": {
+                "es": "$794 la primera vez (licencia $600, examen $184 y $10 de trámite, según la solicitud actual), más una fianza según su nómina.",
+                "en": "$794 the first time (license $600, exam $184 and $10 filing fee, per the current application), plus a bond based on your payroll."
+            },
+            "summary": {
+                "es": "Si lleva trabajadores a trabajar en el campo de otra persona, necesita la licencia del estado y el registro federal antes de empezar.",
+                "en": "If you supply workers to work on someone else's farm, you need the state license and federal registration before starting."
+            },
+            "when": {
+                "industry": [
+                    "farm_labor"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Primero regístrese con el gobierno federal como contratista de trabajo agrícola (Departamento de Trabajo, formulario WH-530).",
+                    "en": "First register with the federal government as a farm labor contractor (Department of Labor, form WH-530)."
+                },
+                {
+                    "es": "Pase el examen del estado (se repite cada 2 años) y tome 9 horas de clases en cada periodo de la licencia.",
+                    "en": "Pass the state exam (repeated every 2 years) and take 9 hours of classes each license period."
+                },
+                {
+                    "es": "Mande la solicitud con fotos de pasaporte, la fianza (formulario DLSE 402) y prueba de seguro de compensación para trabajadores (workers' comp).",
+                    "en": "Send the application with passport photos, the bond (form DLSE 402) and proof of workers' comp."
+                },
+                {
+                    "es": "Regístrese con el comisionado de agricultura de cada condado donde lleve trabajadores.",
+                    "en": "Register with the agricultural commissioner of each county where you supply workers."
+                },
+                {
+                    "es": "Ponga su nombre, número de licencia y el pago de los trabajadores en sus vehículos. No puede cobrarles a los trabajadores por darles trabajo.",
+                    "en": "Show your name, license number and the workers' pay rate on your vehicles. You may not charge workers for giving them work."
+                }
+            ]
+        },
+        {
+            "id": "ca-ctec",
+            "order": 7,
+            "name": {
+                "es": "Registro de preparador de impuestos (CTEC)",
+                "en": "Tax preparer registration (CTEC)"
+            },
+            "agency": {
+                "es": "Consejo de Educación Tributaria de California (CTEC)",
+                "en": "California Tax Education Council (CTEC)"
+            },
+            "method": "info",
+            "url": "https://ctec.org/taxpreparers/",
+            "fee": {
+                "es": "$33 de registro, más el curso y la fianza. Confirme las demás cuotas en el sitio de CTEC.",
+                "en": "$33 registration, plus the course and the bond. Confirm other fees on the CTEC site."
+            },
+            "summary": {
+                "es": "Para preparar declaraciones de impuestos a cambio de pago en California necesita registrarse con CTEC, a menos que tenga una credencial que lo exente, como contador público (CPA) o agente inscrito (EA). Sin registro, la multa puede ser de $2,500.",
+                "en": "To prepare tax returns for pay in California you must register with CTEC, unless you hold an exempt credential, such as CPA or enrolled agent. Without registration, the penalty can be $2,500."
+            },
+            "when": {
+                "industry": [
+                    "tax_prep"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Tome el curso de 60 horas (45 federales y 15 estatales) con un proveedor de CTEC.",
+                    "en": "Take the 60-hour course (45 federal and 15 state) from a CTEC provider."
+                },
+                {
+                    "es": "Saque su número PTIN del IRS y compre una fianza (bond) de $5,000 para preparadores de impuestos.",
+                    "en": "Get your PTIN from the IRS and buy a $5,000 tax preparer bond."
+                },
+                {
+                    "es": "Regístrese con CTEC dentro de 18 meses después del curso. Incluye una revisión de antecedentes con huellas digitales.",
+                    "en": "Register with CTEC within 18 months of the course. It includes a fingerprint background check."
+                },
+                {
+                    "es": "Renueve cada año antes del 31 de octubre, con 20 horas de clases.",
+                    "en": "Renew every year by October 31, with 20 hours of classes."
                 }
             ]
         }

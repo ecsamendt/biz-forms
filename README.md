@@ -212,6 +212,10 @@ Done in this skeleton:
 - LLC Statement of Information (copy sheet for bizfile): $20, within 90 days, then every 2 years. Agent and management answers carry over from the LLC-1 sheet (`share`)
 - San Diego and Imperial counties: all 25 cities in the city picker, each linked to its business license page (Calipatria has no web page; its card gives City Hall's phone), the county FBN office with its fee and filing steps (both file online, so the generic FBN copy sheet applies), the unincorporated-area license office, and the food, cottage food and MEHKO offices. The City of San Diego also has its sidewalk vending permit
 - Sidewalk vending (explanation), asked of anyone who sells goods or sells food from a truck, cart or stand: StreetsLA permit in the City of Los Angeles, DEO's Sidewalk Vending Registration Certificate in unincorporated LA County; every other city gets the general city office text
+- More state licenses (explanation cards with agency, fee, link and steps), statewide:
+  - New business types in the `industry` question: auto repair (BAR registration), freight trucking (USDOT, CHP CA number, DMV Motor Carrier Permit), child care (family child care home or child care center, by a `child_care_place` follow-up), landscaping (when a C-27 contractor license is needed; DPR maintenance gardener license if the `pesticides` follow-up is yes), cleaning (Labor Commissioner janitorial registration, only with employees), car wash (Labor Commissioner registration and $150,000 bond), garment work (Labor Commissioner registration), farm labor contractor (state license plus federal registration), tax preparation (CTEC)
+  - New "Store" type, plus follow-ups for stores and restaurants: alcohol (ABC license), tobacco (CDTFA retailer license, stores only), selling by weight (county weights and measures scale registration)
+  - The city business license card now also reminds about zoning, Certificate of Occupancy, fire and sign permits, and police or sheriff permits
 
 Next:
 
@@ -226,6 +230,7 @@ Next:
   - Confirm the fees in the county notes (Riverside's cottage food fees are from its 2025 form; Orange's are not listed)
   - Confirm with Orange and San Bernardino counties whether they allow home meal kitchens (MEHKO); the cards say to ask
   - The health permit sheet is general: each county's own application may ask more. Walk one county's application to check the order
+- New state licenses, before launch: confirm the child care center application fee (from $400, from an older CDSS manual), the DMV Motor Carrier Permit fees (the card gives none), CTEC's total fees (its pages differ: $33 vs $100 + $33 + $2), and the garment fee tiers (older regulation text). Consider copy sheets for the most common ones (auto repair, trucking, child care, alcohol)
 
 - Check the city links once a year: city sites move pages often (several block automated link checkers, so check them in a browser)
 - A person walks each agency website to confirm the copy-sheet screen order, then sets `screens_verified` to `true`
