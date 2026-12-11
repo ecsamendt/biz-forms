@@ -3267,7 +3267,11 @@
                 },
                 "official_text": "Street Address of Principal Place of Business (P.O. Box or PMB address NOT acceptable)",
                 "official_text_es": "Dirección del lugar principal del negocio (no se acepta apartado postal ni buzón privado)",
-                "example": "1234 Main St"
+                "example": "1234 Main St",
+                "expanded": {
+                    "es": "Algunos registros, como el del nombre comercial, son públicos: cualquier persona puede ver esta dirección. Si no quiere que se vea su casa, pregunte en la oficina qué opciones hay.",
+                    "en": "Some registrations, such as the business name statement, are public: anyone can see this address. If you don't want your home to show, ask the office what options there are."
+                }
             },
             {
                 "id": "biz_city",
@@ -3420,79 +3424,6 @@
         ],
         "owners": [
             {
-                "id": "res1_street",
-                "type": "text",
-                "required": true,
-                "group": "res1",
-                "share": "home_street",
-                "maxlength": 60,
-                "group_title": {
-                    "es": "Su domicilio (donde vive)",
-                    "en": "Your home address"
-                },
-                "label": {
-                    "es": "Calle y número",
-                    "en": "Street and number"
-                },
-                "brief": {
-                    "es": "La dirección de su casa. Este registro es público: cualquier persona puede verlo.",
-                    "en": "Your home address. This record is public: anyone can see it."
-                },
-                "expanded": {
-                    "es": "El condado pide la dirección donde vive cada dueño. Si su negocio funciona en su casa, es la misma dirección del negocio.",
-                    "en": "The county asks for each owner's home address. If your business runs from your home, it is the same as the business address."
-                },
-                "official_text": "Residence Street Address",
-                "official_text_es": "Dirección de su domicilio"
-            },
-            {
-                "id": "res1_city",
-                "type": "text",
-                "required": true,
-                "group": "res1",
-                "share": "home_city",
-                "maxlength": 40,
-                "label": {
-                    "es": "Ciudad",
-                    "en": "City"
-                },
-                "brief": {
-                    "es": "La ciudad donde vive.",
-                    "en": "The city where you live."
-                }
-            },
-            {
-                "id": "res1_state",
-                "type": "state",
-                "required": true,
-                "group": "res1",
-                "share": "home_state",
-                "default": "$state_code",
-                "label": {
-                    "es": "Estado (2 letras)",
-                    "en": "State (2 letters)"
-                },
-                "brief": {
-                    "es": "Por ejemplo, CA para California.",
-                    "en": "For example, CA for California."
-                }
-            },
-            {
-                "id": "res1_zip",
-                "type": "zip",
-                "required": true,
-                "group": "res1",
-                "share": "home_zip",
-                "label": {
-                    "es": "Código postal (ZIP)",
-                    "en": "ZIP code"
-                },
-                "brief": {
-                    "es": "Los 5 números del código postal.",
-                    "en": "The 5-digit ZIP code."
-                }
-            },
-            {
                 "id": "reg2_first",
                 "type": "text",
                 "required": true,
@@ -3556,140 +3487,6 @@
                 "brief": {
                     "es": "Como aparecen en su identificación.",
                     "en": "As they appear on their ID."
-                }
-            },
-            {
-                "id": "res2_same",
-                "type": "choice",
-                "required": true,
-                "share": "spouse_same_home",
-                "show_if": {
-                    "business_type": [
-                        "married_couple"
-                    ]
-                },
-                "label": {
-                    "es": "¿Su esposo o esposa vive en la misma dirección que usted?",
-                    "en": "Does your spouse live at the same address as you?"
-                },
-                "brief": {
-                    "es": "El registro pide el domicilio de cada dueño.",
-                    "en": "The registration asks for each owner's home address."
-                },
-                "options": [
-                    {
-                        "value": "yes",
-                        "label": {
-                            "es": "Sí",
-                            "en": "Yes"
-                        }
-                    },
-                    {
-                        "value": "no",
-                        "label": {
-                            "es": "No",
-                            "en": "No"
-                        }
-                    }
-                ]
-            },
-            {
-                "id": "res2_street",
-                "type": "text",
-                "required": true,
-                "group": "res2",
-                "share": "spouse_street",
-                "maxlength": 60,
-                "show_if": {
-                    "business_type": [
-                        "married_couple"
-                    ],
-                    "res2_same": [
-                        "no"
-                    ]
-                },
-                "group_title": {
-                    "es": "Domicilio de su esposo o esposa",
-                    "en": "Your spouse's home address"
-                },
-                "label": {
-                    "es": "Calle y número",
-                    "en": "Street and number"
-                },
-                "brief": {
-                    "es": "Donde vive su esposo o esposa.",
-                    "en": "Where your spouse lives."
-                }
-            },
-            {
-                "id": "res2_city",
-                "type": "text",
-                "required": true,
-                "group": "res2",
-                "share": "spouse_city",
-                "maxlength": 40,
-                "show_if": {
-                    "business_type": [
-                        "married_couple"
-                    ],
-                    "res2_same": [
-                        "no"
-                    ]
-                },
-                "label": {
-                    "es": "Ciudad",
-                    "en": "City"
-                },
-                "brief": {
-                    "es": "La ciudad de esa dirección.",
-                    "en": "The city of that address."
-                }
-            },
-            {
-                "id": "res2_state",
-                "type": "state",
-                "required": true,
-                "group": "res2",
-                "share": "spouse_state",
-                "default": "$state_code",
-                "show_if": {
-                    "business_type": [
-                        "married_couple"
-                    ],
-                    "res2_same": [
-                        "no"
-                    ]
-                },
-                "label": {
-                    "es": "Estado (2 letras)",
-                    "en": "State (2 letters)"
-                },
-                "brief": {
-                    "es": "Por ejemplo, CA para California.",
-                    "en": "For example, CA for California."
-                }
-            },
-            {
-                "id": "res2_zip",
-                "type": "zip",
-                "required": true,
-                "group": "res2",
-                "share": "spouse_zip",
-                "show_if": {
-                    "business_type": [
-                        "married_couple"
-                    ],
-                    "res2_same": [
-                        "no"
-                    ]
-                },
-                "label": {
-                    "es": "Código postal (ZIP)",
-                    "en": "ZIP code"
-                },
-                "brief": {
-                    "es": "Los 5 números del código postal.",
-                    "en": "The 5-digit ZIP code."
                 }
             }
         ],
@@ -3920,6 +3717,81 @@
                 },
                 "example": "Tailoring services"
             }
+        ],
+        "residence": [
+            {
+                "id": "res1_street",
+                "type": "text",
+                "required": true,
+                "group": "res1",
+                "share": "home_street",
+                "maxlength": 60,
+                "group_title": {
+                    "es": "Su domicilio (donde vive)",
+                    "en": "Your home address"
+                },
+                "label": {
+                    "es": "Calle y número",
+                    "en": "Street and number"
+                },
+                "brief": {
+                    "es": "La dirección de su casa. No puede ser un apartado postal.",
+                    "en": "Your home address. It can't be a P.O. box."
+                },
+                "expanded": {
+                    "es": "La CSLB la pide para la persona que califica para la licencia. Si se muda, debe avisarle a la CSLB.",
+                    "en": "CSLB asks for it for the person who qualifies for the license. If you move, you must tell CSLB."
+                },
+                "official_text": "Residence Address",
+                "official_text_es": "Dirección de su casa"
+            },
+            {
+                "id": "res1_city",
+                "type": "text",
+                "required": true,
+                "group": "res1",
+                "share": "home_city",
+                "maxlength": 40,
+                "label": {
+                    "es": "Ciudad",
+                    "en": "City"
+                },
+                "brief": {
+                    "es": "La ciudad donde vive.",
+                    "en": "The city where you live."
+                }
+            },
+            {
+                "id": "res1_state",
+                "type": "state",
+                "required": true,
+                "group": "res1",
+                "share": "home_state",
+                "default": "$state_code",
+                "label": {
+                    "es": "Estado (2 letras)",
+                    "en": "State (2 letters)"
+                },
+                "brief": {
+                    "es": "Por ejemplo, CA para California.",
+                    "en": "For example, CA for California."
+                }
+            },
+            {
+                "id": "res1_zip",
+                "type": "zip",
+                "required": true,
+                "group": "res1",
+                "share": "home_zip",
+                "label": {
+                    "es": "Código postal (ZIP)",
+                    "en": "ZIP code"
+                },
+                "brief": {
+                    "es": "Los 5 números del código postal.",
+                    "en": "The 5-digit ZIP code."
+                }
+            }
         ]
     },
     "filings": [
@@ -3959,8 +3831,8 @@
                     "en": "The business name, written exactly as you use it"
                 },
                 {
-                    "es": "La dirección del negocio y la de su casa",
-                    "en": "The business address and your home address"
+                    "es": "La dirección del negocio y, si recibe correo en otra, la dirección postal del negocio",
+                    "en": "The business address and, if you get mail elsewhere, the business mailing address"
                 },
                 {
                     "es": "La fecha en que empezó a usar el nombre",
@@ -4108,34 +3980,6 @@
                     "order": 32
                 },
                 {
-                    "pdf_field": "Residence Street AddressCorporation or LLC Street Address",
-                    "template": "{res1_street}",
-                    "line": "Residence Street Address",
-                    "line_es": "Domicilio",
-                    "order": 33
-                },
-                {
-                    "pdf_field": "City 3",
-                    "template": "{res1_city}",
-                    "line": "City",
-                    "line_es": "Ciudad",
-                    "order": 34
-                },
-                {
-                    "pdf_field": "State_3",
-                    "template": "{res1_state}",
-                    "line": "State",
-                    "line_es": "Estado",
-                    "order": 35
-                },
-                {
-                    "pdf_field": "Zip Code_3",
-                    "template": "{res1_zip}",
-                    "line": "Zip Code",
-                    "line_es": "Código postal",
-                    "order": 36
-                },
-                {
                     "pdf_field": "2 Name of Individual Registrant First name",
                     "template": "{reg2_first}",
                     "when": {
@@ -4170,126 +4014,6 @@
                     "line": "(Last name)",
                     "line_es": "(Apellido)",
                     "order": 42
-                },
-                {
-                    "pdf_field": "Residence Street AddressCorporation or LLC Street Address_2",
-                    "template": "{res1_street}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "yes"
-                        ]
-                    },
-                    "line": "Residence Street Address",
-                    "line_es": "Domicilio",
-                    "order": 43
-                },
-                {
-                    "pdf_field": "City 4",
-                    "template": "{res1_city}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "yes"
-                        ]
-                    },
-                    "line": "City",
-                    "line_es": "Ciudad",
-                    "order": 44
-                },
-                {
-                    "pdf_field": "State_4",
-                    "template": "{res1_state}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "yes"
-                        ]
-                    },
-                    "line": "State",
-                    "line_es": "Estado",
-                    "order": 45
-                },
-                {
-                    "pdf_field": "Zip Code_4",
-                    "template": "{res1_zip}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "yes"
-                        ]
-                    },
-                    "line": "Zip Code",
-                    "line_es": "Código postal",
-                    "order": 46
-                },
-                {
-                    "pdf_field": "Residence Street AddressCorporation or LLC Street Address_2",
-                    "template": "{res2_street}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "no"
-                        ]
-                    },
-                    "line": "Residence Street Address",
-                    "line_es": "Domicilio",
-                    "order": 43
-                },
-                {
-                    "pdf_field": "City 4",
-                    "template": "{res2_city}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "no"
-                        ]
-                    },
-                    "line": "City",
-                    "line_es": "Ciudad",
-                    "order": 44
-                },
-                {
-                    "pdf_field": "State_4",
-                    "template": "{res2_state}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "no"
-                        ]
-                    },
-                    "line": "State",
-                    "line_es": "Estado",
-                    "order": 45
-                },
-                {
-                    "pdf_field": "Zip Code_4",
-                    "template": "{res2_zip}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "no"
-                        ]
-                    },
-                    "line": "Zip Code",
-                    "line_es": "Código postal",
-                    "order": 46
                 },
                 {
                     "pdf_checkbox": "Additonal Names",
@@ -4417,8 +4141,8 @@
                     "en": "The business name, written exactly as you use it"
                 },
                 {
-                    "es": "La dirección del negocio y la de su casa",
-                    "en": "The business address and your home address"
+                    "es": "La dirección del negocio y, si recibe correo en otra, la dirección postal del negocio",
+                    "en": "The business address and, if you get mail elsewhere, the business mailing address"
                 },
                 {
                     "es": "La fecha en que empezó a usar el nombre",
@@ -4489,17 +4213,51 @@
                 },
                 {
                     "pdf_field": "Business Mailing Address if Corp or LLC enter the address as set out in its Articles of Inc",
-                    "template": "{res1_street}",
-                    "line": "Address",
-                    "line_es": "Dirección (su domicilio)",
-                    "order": 21
+                    "template": "{biz_street}",
+                    "line": "Business Mailing Address",
+                    "line_es": "Dirección postal del negocio",
+                    "order": 21,
+                    "when": {
+                        "mail_same": [
+                            "yes"
+                        ]
+                    }
+                },
+                {
+                    "pdf_field": "Business Mailing Address if Corp or LLC enter the address as set out in its Articles of Inc",
+                    "template": "{mail_street}",
+                    "line": "Business Mailing Address",
+                    "line_es": "Dirección postal del negocio",
+                    "order": 21,
+                    "when": {
+                        "mail_same": [
+                            "no"
+                        ]
+                    }
                 },
                 {
                     "pdf_field": "City",
-                    "template": "{res1_city}, {res1_state} {res1_zip}",
+                    "template": "{biz_city}, CA {biz_zip}",
                     "line": "City, State, Zip",
                     "line_es": "Ciudad, estado y código postal",
-                    "order": 22
+                    "order": 22,
+                    "when": {
+                        "mail_same": [
+                            "yes"
+                        ]
+                    }
+                },
+                {
+                    "pdf_field": "City",
+                    "template": "{mail_city}, {mail_state} {mail_zip}",
+                    "line": "City, State, Zip",
+                    "line_es": "Ciudad, estado y código postal",
+                    "order": 22,
+                    "when": {
+                        "mail_same": [
+                            "no"
+                        ]
+                    }
                 },
                 {
                     "pdf_field": "2b Registrant Information Individual Corp LLC Gen Partner etc",
@@ -4515,63 +4273,63 @@
                 },
                 {
                     "pdf_field": "Business Mailing Address if Corp or LLC enter the address as set out in its Articles of Inc_2",
-                    "template": "{res1_street}",
+                    "template": "{biz_street}",
+                    "line": "Business Mailing Address",
+                    "line_es": "Dirección postal del negocio",
+                    "order": 31,
                     "when": {
                         "business_type": [
                             "married_couple"
                         ],
-                        "res2_same": [
+                        "mail_same": [
                             "yes"
                         ]
-                    },
-                    "line": "Address",
-                    "line_es": "Dirección",
-                    "order": 31
-                },
-                {
-                    "pdf_field": "City_2",
-                    "template": "{res1_city}, {res1_state} {res1_zip}",
-                    "when": {
-                        "business_type": [
-                            "married_couple"
-                        ],
-                        "res2_same": [
-                            "yes"
-                        ]
-                    },
-                    "line": "City, State, Zip",
-                    "line_es": "Ciudad, estado y código postal",
-                    "order": 32
+                    }
                 },
                 {
                     "pdf_field": "Business Mailing Address if Corp or LLC enter the address as set out in its Articles of Inc_2",
-                    "template": "{res2_street}",
+                    "template": "{mail_street}",
+                    "line": "Business Mailing Address",
+                    "line_es": "Dirección postal del negocio",
+                    "order": 31,
                     "when": {
                         "business_type": [
                             "married_couple"
                         ],
-                        "res2_same": [
+                        "mail_same": [
                             "no"
                         ]
-                    },
-                    "line": "Address",
-                    "line_es": "Dirección",
-                    "order": 31
+                    }
                 },
                 {
                     "pdf_field": "City_2",
-                    "template": "{res2_city}, {res2_state} {res2_zip}",
+                    "template": "{biz_city}, CA {biz_zip}",
+                    "line": "City, State, Zip",
+                    "line_es": "Ciudad, estado y código postal",
+                    "order": 32,
                     "when": {
                         "business_type": [
                             "married_couple"
                         ],
-                        "res2_same": [
-                            "no"
+                        "mail_same": [
+                            "yes"
                         ]
-                    },
+                    }
+                },
+                {
+                    "pdf_field": "City_2",
+                    "template": "{mail_city}, {mail_state} {mail_zip}",
                     "line": "City, State, Zip",
                     "line_es": "Ciudad, estado y código postal",
-                    "order": 32
+                    "order": 32,
+                    "when": {
+                        "business_type": [
+                            "married_couple"
+                        ],
+                        "mail_same": [
+                            "no"
+                        ]
+                    }
                 },
                 {
                     "pdf_checkbox": "Individual",
@@ -4815,9 +4573,32 @@
                             "template": "{reg1_first} {reg1_middle} {reg1_last}"
                         },
                         {
-                            "label": "Residence Address",
-                            "label_es": "Domicilio",
-                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}"
+                            "label": "Business Mailing Address",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
+                            "when": {
+                                "mail_same": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Mailing Address",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
                         },
                         {
                             "label": "Registrant Name (2)",
@@ -4830,28 +4611,36 @@
                             }
                         },
                         {
-                            "label": "Residence Address (2)",
-                            "label_es": "Domicilio del segundo dueño",
-                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}",
+                            "label": "Business Mailing Address (2)",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
                             "when": {
+                                "mail_same": [
+                                    "yes"
+                                ],
                                 "business_type": [
                                     "married_couple"
-                                ],
-                                "res2_same": [
-                                    "yes"
                                 ]
                             }
                         },
                         {
-                            "label": "Residence Address (2)",
-                            "label_es": "Domicilio del segundo dueño",
-                            "template": "{res2_street}, {res2_city}, {res2_state} {res2_zip}",
+                            "label": "Business Mailing Address (2)",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
                             "when": {
+                                "mail_same": [
+                                    "no"
+                                ],
                                 "business_type": [
                                     "married_couple"
-                                ],
-                                "res2_same": [
-                                    "no"
                                 ]
                             }
                         }
@@ -5344,9 +5133,32 @@
                             "template": "{reg1_first} {reg1_middle} {reg1_last}"
                         },
                         {
-                            "label": "Residence Address",
-                            "label_es": "Domicilio",
-                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}"
+                            "label": "Business Mailing Address",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
+                            "when": {
+                                "mail_same": [
+                                    "yes"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Mailing Address",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
                         },
                         {
                             "label": "Name of Registrant (2)",
@@ -5359,28 +5171,36 @@
                             }
                         },
                         {
-                            "label": "Residence Address (2)",
-                            "label_es": "Domicilio del segundo dueño",
-                            "template": "{res1_street}, {res1_city}, {res1_state} {res1_zip}",
+                            "label": "Business Mailing Address (2)",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
                             "when": {
+                                "mail_same": [
+                                    "yes"
+                                ],
                                 "business_type": [
                                     "married_couple"
-                                ],
-                                "res2_same": [
-                                    "yes"
                                 ]
                             }
                         },
                         {
-                            "label": "Residence Address (2)",
-                            "label_es": "Domicilio del segundo dueño",
-                            "template": "{res2_street}, {res2_city}, {res2_state} {res2_zip}",
+                            "label": "Business Mailing Address (2)",
+                            "label_es": "Dirección postal del negocio",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "note": {
+                                "es": "Desde 2024, el condado pide una dirección postal de negocio para cada dueño, en lugar de su domicilio.",
+                                "en": "Since 2024, the county asks for a business mailing address for each owner instead of a home address."
+                            },
                             "when": {
+                                "mail_same": [
+                                    "no"
+                                ],
                                 "business_type": [
                                     "married_couple"
-                                ],
-                                "res2_same": [
-                                    "no"
                                 ]
                             }
                         },
@@ -7416,7 +7236,7 @@
             },
             "fields_from": [
                 "core",
-                "owners",
+                "residence",
                 "contact"
             ],
             "screens_verified": false,

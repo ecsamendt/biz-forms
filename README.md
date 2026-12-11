@@ -177,6 +177,7 @@ Done in this skeleton:
 - Los Angeles market (LA, Orange, Riverside, San Bernardino counties): all 174 cities in the city picker, each linked to its own business license page, with a note where the city has no general license; each county's unincorporated-area office
 
 - Weekly download of the blank official forms, with change detection, email alerts, switch / keep / roll back and manual upload
+- FBN without home addresses (AB 878, in force since January 1, 2024): no FBN asks where an owner lives. Each registrant gets the business mailing address (Riverside, Orange, Los Angeles and the generic sheet); San Bernardino's form (ARC 221, rev. 09/21/2026) has no address box for an individual registrant, so none is filled. The home address question (`field_sets.residence`) is now used only by the CSLB contractor license
 - Industry licenses, with follow-up intake questions:
   - Food: health permit for a restaurant, store, truck or cart (copy sheet); cottage food Class A / B (copy sheet); home meals (MEHKO, explanation). Office, fees and notes for LA, Orange, Riverside and San Bernardino counties, and for Pasadena, Long Beach and Vernon
   - Beauty: salon or barbershop establishment license (copy sheet for BBC form 1020, rev. 3/25/2024); personal license (explanation)
@@ -190,7 +191,6 @@ Next:
   - Confirm with Orange and San Bernardino counties whether they allow home meal kitchens (MEHKO); the cards say to ask
   - The health permit sheet is general: each county's own application may ask more. Walk one county's application to check the order
 
-- Since 2024 (AB 878, SB 1526), FBN statements ask each registrant for a business mailing address instead of a residence address. The Los Angeles sheet follows this; check the Orange sheet, the generic sheet and the San Bernardino and Riverside PDF mappings against it
 - Check the city links once a year: city sites move pages often (several block automated link checkers, so check them in a browser)
 - A person walks each agency website to confirm the copy-sheet screen order, then sets `screens_verified` to `true`
 - Admin PDF field-mapping screen
