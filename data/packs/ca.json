@@ -57,7 +57,287 @@
             },
             {
                 "id": "fresno",
-                "name": "Fresno"
+                "name": "Fresno",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de Fresno, Auditor-Contralor y Recaudador de Impuestos",
+                            "en": "Fresno County Auditor-Controller/Treasurer-Tax Collector"
+                        },
+                        "url": "https://www.fresnocountyca.gov/Departments/Auditor-Controller-Treasurer-Tax-Collector/Property-Tax-Information/Business-License-Information",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado da las licencias de negocio.",
+                            "en": "In unincorporated areas, the county issues business licenses."
+                        }
+                    },
+                    "ca-fbn": {
+                        "name": {
+                            "es": "Condado de Fresno, Secretario del Condado (County Clerk)",
+                            "en": "Fresno County Clerk"
+                        },
+                        "url": "https://www.fresnocountyca.gov/Departments/County-Clerk/Fictitious-Business-Names",
+                        "note": {
+                            "es": "Cuesta $35 por el primer nombre, más $7 por cada nombre o dueño adicional. El condado recomienda mandarla por correo (2221 Kern Street, Fresno, CA 93721); en persona solo con cita. Necesita firma original en tinta: no aceptan firmas digitales. Preséntela dentro de 40 días después de empezar, y después publíquela en un periódico autorizado del condado.",
+                            "en": "It costs $35 for the first name, plus $7 for each additional name or owner. The county recommends mailing it (2221 Kern Street, Fresno, CA 93721); in person is by appointment only. It needs an original ink signature: digital signatures are not accepted. File within 40 days of starting, then publish it in an approved county newspaper."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Fresno, Salud Ambiental: programa de comida",
+                            "en": "Fresno County Public Health, Environmental Health: Consumer Food Program"
+                        },
+                        "url": "https://www.fresnocountyca.gov/Departments/Public-Health/Environmental-Health/Consumer-Food-Program",
+                        "note": {
+                            "es": "Según la lista de tarifas de abril de 2026, la revisión de planos empieza en $1,516 para un local de hasta 2,000 pies cuadrados (confirme antes de pagar).",
+                            "en": "From the April 2026 fee list, plan check starts at $1,516 for a space of up to 2,000 square feet (confirm before paying)."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Fresno, Salud Ambiental",
+                            "en": "Fresno County Public Health, Environmental Health"
+                        },
+                        "url": "https://www.fresnocountyca.gov/Departments/Public-Health/Environmental-Health/Consumer-Food-Program/Cottage-Food-Operations",
+                        "note": {
+                            "es": "Según la lista de tarifas de abril de 2026: Clase A, $172 al año; Clase B, $336 de revisión de planos más $149 al año (confirme antes de pagar).",
+                            "en": "From the April 2026 fee list: Class A $172 a year; Class B $336 plan check plus $149 a year (confirm before paying)."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Fresno, Salud Ambiental",
+                            "en": "Fresno County Public Health, Environmental Health"
+                        },
+                        "url": "https://www.fresnocountyca.gov/Departments/Public-Health/Environmental-Health/Consumer-Food-Program",
+                        "note": {
+                            "es": "El Condado de Fresno no las permite. En julio de 2026 los supervisores votaron en contra de un programa piloto. Puede vender comida hecha en casa como operación de comida casera (cottage food), con una lista de alimentos permitidos.",
+                            "en": "Fresno County does not allow them. In July 2026 the supervisors voted against a pilot program. You can sell home-made food as a cottage food operation, from a list of allowed foods."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "clovis",
+                        "name": "Clovis",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Clovis",
+                                    "en": "City of Clovis"
+                                },
+                                "url": "https://www.clovisca.gov/services/finance/business_licenses.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "coalinga",
+                        "name": "Coalinga",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Coalinga",
+                                    "en": "City of Coalinga"
+                                },
+                                "url": "https://www.coalinga.com/312/Licenses-Permits-Taxes"
+                            }
+                        }
+                    },
+                    {
+                        "id": "firebaugh",
+                        "name": "Firebaugh",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Firebaugh",
+                                    "en": "City of Firebaugh"
+                                },
+                                "note": {
+                                    "es": "No encontramos una página en línea. Pregunte en la alcaldía (City Hall): 1133 P Street, (559) 659-2043.",
+                                    "en": "We found no web page. Ask at City Hall: 1133 P Street, (559) 659-2043."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "fowler",
+                        "name": "Fowler",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Fowler",
+                                    "en": "City of Fowler"
+                                },
+                                "url": "https://www.fowlercity.org/forms",
+                                "note": {
+                                    "es": "En la página de formularios, busque la solicitud de licencia de negocio (Business License).",
+                                    "en": "On the forms page, look for the Business License application."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "fresno",
+                        "name": "Fresno",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Fresno",
+                                    "en": "City of Fresno"
+                                },
+                                "url": "https://www.fresno.gov/finance/business-license-and-tax-certificate/",
+                                "note": {
+                                    "es": "Fresno pide una licencia y certificado de impuesto de negocio (Business License and Tax Certificate). Se puede pedir en línea.",
+                                    "en": "Fresno requires a Business License and Tax Certificate. You can apply online."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "huron",
+                        "name": "Huron",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Huron",
+                                    "en": "City of Huron"
+                                },
+                                "url": "https://huronca.gov/wp-content/uploads/2025/04/CITY-OF-HURON-BUSINESS-LICENSE-APPLICATION-2022-1.pdf",
+                                "note": {
+                                    "es": "El enlace abre la solicitud de la ciudad (PDF). Teléfono: (559) 945-2241.",
+                                    "en": "The link opens the city's application (PDF). Phone: (559) 945-2241."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "kerman",
+                        "name": "Kerman",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Kerman",
+                                    "en": "City of Kerman"
+                                },
+                                "url": "https://www.cityofkerman.gov/364/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "kingsburg",
+                        "name": "Kingsburg",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Kingsburg",
+                                    "en": "City of Kingsburg"
+                                },
+                                "url": "https://www.cityofkingsburg-ca.gov/151/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "mendota",
+                        "name": "Mendota",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Mendota",
+                                    "en": "City of Mendota"
+                                },
+                                "url": "https://www.cityofmendota.com/finance/",
+                                "note": {
+                                    "es": "La licencia está en la página del departamento de finanzas (Finance).",
+                                    "en": "The license is on the Finance department page."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "orange-cove",
+                        "name": "Orange Cove",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Orange Cove",
+                                    "en": "City of Orange Cove"
+                                },
+                                "url": "https://cityoforangecove.com/business-license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "parlier",
+                        "name": "Parlier",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Parlier",
+                                    "en": "City of Parlier"
+                                },
+                                "note": {
+                                    "es": "No encontramos una página en línea. Pregunte en la alcaldía (City Hall): 1100 East Parlier Avenue, (559) 646-3545.",
+                                    "en": "We found no web page. Ask at City Hall: 1100 East Parlier Avenue, (559) 646-3545."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "reedley",
+                        "name": "Reedley",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Reedley",
+                                    "en": "City of Reedley"
+                                },
+                                "url": "https://reedley.ca.gov/administrative-finance-services/business-license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-joaquin",
+                        "name": "San Joaquin",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Joaquin",
+                                    "en": "City of San Joaquin"
+                                },
+                                "url": "https://cityofsanjoaquin.org/home/online-forms/",
+                                "note": {
+                                    "es": "En la página de formularios, busque la solicitud de licencia de negocio (Business License).",
+                                    "en": "On the forms page, look for the Business License application."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "sanger",
+                        "name": "Sanger",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Sanger",
+                                    "en": "City of Sanger"
+                                },
+                                "url": "https://www.ci.sanger.ca.us/156/Business-Licensing-Information"
+                            }
+                        }
+                    },
+                    {
+                        "id": "selma",
+                        "name": "Selma",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Selma",
+                                    "en": "City of Selma"
+                                },
+                                "url": "https://www.cityofselma.com/business/business_licenses.php"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "glenn",
@@ -242,7 +522,220 @@
             },
             {
                 "id": "kern",
-                "name": "Kern"
+                "name": "Kern",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de Kern",
+                            "en": "Kern County"
+                        },
+                        "url": "https://www.kerncounty.com/government/county-administrative-office/economic-development/doing-business/starting-a-business",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado pide licencia solo para algunos tipos de negocio. La página explica cuáles, y los permisos y la zonificación que puede necesitar.",
+                            "en": "In unincorporated areas, the county requires a license only for some kinds of business. The page explains which ones, and the permits and zoning you may need."
+                        }
+                    },
+                    "ca-fbn": {
+                        "name": {
+                            "es": "Condado de Kern, Secretario del Condado (County Clerk)",
+                            "en": "Kern County Clerk"
+                        },
+                        "url": "https://www.kerncounty.com/government/county-administrative-office/economic-development/doing-business/starting-a-business",
+                        "note": {
+                            "es": "Cuesta $43, más $6 por cada nombre o dueño adicional. Se presenta en persona (1115 Truxtun Avenue, primer piso, Bakersfield; de 8:30 a 3:00) o por correo con una declaración de identidad notariada (Affidavit of Identity) y un sobre con su dirección y estampilla. Teléfono: (661) 868-3588. Preséntela dentro de 40 días después de empezar, y después publíquela en un periódico autorizado.",
+                            "en": "It costs $43, plus $6 for each additional name or owner. File in person (1115 Truxtun Avenue, first floor, Bakersfield; 8:30 to 3:00) or by mail with a notarized Affidavit of Identity and a self-addressed stamped envelope. Phone: (661) 868-3588. File within 40 days of starting, then publish it in an approved newspaper."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Kern, Salud Ambiental: restaurantes, mercados y cocinas",
+                            "en": "Kern County Public Health, Environmental Health: Restaurants, Markets & Kitchens"
+                        },
+                        "url": "https://www.kernpublichealth.com/environmental-health/food/restaurants-markets-kitchens",
+                        "note": {
+                            "es": "Para camiones y carritos, vea \"Mobile Food Facilities\": necesitan revisión de planos antes de pedir el permiso. Teléfono: (661) 862-8740.",
+                            "en": "For trucks and carts, see \"Mobile Food Facilities\": they need plan review before applying for the permit. Phone: (661) 862-8740."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Kern, Salud Ambiental: comida casera",
+                            "en": "Kern County Public Health, Environmental Health: Cottage Food Operations"
+                        },
+                        "url": "https://www.kernpublichealth.com/environmental-health/food/restaurants-markets-kitchens/cottage-food-operations",
+                        "note": {
+                            "es": "Se pide en el portal del condado. Si vive fuera de una ciudad, necesita además un permiso de negocio en casa de Planeación del Condado: (661) 862-8600.",
+                            "en": "You apply on the county portal. If you live outside a city, you also need a home occupation permit from County Planning: (661) 862-8600."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Kern, Salud Ambiental",
+                            "en": "Kern County Public Health, Environmental Health"
+                        },
+                        "url": "https://www.kernpublichealth.com/environmental-health/food/restaurants-markets-kitchens",
+                        "note": {
+                            "es": "No encontramos si el Condado de Kern permite las cocinas caseras con venta de comidas (MEHKO). Pregunte en Salud Ambiental: (661) 862-8740.",
+                            "en": "We could not find whether Kern County allows home meal kitchens (MEHKO). Ask Environmental Health: (661) 862-8740."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "arvin",
+                        "name": "Arvin",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Arvin",
+                                    "en": "City of Arvin"
+                                },
+                                "url": "https://www.arvin.org/211/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "bakersfield",
+                        "name": "Bakersfield",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Bakersfield",
+                                    "en": "City of Bakersfield"
+                                },
+                                "url": "https://www.bakersfieldcity.us/licenses-permits",
+                                "note": {
+                                    "es": "Bakersfield lo llama certificado de impuesto de negocio (Business Tax Certificate).",
+                                    "en": "Bakersfield calls it a Business Tax Certificate."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "california-city",
+                        "name": "California City",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de California City",
+                                    "en": "City of California City"
+                                },
+                                "url": "https://www.californiacity-ca.gov/CC/index.php/business/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "delano",
+                        "name": "Delano",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Delano",
+                                    "en": "City of Delano"
+                                },
+                                "url": "https://www.cityofdelano.org/209/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "maricopa",
+                        "name": "Maricopa",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Maricopa",
+                                    "en": "City of Maricopa"
+                                },
+                                "note": {
+                                    "es": "No encontramos una página en línea. Pregunte en la alcaldía (City Hall): 400 California Street, (661) 769-8279.",
+                                    "en": "We found no web page. Ask at City Hall: 400 California Street, (661) 769-8279."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "mcfarland",
+                        "name": "McFarland",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de McFarland",
+                                    "en": "City of McFarland"
+                                },
+                                "url": "https://www.mcfarlandcity.org/business-development/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "ridgecrest",
+                        "name": "Ridgecrest",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Ridgecrest",
+                                    "en": "City of Ridgecrest"
+                                },
+                                "url": "https://www.ridgecrest-ca.gov/284/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "shafter",
+                        "name": "Shafter",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Shafter",
+                                    "en": "City of Shafter"
+                                },
+                                "url": "https://www.shafterca.gov/158/New-Businesses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "taft",
+                        "name": "Taft",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Taft",
+                                    "en": "City of Taft"
+                                },
+                                "url": "https://www.cityoftaft.org/5746"
+                            }
+                        }
+                    },
+                    {
+                        "id": "tehachapi",
+                        "name": "Tehachapi",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Tehachapi",
+                                    "en": "City of Tehachapi"
+                                },
+                                "url": "https://liveuptehachapi.com/263/Business-TaxLicense-Forms",
+                                "note": {
+                                    "es": "En la página de formularios, busque la solicitud de licencia de negocio (Business License).",
+                                    "en": "On the forms page, look for the Business License application."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "wasco",
+                        "name": "Wasco",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Wasco",
+                                    "en": "City of Wasco"
+                                },
+                                "url": "https://www.cityofwasco.org/268/Business-License"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "kings",
@@ -3326,7 +3819,186 @@
             },
             {
                 "id": "stanislaus",
-                "name": "Stanislaus"
+                "name": "Stanislaus",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de Stanislaus, Tesorero y Recaudador de Impuestos",
+                            "en": "Stanislaus County Treasurer-Tax Collector"
+                        },
+                        "url": "https://www.stancounty.com/tr-tax/business.shtm",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado da las licencias de negocio.",
+                            "en": "In unincorporated areas, the county issues business licenses."
+                        }
+                    },
+                    "ca-fbn": {
+                        "name": {
+                            "es": "Condado de Stanislaus, Secretario-Registrador (Clerk-Recorder)",
+                            "en": "Stanislaus County Clerk-Recorder"
+                        },
+                        "url": "https://www.stancounty.com/clerkrecorder/clerk/fictitious-business.shtm",
+                        "note": {
+                            "es": "Se presenta en persona o por correo: 1021 I Street, Suite 101, Modesto, CA 95354. Teléfono: (209) 525-5250; en español: (209) 525-5252. Cuesta $34 por un nombre y hasta 2 dueños, más $7 por cada dueño o nombre adicional. No aceptan tarjetas de crédito. Lleve una identificación oficial. Dentro de 30 días después de presentarla, publíquela una vez por semana durante 4 semanas.",
+                            "en": "You file in person or by mail: 1021 I Street, Suite 101, Modesto, CA 95354. Phone: (209) 525-5250; Spanish: (209) 525-5252. It costs $34 for one name and up to 2 owners, plus $7 for each additional owner or name. Credit cards are not accepted. Bring a government ID. Within 30 days of filing, publish it once a week for 4 weeks."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Condado de Stanislaus, Recursos Ambientales (DER): programa de comida",
+                            "en": "Stanislaus County Department of Environmental Resources: Food Program"
+                        },
+                        "url": "https://www.stancounty.com/er/environmentalhealth/food-program.shtm",
+                        "note": {
+                            "es": "Teléfono: (209) 525-6700.",
+                            "en": "Phone: (209) 525-6700."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Condado de Stanislaus, Recursos Ambientales (DER)",
+                            "en": "Stanislaus County Department of Environmental Resources"
+                        },
+                        "url": "https://www.stancounty.com/er/environmentalhealth/food-program.shtm",
+                        "note": {
+                            "es": "La página tiene los paquetes de solicitud de Clase A y Clase B. Si vende en mercados o eventos, necesita además un permiso temporal. Teléfono: (209) 525-6700.",
+                            "en": "The page has the Class A and Class B application packets. If you sell at markets or events, you also need a temporary permit. Phone: (209) 525-6700."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Condado de Stanislaus, Recursos Ambientales (DER)",
+                            "en": "Stanislaus County Department of Environmental Resources"
+                        },
+                        "url": "https://www.stancounty.com/er/environmentalhealth/food-program.shtm",
+                        "note": {
+                            "es": "No encontramos si el Condado de Stanislaus permite las cocinas caseras con venta de comidas (MEHKO). Pregunte en Salud Ambiental: (209) 525-6700.",
+                            "en": "We could not find whether Stanislaus County allows home meal kitchens (MEHKO). Ask Environmental Health: (209) 525-6700."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "ceres",
+                        "name": "Ceres",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Ceres",
+                                    "en": "City of Ceres"
+                                },
+                                "url": "https://www.ceres.gov/159/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "hughson",
+                        "name": "Hughson",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Hughson",
+                                    "en": "City of Hughson"
+                                },
+                                "note": {
+                                    "es": "No encontramos una página en línea. Pregunte en la alcaldía (City Hall): 7018 Pine Street, (209) 883-4054.",
+                                    "en": "We found no web page. Ask at City Hall: 7018 Pine Street, (209) 883-4054."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "modesto",
+                        "name": "Modesto",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Modesto",
+                                    "en": "City of Modesto"
+                                },
+                                "url": "https://www.modestogov.com/235/Business-Licensing"
+                            }
+                        }
+                    },
+                    {
+                        "id": "newman",
+                        "name": "Newman",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Newman",
+                                    "en": "City of Newman"
+                                },
+                                "url": "https://cityofnewman.gov/departments/finance-department/business-license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "oakdale",
+                        "name": "Oakdale",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Oakdale",
+                                    "en": "City of Oakdale"
+                                },
+                                "url": "https://www.oakdalegov.com/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "patterson",
+                        "name": "Patterson",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Patterson",
+                                    "en": "City of Patterson"
+                                },
+                                "url": "https://www.pattersonca.gov/163/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "riverbank",
+                        "name": "Riverbank",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Riverbank",
+                                    "en": "City of Riverbank"
+                                },
+                                "url": "https://www.riverbank.org/422/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "turlock",
+                        "name": "Turlock",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Turlock",
+                                    "en": "City of Turlock"
+                                },
+                                "url": "https://www.cityofturlock.org/doingbusinessinturlock/businesslicenses/newbusinesslicense.asp"
+                            }
+                        }
+                    },
+                    {
+                        "id": "waterford",
+                        "name": "Waterford",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Waterford",
+                                    "en": "City of Waterford"
+                                },
+                                "url": "https://cityofwaterford.org/business/business-licenses/"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "sutter",
@@ -3342,7 +4014,182 @@
             },
             {
                 "id": "tulare",
-                "name": "Tulare"
+                "name": "Tulare",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de Tulare, Recaudador de Impuestos: licencias de negocio",
+                            "en": "Tulare County Treasurer-Tax Collector: Business License Unit"
+                        },
+                        "url": "https://tularecounty.ca.gov/treasurertaxcollector/forms/business-license",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), muchas veces no se necesita licencia, pero sí para algunas actividades, como vendedores ambulantes y de comida móvil. Pregunte: (559) 636-5250.",
+                            "en": "In unincorporated areas a license is often not needed, but some activities require one, such as peddlers and mobile food vendors. Ask: (559) 636-5250."
+                        }
+                    },
+                    "ca-fbn": {
+                        "name": {
+                            "es": "Condado de Tulare, Secretario-Registrador del Condado (County Clerk-Recorder)",
+                            "en": "Tulare County Clerk-Recorder"
+                        },
+                        "url": "https://tularecounty.ca.gov/assessor/county-clerk-recorder/fictitious-business-names/file-a-fictitious-business-name-statement",
+                        "note": {
+                            "es": "Se presenta en persona o por correo: 5951 S. Mooney Blvd., Visalia, CA 93277, (559) 636-5051. Cuesta $45 por el primer nombre o dueño, más $7 por cada nombre o dueño adicional. Por correo, pague con cheque o giro postal (money order), no con efectivo. Después publíquela una vez por semana durante 4 semanas; la primera publicación debe salir dentro de 45 días.",
+                            "en": "You file in person or by mail: 5951 S. Mooney Blvd., Visalia, CA 93277, (559) 636-5051. It costs $45 for the first name or owner, plus $7 for each additional name or owner. By mail, pay by check or money order, not cash. Then publish it once a week for 4 weeks; the first publication must appear within 45 days."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Condado de Tulare, Salud Ambiental: permiso de negocio de comida",
+                            "en": "Tulare County Environmental Health: Food Facility Permit"
+                        },
+                        "url": "https://tularecountyeh.org/eh/our-services/food/how-to-get-a-food-permit",
+                        "note": {
+                            "es": "Restaurantes, camiones y carritos necesitan revisión de planos antes de construir. Llame a Salud Ambiental antes de pedir el permiso.",
+                            "en": "Restaurants, trucks and carts need plan review before building. Call Environmental Health before applying."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Condado de Tulare, Salud Ambiental: comida casera",
+                            "en": "Tulare County Environmental Health: Cottage Food Operations"
+                        },
+                        "url": "https://tularecountyeh.org/eh/our-services/food/cottage-food-operations"
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Condado de Tulare, Salud Ambiental",
+                            "en": "Tulare County Environmental Health"
+                        },
+                        "url": "https://tularecountyeh.org/eh/our-services/food/how-to-get-a-food-permit",
+                        "note": {
+                            "es": "No encontramos si el Condado de Tulare permite las cocinas caseras con venta de comidas (MEHKO). Pregunte en Salud Ambiental antes de empezar.",
+                            "en": "We could not find whether Tulare County allows home meal kitchens (MEHKO). Ask Environmental Health before starting."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "dinuba",
+                        "name": "Dinuba",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Dinuba",
+                                    "en": "City of Dinuba"
+                                },
+                                "url": "https://dinuba.org/images/docs/forms/Business_License_App.pdf",
+                                "note": {
+                                    "es": "El enlace abre la solicitud de la ciudad (PDF).",
+                                    "en": "The link opens the city's application (PDF)."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "exeter",
+                        "name": "Exeter",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Exeter",
+                                    "en": "City of Exeter"
+                                },
+                                "url": "https://cityofexeter.ca.gov/license/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "farmersville",
+                        "name": "Farmersville",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Farmersville",
+                                    "en": "City of Farmersville"
+                                },
+                                "url": "https://www.cityoffarmersville-ca.gov/153/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lindsay",
+                        "name": "Lindsay",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lindsay",
+                                    "en": "City of Lindsay"
+                                },
+                                "url": "https://lindsay.ca.us/360/Starting-a-Business"
+                            }
+                        }
+                    },
+                    {
+                        "id": "porterville",
+                        "name": "Porterville",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Porterville",
+                                    "en": "City of Porterville"
+                                },
+                                "url": "https://www.ci.porterville.ca.us/business/starting_a_business.php"
+                            }
+                        }
+                    },
+                    {
+                        "id": "tulare",
+                        "name": "Tulare",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Tulare",
+                                    "en": "City of Tulare"
+                                },
+                                "url": "https://www.tulare.ca.gov/government/departments/finance/business-licenses",
+                                "note": {
+                                    "es": "Tulare lo llama certificado de impuesto de negocio (Business Tax Certificate).",
+                                    "en": "Tulare calls it a Business Tax Certificate."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "visalia",
+                        "name": "Visalia",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Visalia",
+                                    "en": "City of Visalia"
+                                },
+                                "url": "https://www.visalia.gov/649/Apply-For",
+                                "note": {
+                                    "es": "Visalia lo llama certificado de impuesto de negocio (Business Tax Certificate). Si trabaja desde su casa, pide además un permiso de negocio en casa (Home Occupation Permit).",
+                                    "en": "Visalia calls it a Business Tax Certificate. If you work from home, it also requires a Home Occupation Permit."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "woodlake",
+                        "name": "Woodlake",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Woodlake",
+                                    "en": "City of Woodlake"
+                                },
+                                "url": "https://www.cityofwoodlake.com/wp-content/uploads/2017/01/Final-Businsess-Lic.-App.-FORM-1.pdf",
+                                "note": {
+                                    "es": "El enlace abre la solicitud de la ciudad (PDF).",
+                                    "en": "The link opens the city's application (PDF)."
+                                }
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "tuolumne",
