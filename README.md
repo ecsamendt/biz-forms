@@ -210,6 +210,7 @@ Done in this skeleton:
   - Construction: CSLB contractor license (copy sheet for application 13A-1, rev. 01/2026); jobs under $1,000 (explanation)
 - Employer registration with the EDD (copy sheet for e-Services for Business), for anyone with employees: due 15 days after paying more than $100 in wages in a quarter. The after-filing steps cover new-hire reports (DE 34), quarterly reports (DE 9 / DE 9C) and workers' comp insurance
 - LLC Statement of Information (copy sheet for bizfile): $20, within 90 days, then every 2 years. Agent and management answers carry over from the LLC-1 sheet (`share`)
+- San Diego and Imperial counties: all 25 cities in the city picker, each linked to its business license page (Calipatria has no web page; its card gives City Hall's phone), the county FBN office with its fee and filing steps (both file online, so the generic FBN copy sheet applies), the unincorporated-area license office, and the food, cottage food and MEHKO offices. The City of San Diego also has its sidewalk vending permit
 - Sidewalk vending (explanation), asked of anyone who sells goods or sells food from a truck, cart or stand: StreetsLA permit in the City of Los Angeles, DEO's Sidewalk Vending Registration Certificate in unincorporated LA County; every other city gets the general city office text
 
 Next:
@@ -218,6 +219,7 @@ Next:
   - Walk e-Services for Business and bizfile once to confirm the copy-sheet screens (the EDD sheet follows the DE 1 paper form's order)
   - Confirm the LA County sidewalk vending fee ($0 the first year and $100 after, as "planned" on DEO's page) and StreetsLA's current fee (not on its page)
   - Add sidewalk vending offices for other cities with their own programs (Santa Ana, Long Beach, Anaheim and others)
+- San Diego and Imperial, before launch: confirm Imperial's FBN fee ($35, from a fee page about two years old) and its cottage food and MEHKO fees; check whether unincorporated San Diego County has adopted its draft roadside vending permit
 
 - Industry licenses, before launch:
   - Lawyer review of the married-couple notes on the salon and contractor sheets ("read the form's instructions"), and of the "answer it yourself" notes on the background questions

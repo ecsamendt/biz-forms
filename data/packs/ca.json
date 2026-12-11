@@ -69,7 +69,172 @@
             },
             {
                 "id": "imperial",
-                "name": "Imperial"
+                "name": "Imperial",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de Imperial, Recaudador de Impuestos (Tax Collector)",
+                            "en": "Imperial County Tax Collector"
+                        },
+                        "url": "https://treasurer-taxcollector.imperialcounty.org/tax-collector/",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado pide una licencia general de negocio. Teléfono: (442) 265-1250.",
+                            "en": "In unincorporated areas, the county requires a general business license. Phone: (442) 265-1250."
+                        }
+                    },
+                    "ca-fbn": {
+                        "name": {
+                            "es": "Condado de Imperial, Secretario-Registrador del Condado (County Clerk-Recorder)",
+                            "en": "Imperial County Clerk-Recorder"
+                        },
+                        "url": "https://recorder.imperialcounty.org/clerk-services/",
+                        "note": {
+                            "es": "Primero llene la solicitud en línea. Después entréguela en persona con una identificación oficial y una declaración de identidad (Affidavit of Identity), o mándela por correo firmada, con la declaración notariada. Cuesta $35 con un dueño, más $5 por cada nombre o dueño adicional. Después publíquela en un periódico autorizado del condado.",
+                            "en": "First fill in the online application. Then turn it in person with a government ID and an Affidavit of Identity, or mail it signed with a notarized affidavit. It costs $35 with one owner, plus $5 for each additional name or owner. Then publish it in an approved county newspaper."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Imperial, Salud Ambiental",
+                            "en": "Imperial County Public Health, Environmental Health"
+                        },
+                        "url": "https://www.icphd.org/environmental-health/food/food-establishments",
+                        "note": {
+                            "es": "Teléfono: (442) 265-1888. Para carritos y camiones, vea \"Mobile Food Units\" en la misma sección.",
+                            "en": "Phone: (442) 265-1888. For carts and trucks, see \"Mobile Food Units\" in the same section."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Imperial, Salud Ambiental",
+                            "en": "Imperial County Public Health, Environmental Health"
+                        },
+                        "url": "https://www.icphd.org/environmental-health/food/cottage-food",
+                        "note": {
+                            "es": "Según la lista de tarifas del condado: Clase A, unos $233 al año; Clase B, unos $320 al año (confirme antes de pagar). Teléfono: (442) 265-1888.",
+                            "en": "From the county fee list: Class A about $233 a year; Class B about $320 a year (confirm before paying). Phone: (442) 265-1888."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Salud Pública del Condado de Imperial, Salud Ambiental",
+                            "en": "Imperial County Public Health, Environmental Health"
+                        },
+                        "url": "https://www.icphd.org/environmental-health/food/mehko",
+                        "note": {
+                            "es": "Imperial las permite. El permiso cuesta unos $370 al año (confirme antes de pagar). Teléfono: (442) 265-1888.",
+                            "en": "Imperial allows them. The permit is about $370 a year (confirm before paying). Phone: (442) 265-1888."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "brawley",
+                        "name": "Brawley",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Brawley",
+                                    "en": "City of Brawley"
+                                },
+                                "url": "https://www.brawley-ca.gov/departments/finance-department/forms",
+                                "note": {
+                                    "es": "Los contratistas necesitan además una licencia de contratista de la ciudad.",
+                                    "en": "Contractors also need a city contractor's license."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "calexico",
+                        "name": "Calexico",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Calexico",
+                                    "en": "City of Calexico"
+                                },
+                                "url": "https://www.calexico.ca.gov/index.asp?SEC=6A842C14-71D2-4815-8D75-89A210535E65",
+                                "note": {
+                                    "es": "La página tiene los requisitos de la ciudad.",
+                                    "en": "The page lists the city's requirements."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "calipatria",
+                        "name": "Calipatria",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Calipatria",
+                                    "en": "City of Calipatria"
+                                },
+                                "note": {
+                                    "es": "No encontramos una página en línea. Pregunte en la alcaldía (City Hall): 125 North Park Avenue, (760) 348-4141.",
+                                    "en": "We found no web page. Ask at City Hall: 125 North Park Avenue, (760) 348-4141."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "el-centro",
+                        "name": "El Centro",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de El Centro",
+                                    "en": "City of El Centro"
+                                },
+                                "url": "https://www.cityofelcentro.org/1189/Business-Information"
+                            }
+                        }
+                    },
+                    {
+                        "id": "holtville",
+                        "name": "Holtville",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Holtville",
+                                    "en": "City of Holtville"
+                                },
+                                "url": "https://www.holtville.ca.gov/business"
+                            }
+                        }
+                    },
+                    {
+                        "id": "imperial",
+                        "name": "Imperial",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Imperial",
+                                    "en": "City of Imperial"
+                                },
+                                "url": "https://www.imperial.ca.gov/283/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "westmorland",
+                        "name": "Westmorland",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Westmorland",
+                                    "en": "City of Westmorland"
+                                },
+                                "url": "https://www.cityofwestmorland.net/wp-content/uploads/2023/03/Business-License-2023.pdf",
+                                "note": {
+                                    "es": "El enlace abre la solicitud de la ciudad (PDF). Teléfono: (760) 344-3411.",
+                                    "en": "The link opens the city's application (PDF). Phone: (760) 344-3411."
+                                }
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "inyo",
@@ -2780,7 +2945,335 @@
             },
             {
                 "id": "san-diego",
-                "name": "San Diego"
+                "name": "San Diego",
+                "offices": {
+                    "ca-business-license": {
+                        "name": {
+                            "es": "Condado de San Diego",
+                            "en": "San Diego County"
+                        },
+                        "url": "https://www.sandiegocounty.gov/content/sdc/cosd/business-licenses.html",
+                        "note": {
+                            "es": "En las zonas sin ciudad (unincorporated), el condado no pide licencia de negocio. Puede necesitar otros permisos, por ejemplo de salud o de zonificación.",
+                            "en": "In unincorporated areas, the county requires no business license. You may need other permits, such as health or zoning."
+                        }
+                    },
+                    "ca-fbn": {
+                        "name": {
+                            "es": "Condado de San Diego, Secretario del Condado (Assessor/Recorder/County Clerk)",
+                            "en": "San Diego County Assessor/Recorder/County Clerk"
+                        },
+                        "url": "https://www.sdarcc.gov/content/arcc/home/divisions/recorder-clerk/fictitious-business-name.html",
+                        "note": {
+                            "es": "Se puede presentar en línea. Cuesta $54 por el primer nombre y dueño, más $5 por cada nombre o dueño adicional; en línea se cobra además 2.19% por el servicio. Preséntela dentro de 40 días después de empezar a usar el nombre, y publíquela en un periódico autorizado dentro de 45 días.",
+                            "en": "You can file online. It costs $54 for the first name and owner, plus $5 for each additional name or owner; online filing adds a 2.19% service fee. File within 40 days of starting to use the name, and publish it in an approved newspaper within 45 days."
+                        }
+                    },
+                    "ca-food-facility": {
+                        "name": {
+                            "es": "Condado de San Diego, Salud Ambiental y Calidad (DEHQ): revisión de planos",
+                            "en": "San Diego County Environmental Health and Quality (DEHQ): Food Plan Check"
+                        },
+                        "url": "https://www.sandiegocounty.gov/content/sdc/deh/fhd/food/foodplancheck.html",
+                        "note": {
+                            "es": "Los planos van a DEHQ y también al departamento de construcción de su ciudad. Revisión de planos: (858) 505-6660. Para carritos y camiones, la misma página tiene guías de comida móvil, algunas en español.",
+                            "en": "Plans go to DEHQ and to your city's building department. Plan check: (858) 505-6660. For carts and trucks, the same page has mobile food guides, some in Spanish."
+                        }
+                    },
+                    "ca-cottage-food": {
+                        "name": {
+                            "es": "Condado de San Diego, DEHQ: negocios de comida en casa",
+                            "en": "San Diego County DEHQ: Home Kitchen Operations"
+                        },
+                        "url": "https://www.sandiegocounty.gov/content/sdc/deh/fhd/food/homekitchenoperations.html",
+                        "note": {
+                            "es": "Teléfono: (858) 505-6900.",
+                            "en": "Phone: (858) 505-6900."
+                        }
+                    },
+                    "ca-mehko": {
+                        "name": {
+                            "es": "Condado de San Diego, DEHQ: negocios de comida en casa",
+                            "en": "San Diego County DEHQ: Home Kitchen Operations"
+                        },
+                        "url": "https://www.sandiegocounty.gov/content/sdc/deh/fhd/food/homekitchenoperations.html",
+                        "note": {
+                            "es": "San Diego las permite: hasta 30 comidas al día o 90 a la semana. Los procedimientos están también en español. Teléfono: (858) 505-6900.",
+                            "en": "San Diego allows them: up to 30 meals a day or 90 a week. The procedures are also in Spanish. Phone: (858) 505-6900."
+                        }
+                    }
+                },
+                "cities": [
+                    {
+                        "id": "carlsbad",
+                        "name": "Carlsbad",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Carlsbad",
+                                    "en": "City of Carlsbad"
+                                },
+                                "url": "https://www.carlsbadca.gov/departments/finance/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "chula-vista",
+                        "name": "Chula Vista",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Chula Vista",
+                                    "en": "City of Chula Vista"
+                                },
+                                "url": "https://www.chulavistaca.gov/departments/finance/businesslicenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "coronado",
+                        "name": "Coronado",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Coronado",
+                                    "en": "City of Coronado"
+                                },
+                                "url": "https://www.coronado.ca.us/253/Business-Certificate",
+                                "note": {
+                                    "es": "Coronado pide un certificado de negocio (Business Certificate) de $25 al año, más $4 del estado.",
+                                    "en": "Coronado requires a Business Certificate: $25 a year, plus a $4 state fee."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "del-mar",
+                        "name": "Del Mar",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Del Mar",
+                                    "en": "City of Del Mar"
+                                },
+                                "url": "https://www.delmar.ca.us/101/Business"
+                            }
+                        }
+                    },
+                    {
+                        "id": "el-cajon",
+                        "name": "El Cajon",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de El Cajon",
+                                    "en": "City of El Cajon"
+                                },
+                                "url": "https://www.elcajon.gov/your-government/departments/finance/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "encinitas",
+                        "name": "Encinitas",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Encinitas",
+                                    "en": "City of Encinitas"
+                                },
+                                "url": "https://www.encinitasca.gov/business/business-registration",
+                                "note": {
+                                    "es": "Encinitas pide un registro de negocio (Business Registration Certificate). Se pide solo en línea.",
+                                    "en": "Encinitas requires a Business Registration Certificate. You apply online only."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "escondido",
+                        "name": "Escondido",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Escondido",
+                                    "en": "City of Escondido"
+                                },
+                                "url": "https://escondido.gov/1134/Business-License"
+                            }
+                        }
+                    },
+                    {
+                        "id": "imperial-beach",
+                        "name": "Imperial Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Imperial Beach",
+                                    "en": "City of Imperial Beach"
+                                },
+                                "url": "https://www.imperialbeachca.gov/179/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "la-mesa",
+                        "name": "La Mesa",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de La Mesa",
+                                    "en": "City of La Mesa"
+                                },
+                                "url": "https://www.cityoflamesa.gov/75/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "lemon-grove",
+                        "name": "Lemon Grove",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Lemon Grove",
+                                    "en": "City of Lemon Grove"
+                                },
+                                "url": "https://www.lemongrove.ca.gov/business-development/business-licenses/"
+                            }
+                        }
+                    },
+                    {
+                        "id": "national-city",
+                        "name": "National City",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de National City",
+                                    "en": "City of National City"
+                                },
+                                "url": "https://www.nationalcityca.gov/government/en-espanol/licencia-de-negocio",
+                                "note": {
+                                    "es": "La página de la ciudad está en español.",
+                                    "en": "The city's page is in Spanish."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "oceanside",
+                        "name": "Oceanside",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Oceanside",
+                                    "en": "City of Oceanside"
+                                },
+                                "url": "https://www.ci.oceanside.ca.us/government/financial-services/business-license"
+                            }
+                        }
+                    },
+                    {
+                        "id": "poway",
+                        "name": "Poway",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Poway",
+                                    "en": "City of Poway"
+                                },
+                                "url": "https://poway.org/205/Business-Registration",
+                                "note": {
+                                    "es": "Poway pide un registro de negocio (Business Registration), que dura 2 años.",
+                                    "en": "Poway requires a Business Registration, valid for 2 years."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-diego",
+                        "name": "San Diego",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Diego",
+                                    "en": "City of San Diego"
+                                },
+                                "url": "https://www.sandiego.gov/treasurer/taxesfees/btax/btaxhow",
+                                "note": {
+                                    "es": "San Diego pide un certificado de impuesto de negocio (Business Tax Certificate) dentro de 15 días después de empezar. Se pide en línea, por correo o en persona. Teléfono: (619) 615-1500.",
+                                    "en": "San Diego requires a Business Tax Certificate within 15 days of starting. Apply online, by mail or in person. Phone: (619) 615-1500."
+                                }
+                            },
+                            "ca-sidewalk-vending": {
+                                "name": {
+                                    "es": "Ciudad de San Diego, Tesorería: Sidewalk Vending Permit",
+                                    "en": "City of San Diego, Office of the City Treasurer: Sidewalk Vending Permit"
+                                },
+                                "url": "https://www.sandiego.gov/sidewalk-vending/application",
+                                "note": {
+                                    "es": "Antes necesita el Business Tax Certificate, el permiso de vendedor (CDTFA) con la ciudad de San Diego como ubicación y, si vende comida, el permiso de salud del condado y la tarjeta de manipulador de alimentos. Se pide en persona, con cita: (619) 615-1500. Según la ciudad, cuesta $38 al año.",
+                                    "en": "First you need the Business Tax Certificate, the CDTFA seller's permit listing the City of San Diego as a location and, if you sell food, the county health permit and a food handler card. You apply in person, by appointment: (619) 615-1500. The city lists the fee as $38 a year."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "san-marcos",
+                        "name": "San Marcos",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de San Marcos",
+                                    "en": "City of San Marcos"
+                                },
+                                "url": "https://www.sanmarcosca.gov/City-Government/Finance/Business-Licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "santee",
+                        "name": "Santee",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Santee",
+                                    "en": "City of Santee"
+                                },
+                                "url": "https://www.cityofsanteeca.gov/business/business-licenses"
+                            }
+                        }
+                    },
+                    {
+                        "id": "solana-beach",
+                        "name": "Solana Beach",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Solana Beach",
+                                    "en": "City of Solana Beach"
+                                },
+                                "url": "https://cityofsolanabeach.ca.gov/en/business-certificates",
+                                "note": {
+                                    "es": "Solana Beach pide un certificado de negocio (Business Certificate).",
+                                    "en": "Solana Beach requires a Business Certificate."
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "id": "vista",
+                        "name": "Vista",
+                        "offices": {
+                            "ca-business-license": {
+                                "name": {
+                                    "es": "Ciudad de Vista",
+                                    "en": "City of Vista"
+                                },
+                                "url": "https://www.vista.gov/departments/finance/business-licenses"
+                            }
+                        }
+                    }
+                ]
             },
             {
                 "id": "san-francisco",
