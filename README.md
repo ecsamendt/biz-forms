@@ -144,7 +144,7 @@ A filing appears on the checklist when:
 
 `business_type` is answered on its own screen from the pack's `business_types` list; every other question comes from `intake`. An intake option with `"flag": "industry"` shows the industry-license notice with a link to CalGold.
 
-An intake question with a `when` object is a follow-up: it is asked only when earlier answers match, for example `"when": { "industry": ["food"] }`. When a follow-up stops applying (the user went back and changed an earlier answer), its answer is forgotten.
+An intake question with a `when` object or a `when_any` list is a follow-up: it is asked only when earlier answers match, with the same rules as filings. For example `"when": { "industry": ["food"] }`, or `"when_any": [{ "sells_goods": ["yes"] }, { "food_type": ["mobile"] }]` to ask when either one matches. When a follow-up stops applying (the user went back and changed an earlier answer), its answer is forgotten.
 
 A `county_specific` filing is filed with the county office in `jurisdictions`, unless the user's city has its own office for that filing (Pasadena, Long Beach and Vernon run their own health departments).
 
@@ -208,8 +208,16 @@ Done in this skeleton:
   - Food: health permit for a restaurant, store, truck or cart (copy sheet); cottage food Class A / B (copy sheet); home meals (MEHKO, explanation). Office, fees and notes for LA, Orange, Riverside and San Bernardino counties, and for Pasadena, Long Beach and Vernon
   - Beauty: salon or barbershop establishment license (copy sheet for BBC form 1020, rev. 3/25/2024); personal license (explanation)
   - Construction: CSLB contractor license (copy sheet for application 13A-1, rev. 01/2026); jobs under $1,000 (explanation)
+- Employer registration with the EDD (copy sheet for e-Services for Business), for anyone with employees: due 15 days after paying more than $100 in wages in a quarter. The after-filing steps cover new-hire reports (DE 34), quarterly reports (DE 9 / DE 9C) and workers' comp insurance
+- LLC Statement of Information (copy sheet for bizfile): $20, within 90 days, then every 2 years. Agent and management answers carry over from the LLC-1 sheet (`share`)
+- Sidewalk vending (explanation), asked of anyone who sells goods or sells food from a truck, cart or stand: StreetsLA permit in the City of Los Angeles, DEO's Sidewalk Vending Registration Certificate in unincorporated LA County; every other city gets the general city office text
 
 Next:
+
+- EDD, Statement of Information and sidewalk vending, before launch:
+  - Walk e-Services for Business and bizfile once to confirm the copy-sheet screens (the EDD sheet follows the DE 1 paper form's order)
+  - Confirm the LA County sidewalk vending fee ($0 the first year and $100 after, as "planned" on DEO's page) and StreetsLA's current fee (not on its page)
+  - Add sidewalk vending offices for other cities with their own programs (Santa Ana, Long Beach, Anaheim and others)
 
 - Industry licenses, before launch:
   - Lawyer review of the married-couple notes on the salon and contractor sheets ("read the form's instructions"), and of the "answer it yourself" notes on the background questions

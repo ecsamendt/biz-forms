@@ -731,8 +731,9 @@
 	}
 
 	/** An intake question with a `when` is asked only when earlier answers match it. */
+	/** Follow-up questions use the same `when` / `when_any` rules as filings. */
 	function questionApplies(q) {
-		return !q.when || condMatches(q.when);
+		return matches(q);
 	}
 
 	function renderQuestion(index) {

@@ -226,6 +226,17 @@ class Packs {
 			if ( isset( $q['when'] ) && ( ! is_array( $q['when'] ) || ! $q['when'] || array_keys( $q['when'] ) === range( 0, count( $q['when'] ) - 1 ) ) ) {
 				$e[] = "$where: \"when\" must be an object of earlier answers, such as { \"industry\": [\"food\"] }.";
 			}
+			if ( isset( $q['when_any'] ) ) {
+				$any_ok = is_array( $q['when_any'] ) && $q['when_any'] && array_keys( $q['when_any'] ) === range( 0, count( $q['when_any'] ) - 1 );
+				foreach ( $any_ok ? $q['when_any'] : array() as $cond ) {
+					if ( ! is_array( $cond ) || ! $cond || array_keys( $cond ) === range( 0, count( $cond ) - 1 ) ) {
+						$any_ok = false;
+					}
+				}
+				if ( ! $any_ok ) {
+					$e[] = "$where: \"when_any\" must be a list of objects of earlier answers; the question is asked when any one matches.";
+				}
+			}
 			if ( empty( $q['options'] ) || ! is_array( $q['options'] ) ) {
 				$e[] = "$where: \"options\" must be a non-empty list.";
 			}

@@ -138,6 +138,17 @@
                             "es": "Los Ángeles las permite desde 2024. La revisión inicial cuesta $597; hasta el 31 de diciembre de 2026 hay un subsidio que la cubre mientras haya fondos. Teléfono: (626) 430-9855.",
                             "en": "Los Angeles has allowed them since 2024. The initial review costs $597; until December 31, 2026 a subsidy covers it while funds last. Phone: (626) 430-9855."
                         }
+                    },
+                    "ca-sidewalk-vending": {
+                        "name": {
+                            "es": "Condado de Los Ángeles, Departamento de Oportunidad Económica (DEO): Sidewalk Vending Registration Certificate",
+                            "en": "Los Angeles County Department of Economic Opportunity (DEO): Sidewalk Vending Registration Certificate"
+                        },
+                        "url": "https://opportunity.lacounty.gov/how-we-help/sidewalk-vending-program/",
+                        "note": {
+                            "es": "Para las zonas fuera de una ciudad. El certificado dura un año. Piden su permiso de vendedor (CDTFA), su EIN o ITIN, una identificación oficial y, si vende comida, el permiso de salud del condado. Según el condado, la tarifa es $0 el primer año y $100 después. También tienen carritos sin costo y ayuda gratis. Teléfono: (844) 432-4900.",
+                            "en": "For areas outside a city. The certificate lasts one year. They ask for your seller's permit (CDTFA), your EIN or ITIN, a government ID and, if you sell food, the county health permit. The county says the fee is $0 the first year and $100 after that. It also offers no-cost carts and free help. Phone: (844) 432-4900."
+                        }
                     }
                 },
                 "cities": [
@@ -812,6 +823,17 @@
                                     "en": "City of Los Angeles"
                                 },
                                 "url": "https://finance.lacity.gov/register-new-business"
+                            },
+                            "ca-sidewalk-vending": {
+                                "name": {
+                                    "es": "Ciudad de Los Ángeles, StreetsLA: Sidewalk and Park Vending Permit",
+                                    "en": "City of Los Angeles, StreetsLA: Sidewalk and Park Vending Permit"
+                                },
+                                "url": "https://streets.lacity.gov/resources/sidewalk-vending",
+                                "note": {
+                                    "es": "Antes de este permiso necesita el registro de impuestos de negocio de la ciudad (Business Tax Registration Certificate), el permiso de vendedor (CDTFA) y, si vende comida, el permiso de salud del condado. Se pide en persona, con cita: (213) 847-6000. Se renueva cada 12 meses. Vender sin permiso puede costar multas de $250 a $1,000.",
+                                    "en": "Before this permit you need the city's Business Tax Registration Certificate, the CDTFA seller's permit and, if you sell food, the county health permit. You apply in person, by appointment: (213) 847-6000. It is renewed every 12 months. Selling without a permit can mean fines of $250 to $1,000."
+                                }
                             }
                         }
                     },
@@ -3154,6 +3176,45 @@
                     "label": {
                         "es": "No estoy seguro",
                         "en": "I'm not sure"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "street_vending",
+            "when_any": [
+                {
+                    "sells_goods": [
+                        "yes"
+                    ]
+                },
+                {
+                    "food_type": [
+                        "mobile"
+                    ]
+                }
+            ],
+            "label": {
+                "es": "¿Va a vender en la banqueta, en un parque o en la calle, con un carrito, un puesto o una mesa?",
+                "en": "Will you sell on the sidewalk, in a park or on the street, from a cart, stand or table?"
+            },
+            "brief": {
+                "es": "Muchas ciudades piden un permiso especial para vender en la banqueta.",
+                "en": "Many cities require a special permit to sell on the sidewalk."
+            },
+            "options": [
+                {
+                    "value": "yes",
+                    "label": {
+                        "es": "Sí",
+                        "en": "Yes"
+                    }
+                },
+                {
+                    "value": "no",
+                    "label": {
+                        "es": "No",
+                        "en": "No"
                     }
                 }
             ]
@@ -5911,7 +5972,8 @@
                                 "en": "A registered agent company"
                             }
                         }
-                    ]
+                    ],
+                    "share": "llc_agent_type"
                 },
                 {
                     "id": "agent_name",
@@ -5931,7 +5993,8 @@
                     "brief": {
                         "es": "El nombre completo de la persona o de la compañía.",
                         "en": "The full name of the person or company."
-                    }
+                    },
+                    "share": "llc_agent_name"
                 },
                 {
                     "id": "agent_street",
@@ -5956,7 +6019,8 @@
                     "brief": {
                         "es": "Una dirección física en California donde se puedan entregar documentos.",
                         "en": "A physical California address where papers can be delivered."
-                    }
+                    },
+                    "share": "llc_agent_street"
                 },
                 {
                     "id": "agent_city",
@@ -5977,7 +6041,8 @@
                     "brief": {
                         "es": "La ciudad de esa dirección.",
                         "en": "The city of that address."
-                    }
+                    },
+                    "share": "llc_agent_city"
                 },
                 {
                     "id": "agent_zip",
@@ -5997,7 +6062,8 @@
                     "brief": {
                         "es": "Los 5 números del código postal.",
                         "en": "The 5-digit ZIP code."
-                    }
+                    },
+                    "share": "llc_agent_zip"
                 },
                 {
                     "id": "management",
@@ -6042,7 +6108,8 @@
                                 "en": "More than one manager"
                             }
                         }
-                    ]
+                    ],
+                    "share": "llc_management"
                 },
                 {
                     "id": "org_first",
@@ -7697,6 +7764,917 @@
                 {
                     "es": "Si algún día acepta un trabajo de $1,000 o más, necesitará la licencia antes de empezarlo.",
                     "en": "If you ever take a job of $1,000 or more, you will need the license before starting it."
+                }
+            ]
+        },
+        {
+            "id": "ca-edd-employer",
+            "order": 8,
+            "name": {
+                "es": "Registro de empleador (EDD)",
+                "en": "Employer registration (EDD)"
+            },
+            "agency": {
+                "es": "EDD (Departamento del Desarrollo del Empleo de California)",
+                "en": "California Employment Development Department (EDD)"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "Registro-de-empleador-EDD",
+            "url": "https://edd.ca.gov/en/payroll_taxes/Enroll_Employer_e-Services_Business/",
+            "fee": {
+                "es": "Gratis.",
+                "en": "Free."
+            },
+            "deadline": {
+                "es": "Dentro de 15 días después de pagar más de $100 en sueldos en un trimestre.",
+                "en": "Within 15 days of paying more than $100 in wages in a calendar quarter."
+            },
+            "summary": {
+                "es": "Si tiene empleados, se registra como empleador con el EDD. Así recibe su número de cuenta de empleador para declarar y pagar los impuestos estatales de nómina. Se hace en línea, en e-Services for Business. Esta hoja le dice qué escribir.",
+                "en": "If you have employees, you register as an employer with the EDD. You get an employer account number to report and pay state payroll taxes. It is done online in e-Services for Business. This sheet tells you what to type."
+            },
+            "when": {
+                "business_type": [
+                    "sole_prop",
+                    "married_couple",
+                    "single_llc"
+                ],
+                "has_employees": [
+                    "yes"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "owners",
+                "contact"
+            ],
+            "fields": [
+                {
+                    "id": "edd_email",
+                    "type": "email",
+                    "required": true,
+                    "share": "email",
+                    "label": {
+                        "es": "Correo electrónico del negocio",
+                        "en": "Business email"
+                    },
+                    "brief": {
+                        "es": "El EDD le escribe a este correo.",
+                        "en": "The EDD writes to this address."
+                    },
+                    "official_text": "Email Address",
+                    "official_text_es": "Correo electrónico"
+                },
+                {
+                    "id": "edd_owned_since",
+                    "type": "date",
+                    "required": true,
+                    "share": "started_date",
+                    "label": {
+                        "es": "¿Desde qué fecha es dueño del negocio?",
+                        "en": "Since what date have you owned the business?"
+                    },
+                    "brief": {
+                        "es": "Normalmente es el día en que empezó el negocio.",
+                        "en": "Usually the day the business started."
+                    },
+                    "official_text": "Date Ownership Began",
+                    "official_text_es": "Fecha en que empezó a ser dueño"
+                },
+                {
+                    "id": "edd_first_pay",
+                    "type": "date",
+                    "required": true,
+                    "label": {
+                        "es": "¿Qué día pagó (o va a pagar) más de $100 en sueldos por primera vez?",
+                        "en": "On what day did you (or will you) first pay more than $100 in wages?"
+                    },
+                    "brief": {
+                        "es": "Contando todos sus empleados en el mismo trimestre. Si todavía no llega a $100, ponga la fecha que espera.",
+                        "en": "Counting all your employees in the same quarter. If you haven't reached $100 yet, enter the date you expect."
+                    },
+                    "expanded": {
+                        "es": "El EDD pide registrarse dentro de los 15 días después de esa fecha.",
+                        "en": "The EDD asks you to register within 15 days after that date."
+                    },
+                    "official_text": "Date of First Payroll Over $100",
+                    "official_text_es": "Fecha del primer pago de sueldos de más de $100"
+                },
+                {
+                    "id": "edd_employees",
+                    "type": "number",
+                    "required": true,
+                    "label": {
+                        "es": "¿Cuántos empleados tiene o va a tener?",
+                        "en": "How many employees do you have, or will you have?"
+                    },
+                    "brief": {
+                        "es": "Sin contarse usted.",
+                        "en": "Not counting yourself."
+                    },
+                    "official_text": "Number of Employees",
+                    "official_text_es": "Número de empleados"
+                }
+            ],
+            "screens_verified": false,
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Empezar el registro",
+                        "en": "Start the registration"
+                    },
+                    "rows": [
+                        {
+                            "label": "Enroll",
+                            "label_es": "Inscribirse",
+                            "value": {
+                                "es": "Employer → New Employer",
+                                "en": "Employer → New Employer"
+                            },
+                            "note": {
+                                "es": "Primero cree su usuario de e-Services for Business con su correo. Después elija registrarse como empleador nuevo (New Employer).",
+                                "en": "First create your e-Services for Business login with your email. Then choose to register as a new employer."
+                            }
+                        },
+                        {
+                            "label": "Type of Employer",
+                            "label_es": "Tipo de empleador",
+                            "value": {
+                                "es": "Commercial",
+                                "en": "Commercial"
+                            },
+                            "note": {
+                                "es": "Para un negocio. Si la persona trabaja en su casa (por ejemplo, una niñera o una persona que limpia su casa), el registro es otro: empleador de trabajadores del hogar (DE 1HW).",
+                                "en": "For a business. If the person works in your home (a nanny or housekeeper, for example), it is a different registration: household employer (DE 1HW)."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "El negocio",
+                        "en": "The business"
+                    },
+                    "rows": [
+                        {
+                            "label": "Type of Ownership",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Sole Proprietor",
+                                "en": "Sole Proprietor"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Type of Ownership",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Co-ownership (married couple)",
+                                "en": "Co-ownership (married couple)"
+                            },
+                            "note": {
+                                "es": "Si el sitio no tiene esta opción, elija la que describa un negocio de dos esposos.",
+                                "en": "If the site doesn't show this option, choose the one for a business owned by two spouses."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Type of Ownership",
+                            "label_es": "Tipo de dueño",
+                            "value": {
+                                "es": "Limited Liability Company (LLC)",
+                                "en": "Limited Liability Company (LLC)"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Legal Name",
+                            "label_es": "Nombre legal",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}",
+                            "note": {
+                                "es": "Para un negocio de una persona, el nombre legal es el nombre del dueño.",
+                                "en": "For a one-person business, the legal name is the owner's name."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Legal Name",
+                            "label_es": "Nombre legal",
+                            "template": "{reg1_first} {reg1_last} and {reg2_first} {reg2_last}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Legal Name",
+                            "label_es": "Nombre legal",
+                            "template": "{biz_name}",
+                            "note": {
+                                "es": "Exactamente como aparece en el registro de la LLC con la Secretaría de Estado.",
+                                "en": "Exactly as it appears on the LLC's filing with the Secretary of State."
+                            },
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Name (DBA)",
+                            "label_es": "Nombre comercial",
+                            "template": "{biz_name}",
+                            "when": {
+                                "business_type": [
+                                    "sole_prop",
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Federal Employer Identification Number (FEIN)",
+                            "label_es": "Número EIN del IRS",
+                            "sensitive": true,
+                            "note": {
+                                "es": "El número de 9 dígitos que le dio el IRS. Si todavía no lo tiene, el formulario permite escribir \"Applied For\" (solicitado).",
+                                "en": "The 9-digit number the IRS gave you. If you don't have it yet, the form lets you enter \"Applied For\"."
+                            }
+                        },
+                        {
+                            "label": "Business Address (California)",
+                            "label_es": "Dirección del negocio en California",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Debe ser una dirección física. No acepta apartado postal (P.O. Box).",
+                                "en": "Must be a physical address. No P.O. box."
+                            }
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Business Phone",
+                            "label_es": "Teléfono",
+                            "template": "{phone}"
+                        },
+                        {
+                            "label": "Email Address",
+                            "label_es": "Correo electrónico",
+                            "template": "{edd_email}"
+                        },
+                        {
+                            "label": "Industry / Business Activity",
+                            "label_es": "A qué se dedica",
+                            "template": "{activity}{activity_other}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Dueños",
+                        "en": "Owners"
+                    },
+                    "rows": [
+                        {
+                            "label": "Owner Name",
+                            "label_es": "Nombre del dueño",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}",
+                            "when": {
+                                "business_type": [
+                                    "sole_prop",
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Member Name",
+                            "label_es": "Nombre del miembro de la LLC",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}",
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Title",
+                            "label_es": "Puesto",
+                            "value": {
+                                "es": "Owner",
+                                "en": "Owner"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "sole_prop",
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Title",
+                            "label_es": "Puesto",
+                            "value": {
+                                "es": "Member",
+                                "en": "Member"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "single_llc"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Social Security Number",
+                            "label_es": "Número de Seguro Social",
+                            "sensitive": true
+                        },
+                        {
+                            "label": "California Driver License Number",
+                            "label_es": "Número de licencia de manejar de California",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Si no tiene, el sitio le dice qué escribir.",
+                                "en": "If you have none, the site tells you what to enter."
+                            }
+                        },
+                        {
+                            "label": "Owner Name (2)",
+                            "label_es": "Nombre del segundo dueño",
+                            "template": "{reg2_first} {reg2_middle} {reg2_last}",
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Title (2)",
+                            "label_es": "Puesto del segundo dueño",
+                            "value": {
+                                "es": "Owner",
+                                "en": "Owner"
+                            },
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Social Security Number (2)",
+                            "label_es": "Número de Seguro Social del segundo dueño",
+                            "sensitive": true,
+                            "when": {
+                                "business_type": [
+                                    "married_couple"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Nómina",
+                        "en": "Payroll"
+                    },
+                    "rows": [
+                        {
+                            "label": "Date Ownership Began",
+                            "label_es": "Fecha en que empezó a ser dueño",
+                            "template": "{edd_owned_since}"
+                        },
+                        {
+                            "label": "Date of First Payroll Over $100",
+                            "label_es": "Primer pago de sueldos de más de $100",
+                            "template": "{edd_first_pay}"
+                        },
+                        {
+                            "label": "Number of Employees",
+                            "label_es": "Número de empleados",
+                            "template": "{edd_employees}"
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Al final",
+                        "en": "At the end"
+                    },
+                    "rows": [
+                        {
+                            "label": "Contact Person",
+                            "label_es": "Persona de contacto",
+                            "template": "{reg1_first} {reg1_last}",
+                            "note": {
+                                "es": "Si un contador o un agente hace el registro por usted, el EDD también pide el formulario DE 48 (poder legal).",
+                                "en": "If an accountant or agent registers for you, the EDD also asks for form DE 48 (power of attorney)."
+                            }
+                        },
+                        {
+                            "label": "Declaration",
+                            "label_es": "Declaración",
+                            "value": {
+                                "es": "Signed by the owner",
+                                "en": "Signed by the owner"
+                            },
+                            "note": {
+                                "es": "Al final confirma, bajo pena de perjurio, que los datos son verdaderos. Revise todo antes de enviar.",
+                                "en": "At the end you confirm, under penalty of perjury, that the information is true. Review everything before you submit."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Guarde su número de cuenta de empleador (Employer Account Number). Lo usa para declarar y pagar la nómina.",
+                    "en": "Keep your Employer Account Number. You use it to report and pay payroll."
+                },
+                {
+                    "es": "Reporte a cada empleado nuevo al EDD dentro de 20 días después de que empiece a trabajar (formulario DE 34).",
+                    "en": "Report each new employee to the EDD within 20 days after they start work (form DE 34)."
+                },
+                {
+                    "es": "Declare la nómina cada trimestre en e-Services (formularios DE 9 y DE 9C), aunque ese trimestre no haya pagado sueldos.",
+                    "en": "Report payroll every quarter in e-Services (forms DE 9 and DE 9C), even in a quarter with no wages."
+                },
+                {
+                    "es": "California también exige un seguro de compensación para trabajadores (workers' comp) desde el primer empleado. Se compra con una aseguradora; no es parte de este registro.",
+                    "en": "California also requires workers' compensation insurance from the first employee. You buy it from an insurer; it is not part of this registration."
+                }
+            ]
+        },
+        {
+            "id": "ca-llc-soi",
+            "order": 5,
+            "name": {
+                "es": "Declaración de Información de la LLC (Statement of Information)",
+                "en": "LLC Statement of Information"
+            },
+            "agency": {
+                "es": "Secretaría de Estado de California (bizfile Online)",
+                "en": "California Secretary of State (bizfile Online)"
+            },
+            "method": "portal",
+            "output": "copy_sheet",
+            "file_name": "Declaracion-de-informacion-LLC",
+            "url": "https://bizfileonline.sos.ca.gov/",
+            "fee": {
+                "es": "$20 en línea. Cambios entre una declaración y otra: gratis.",
+                "en": "$20 online. Updates between filings: free."
+            },
+            "deadline": {
+                "es": "Dentro de 90 días después de registrar la LLC. Después, cada 2 años.",
+                "en": "Within 90 days of registering the LLC. Then every 2 years."
+            },
+            "summary": {
+                "es": "Después de registrar la LLC, la Secretaría de Estado pide esta declaración. Dice dónde está la LLC, quién la maneja y quién recibe sus documentos legales. Si no la presenta a tiempo, le pueden cobrar una multa y la LLC puede ser suspendida. Esta hoja le dice qué escribir.",
+                "en": "After the LLC is registered, the Secretary of State asks for this statement. It says where the LLC is, who manages it and who receives its legal papers. If it is late, there can be a penalty and the LLC can be suspended. This sheet tells you what to type."
+            },
+            "when": {
+                "business_type": [
+                    "single_llc"
+                ]
+            },
+            "fields_from": [
+                "core",
+                "contact"
+            ],
+            "fields": [
+                {
+                    "id": "soi_entity",
+                    "type": "text",
+                    "maxlength": 12,
+                    "label": {
+                        "es": "Número de la LLC en la Secretaría de Estado",
+                        "en": "The LLC's Secretary of State number"
+                    },
+                    "brief": {
+                        "es": "Tiene 12 dígitos. Aparece en el documento que recibió cuando se registró la LLC. Si todavía no lo tiene, déjelo en blanco.",
+                        "en": "It has 12 digits. It is on the document you received when the LLC was registered. Leave blank if you don't have it yet."
+                    },
+                    "official_text": "Entity Number",
+                    "official_text_es": "Número de la entidad",
+                    "example": "202612345678"
+                },
+                {
+                    "id": "agent_type",
+                    "type": "choice",
+                    "required": true,
+                    "label": {
+                        "es": "¿Quién recibirá los documentos legales de la LLC?",
+                        "en": "Who will receive the LLC's legal papers?"
+                    },
+                    "brief": {
+                        "es": "Se llama agente para recibir notificaciones (agent for service of process). Debe tener una dirección en California.",
+                        "en": "This is the agent for service of process. They must have a California address."
+                    },
+                    "expanded": {
+                        "es": "Puede ser usted mismo u otra persona que viva en California, o una compañía que ofrece este servicio. Esta herramienta no puede decirle cuál le conviene.",
+                        "en": "It can be you, another person living in California, or a company that offers this service. This tool can't tell you which is best for you."
+                    },
+                    "official_text": "Agent for Service of Process",
+                    "official_text_es": "Agente para recibir notificaciones legales",
+                    "options": [
+                        {
+                            "value": "me",
+                            "en": "Individual",
+                            "label": {
+                                "es": "Yo mismo",
+                                "en": "Myself"
+                            }
+                        },
+                        {
+                            "value": "person",
+                            "en": "Individual",
+                            "label": {
+                                "es": "Otra persona",
+                                "en": "Another person"
+                            }
+                        },
+                        {
+                            "value": "company",
+                            "en": "Corporation",
+                            "label": {
+                                "es": "Una compañía de agentes registrados",
+                                "en": "A registered agent company"
+                            }
+                        }
+                    ],
+                    "share": "llc_agent_type"
+                },
+                {
+                    "id": "agent_name",
+                    "type": "text",
+                    "required": true,
+                    "maxlength": 80,
+                    "show_if": {
+                        "agent_type": [
+                            "person",
+                            "company"
+                        ]
+                    },
+                    "label": {
+                        "es": "Nombre del agente",
+                        "en": "Agent's name"
+                    },
+                    "brief": {
+                        "es": "El nombre completo de la persona o de la compañía.",
+                        "en": "The full name of the person or company."
+                    },
+                    "share": "llc_agent_name"
+                },
+                {
+                    "id": "agent_street",
+                    "type": "text",
+                    "required": true,
+                    "group": "agent_addr",
+                    "maxlength": 60,
+                    "show_if": {
+                        "agent_type": [
+                            "me",
+                            "person"
+                        ]
+                    },
+                    "group_title": {
+                        "es": "Dirección del agente en California",
+                        "en": "Agent's California address"
+                    },
+                    "label": {
+                        "es": "Calle y número",
+                        "en": "Street and number"
+                    },
+                    "brief": {
+                        "es": "Una dirección física en California donde se puedan entregar documentos.",
+                        "en": "A physical California address where papers can be delivered."
+                    },
+                    "share": "llc_agent_street"
+                },
+                {
+                    "id": "agent_city",
+                    "type": "text",
+                    "required": true,
+                    "group": "agent_addr",
+                    "maxlength": 40,
+                    "show_if": {
+                        "agent_type": [
+                            "me",
+                            "person"
+                        ]
+                    },
+                    "label": {
+                        "es": "Ciudad",
+                        "en": "City"
+                    },
+                    "brief": {
+                        "es": "La ciudad de esa dirección.",
+                        "en": "The city of that address."
+                    },
+                    "share": "llc_agent_city"
+                },
+                {
+                    "id": "agent_zip",
+                    "type": "zip",
+                    "required": true,
+                    "group": "agent_addr",
+                    "show_if": {
+                        "agent_type": [
+                            "me",
+                            "person"
+                        ]
+                    },
+                    "label": {
+                        "es": "Código postal (ZIP)",
+                        "en": "ZIP code"
+                    },
+                    "brief": {
+                        "es": "Los 5 números del código postal.",
+                        "en": "The 5-digit ZIP code."
+                    },
+                    "share": "llc_agent_zip"
+                },
+                {
+                    "id": "management",
+                    "type": "choice",
+                    "required": true,
+                    "label": {
+                        "es": "¿Quién va a manejar la LLC?",
+                        "en": "Who will manage the LLC?"
+                    },
+                    "brief": {
+                        "es": "Bizfile pregunta si la manejan sus dueños (members) o uno o más gerentes (managers).",
+                        "en": "Bizfile asks whether its owners (members) or one or more managers run it."
+                    },
+                    "expanded": {
+                        "es": "Si usted es el único dueño y la va a manejar usted, normalmente se elige \"All LLC Member(s)\". Esta herramienta no puede decirle cuál le conviene; puede pedir ayuda gratis en un centro SBDC.",
+                        "en": "If you are the only owner and will run it, people usually choose \"All LLC Member(s)\". This tool can't tell you which is best; you can get free help at an SBDC."
+                    },
+                    "official_text": "Management Structure",
+                    "official_text_es": "Estructura de administración",
+                    "options": [
+                        {
+                            "value": "members",
+                            "en": "All LLC Member(s)",
+                            "label": {
+                                "es": "Los dueños (members)",
+                                "en": "The owners (members)"
+                            }
+                        },
+                        {
+                            "value": "one_manager",
+                            "en": "One Manager",
+                            "label": {
+                                "es": "Un gerente (manager)",
+                                "en": "One manager"
+                            }
+                        },
+                        {
+                            "value": "managers",
+                            "en": "More than One Manager",
+                            "label": {
+                                "es": "Más de un gerente",
+                                "en": "More than one manager"
+                            }
+                        }
+                    ],
+                    "share": "llc_management"
+                }
+            ],
+            "screens_verified": false,
+            "sheet": [
+                {
+                    "section": {
+                        "es": "Empezar",
+                        "en": "Start"
+                    },
+                    "rows": [
+                        {
+                            "label": "File Statement of Information",
+                            "label_es": "Presentar la declaración",
+                            "value": {
+                                "es": "Search for the LLC → File Statement of Information",
+                                "en": "Search for the LLC → File Statement of Information"
+                            },
+                            "note": {
+                                "es": "Entre a bizfile Online con su cuenta, busque su LLC por el nombre o el número y elija presentar la declaración.",
+                                "en": "Log in to bizfile Online, find your LLC by name or number, and choose to file the statement."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "La LLC",
+                        "en": "The LLC"
+                    },
+                    "rows": [
+                        {
+                            "label": "LLC Name",
+                            "label_es": "Nombre de la LLC",
+                            "template": "{biz_name}"
+                        },
+                        {
+                            "label": "Entity Number",
+                            "label_es": "Número de la LLC",
+                            "template": "{soi_entity|(the 12-digit number on your LLC filing)}"
+                        },
+                        {
+                            "label": "Principal Office Address",
+                            "label_es": "Dirección principal de la LLC",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}"
+                        },
+                        {
+                            "label": "Mailing Address",
+                            "label_es": "Dirección postal",
+                            "template": "{mail_street}, {mail_city}, {mail_state} {mail_zip}",
+                            "when": {
+                                "mail_same": [
+                                    "no"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Quién maneja la LLC",
+                        "en": "Who manages the LLC"
+                    },
+                    "rows": [
+                        {
+                            "label": "Manager(s) or Member(s)",
+                            "label_es": "Gerente(s) o miembro(s)",
+                            "template": "{reg1_first} {reg1_middle} {reg1_last}",
+                            "note": {
+                                "es": "Si la LLC la maneja un gerente que no es usted, escriba también el nombre del gerente.",
+                                "en": "If the LLC is managed by a manager other than you, add the manager's name too."
+                            }
+                        },
+                        {
+                            "label": "Business Address of Manager or Member",
+                            "label_es": "Dirección de negocio del gerente o miembro",
+                            "template": "{biz_street}, {biz_city}, CA {biz_zip}",
+                            "note": {
+                                "es": "Puede ser la dirección del negocio. La declaración es pública.",
+                                "en": "It can be the business address. The statement is public."
+                            }
+                        },
+                        {
+                            "label": "Chief Executive Officer (CEO)",
+                            "label_es": "Director ejecutivo (CEO)",
+                            "value": {
+                                "es": "Leave blank unless the LLC has named a CEO",
+                                "en": "Leave blank unless the LLC has named a CEO"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Agente para recibir documentos legales",
+                        "en": "Agent for service of process"
+                    },
+                    "rows": [
+                        {
+                            "label": "Agent Type",
+                            "label_es": "Tipo de agente",
+                            "template": "{agent_type}"
+                        },
+                        {
+                            "label": "Agent Name",
+                            "label_es": "Nombre del agente",
+                            "template": "{reg1_first} {reg1_last}",
+                            "when": {
+                                "agent_type": [
+                                    "me"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Agent Name",
+                            "label_es": "Nombre del agente",
+                            "template": "{agent_name}",
+                            "when": {
+                                "agent_type": [
+                                    "person",
+                                    "company"
+                                ]
+                            }
+                        },
+                        {
+                            "label": "Agent Address (California)",
+                            "label_es": "Dirección del agente",
+                            "template": "{agent_street}, {agent_city}, CA {agent_zip}",
+                            "when": {
+                                "agent_type": [
+                                    "me",
+                                    "person"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "section": {
+                        "es": "Otros datos",
+                        "en": "Other information"
+                    },
+                    "rows": [
+                        {
+                            "label": "Type of Business",
+                            "label_es": "A qué se dedica la LLC",
+                            "template": "{activity}{activity_other}"
+                        },
+                        {
+                            "label": "Labor Judgment",
+                            "label_es": "Fallo laboral pendiente",
+                            "sensitive": true,
+                            "note": {
+                                "es": "Pregunta si algún gerente o miembro tiene un fallo final sin pagar de la Oficina del Comisionado Laboral (Labor Commissioner) por sueldos. Esta herramienta no puede contestar por usted.",
+                                "en": "It asks whether any manager or member has an unpaid final judgment from the Labor Commissioner's Office for wages. This tool can't answer for you."
+                            }
+                        }
+                    ]
+                }
+            ],
+            "after": [
+                {
+                    "es": "Pague los $20 con tarjeta y guarde la copia de la declaración.",
+                    "en": "Pay the $20 by card and keep a copy of the statement."
+                },
+                {
+                    "es": "Cada 2 años vuelva a presentarla. Le toca en el mes en que registró la LLC o en los 5 meses antes. La Secretaría de Estado puede enviarle un aviso, pero presentarla a tiempo le toca a la LLC.",
+                    "en": "File it again every 2 years, in the month the LLC was registered or the 5 months before. The Secretary of State may send a reminder, but filing on time is the LLC's job."
+                },
+                {
+                    "es": "Si cambia algo (dirección, agente o gerente), presente una nueva declaración en cualquier momento. Es gratis.",
+                    "en": "If something changes (address, agent or manager), file a new statement at any time. It is free."
+                }
+            ]
+        },
+        {
+            "id": "ca-sidewalk-vending",
+            "order": 6,
+            "name": {
+                "es": "Permiso de venta en la banqueta (vendedor ambulante)",
+                "en": "Sidewalk vending permit"
+            },
+            "agency": {
+                "es": "La ciudad donde vende (o el condado, fuera de una ciudad)",
+                "en": "The city where you sell (or the county, outside a city)"
+            },
+            "method": "info",
+            "city_specific": true,
+            "summary": {
+                "es": "Desde 2019, la ley de California permite vender en la banqueta y en los parques, pero cada ciudad y cada condado puede pedir su propio permiso y poner reglas de dónde y a qué horas vender. Pregunte en su ciudad antes de empezar.",
+                "en": "Since 2019, California law allows selling on sidewalks and in parks, but each city and county can require its own permit and set rules on where and when to sell. Check with your city before you start."
+            },
+            "when": {
+                "street_vending": [
+                    "yes"
+                ]
+            },
+            "after": [
+                {
+                    "es": "Casi siempre necesita también el permiso de vendedor (seller's permit) del CDTFA y la licencia o registro de negocio de la ciudad. Los dos están en esta lista.",
+                    "en": "You almost always also need the CDTFA seller's permit and the city's business license or registration. Both are on this checklist."
+                },
+                {
+                    "es": "Si vende comida, necesita además el permiso de salud del condado para su carrito y un lugar autorizado (commissary) para guardarlo y limpiarlo.",
+                    "en": "If you sell food, you also need the county health permit for your cart and an authorized place (commissary) to store and clean it."
+                },
+                {
+                    "es": "Las reglas de dónde poner su carrito o puesto (distancia de la orilla, de las paradas de autobús y de las entradas) cambian en cada ciudad. Pídalas por escrito.",
+                    "en": "The rules on where to put your cart or stand (distance from the curb, bus stops and entrances) differ in each city. Ask for them in writing."
+                },
+                {
+                    "es": "Lleve su permiso a la vista mientras vende.",
+                    "en": "Keep your permit visible while you sell."
                 }
             ]
         }
