@@ -15,16 +15,36 @@
 	box-sizing: border-box;
 	max-width: 40rem;
 	margin: 0 auto;
-	padding: 1rem;
+	padding: 1.25rem;
+	/* Own white panel, so the text stays readable on dark themes. */
+	background: #fff;
+	border-radius: 12px;
 	color: var(--bf-text);
+	color-scheme: light;
 	font-size: 1.0625rem; /* 17px */
 	line-height: 1.55;
+}
+
+@media (min-width: 40rem) {
+	.bizforms {
+		padding: 2rem;
+	}
 }
 
 .bizforms *,
 .bizforms *::before,
 .bizforms *::after {
 	box-sizing: inherit;
+}
+
+/* Keep theme colors (for example white headings on a dark theme) out of the panel.
+   Elements with their own bizforms__ class keep the color that class sets. */
+.bizforms :is(h1, h2, h3, h4, p, li, label, legend, dt, dd, span, strong, em, summary, td, th):not([class*="bizforms__"]) {
+	color: inherit;
+}
+
+.bizforms a:not([class*="bizforms__"]) {
+	color: var(--bf-accent);
 }
 
 .bizforms h2 {
