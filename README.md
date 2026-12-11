@@ -159,6 +159,32 @@ To try it:
 1. In the WordPress admin, activate **Licencias de Negocio**.
 2. Create a page containing the shortcode `[biz_forms]` and view it while logged in, and again logged out.
 
+## Installing on a live site
+
+Build the zip: `powershell -File tools\build-zip.ps1` (pass `-Git <path to git.exe>` if git is not on PATH). It writes `dist/biz-forms-<version>.zip` with only the files git tracks. Bump the version in `biz-forms.php` (both places) for each release, so browsers load the new script.
+
+Before installing, on the live site:
+
+- Take a backup, or confirm the host's automatic backup is recent.
+- Note any security or cache plugin and any CDN (Cloudflare, host cache). They matter in the checks below.
+
+Install:
+
+1. **Plugins → Add New → Upload Plugin**, choose the zip, **Install Now**, **Activate**.
+2. **Licencias → Settings**: the alert email (blank-form changes) and the signup link shown to logged-out visitors.
+3. Create the tool page with the **block editor** and a **Shortcode** block containing only `[biz_forms]`. A page-builder layout (Elementor and similar) may hide the shortcode from the plugin, and then the page's protections don't switch on.
+4. To keep the page unannounced: publish it, leave it out of every menu, and set it to "noindex" in the SEO plugin. Don't make it **Private**: WordPress shows private pages only to editors and admins.
+5. Visit the site once, wait a minute, and open **Licencias → Blank official forms**: the IRS SS-4 and the San Bernardino and Riverside FBN forms should show "in use". The weekly check runs on WordPress's scheduler, which only runs when someone visits.
+
+Check on the live site (logged in, and once logged out):
+
+- **Logged out:** the page shows the Spanish sign-in message, not the tool.
+- **MemberPress:** a free member (not only an admin) can open the page. If MemberPress protects it, adjust its rules.
+- **Cache:** exclude the tool page from every page cache and from the CDN. The plugin sends no-cache headers, but some caches ignore them; a cached copy would hold another user's security token.
+- **Security headers:** if a security plugin or the host adds its own Content-Security-Policy, the browser applies both, and the tool may not load. Open the browser console on the tool page: a "Content Security Policy" error means that policy must skip this page.
+- **The theme:** menus and widgets that need JavaScript won't work on the tool page, by design (no other scripts run there). Everything else should look like the rest of the site.
+- Run one form end to end (SS-4 or San Bernardino FBN) and open the PDF on a computer and a phone.
+
 ## Status
 
 Done in this skeleton:

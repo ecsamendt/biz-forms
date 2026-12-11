@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Licencias de Negocio
  * Description:       Guía en español para los registros de negocio en EE. UU. Las respuestas nunca se guardan. / Spanish-first guide to US business filings. Answers are never stored.
- * Version:           0.1.0
+ * Version:           0.2.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Su Socio de Negocios
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BIZFORMS_VERSION', '0.1.0' );
+define( 'BIZFORMS_VERSION', '0.2.0' );
 define( 'BIZFORMS_FILE', __FILE__ );
 define( 'BIZFORMS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BIZFORMS_URL', plugin_dir_url( __FILE__ ) );
