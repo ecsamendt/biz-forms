@@ -161,7 +161,7 @@ To try it:
 
 ## Installing on a live site
 
-Build the zip: `powershell -File tools\build-zip.ps1` (pass `-Git <path to git.exe>` if git is not on PATH). It writes `dist/biz-forms-<version>.zip` with only the files git tracks. Bump the version in `biz-forms.php` (both places) for each release, so browsers load the new script.
+Build the zip: on Mac/Linux `tools/build-zip.sh`; on Windows `powershell -File tools\build-zip.ps1` (pass `-Git <path to git.exe>` if git is not on PATH). It writes `releases/biz-forms-<version>.zip` with only the files git tracks (dev files such as `tools/` are left out). Old zips stay in `releases/` for rollback; they are not committed. The Mac script refuses to overwrite an existing version's zip unless you pass `--force`. Bump the version in `biz-forms.php` (both places) for each release, so browsers load the new script.
 
 Before installing, on the live site:
 

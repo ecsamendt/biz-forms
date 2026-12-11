@@ -1,8 +1,35 @@
+# Build output: versioned plugin zips live in releases/ (kept locally, not in git)
+/releases/*
+!/releases/README.md
+/dist/
+*.zip
+
+# Dependencies
 node_modules/
 /vendor/
-*.zip
+
+# WordPress / PHP tooling caches
+.phpunit.result.cache
+.php-cs-fixer.cache
+.phpcs-cache
+*.log
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS files
 .DS_Store
+._*
 Thumbs.db
+Desktop.ini
+
+# Editors
 .vscode/
 .idea/
-/dist/
+*.swp
+*~
